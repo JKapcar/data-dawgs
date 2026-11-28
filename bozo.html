@@ -3928,6 +3928,23 @@ TIERS: Pup = live and useful but not yet validated. Working Dawg = it survived a
      graded week. Everything else about the season — the epitaph, the chop log, the rules
      — is a receipt, and receipts anchor at the bottom of the board (#royaleCard). No
      card chrome and no default content: an empty div collapses. -->
+<style>
+  #royaleFinale{margin:1.25rem 0 1.5rem;padding:clamp(1.35rem,5vw,3.5rem) 1.25rem;
+    text-align:center;color:#fff4de;background:radial-gradient(ellipse at top,#60301d 0%,#2e160f 55%,#1c100c 100%);
+    border:2px solid #efad5e;border-radius:12px;box-shadow:0 9px 25px #1c100c55}
+  #royaleFinale[hidden]{display:none}
+  #royaleFinale .royale-final-kicker{color:#ffcb82;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+  #royaleFinale h2{font-size:clamp(1.8rem,7vw,4.4rem);line-height:1.04;margin:.28em 0;color:inherit;overflow-wrap:anywhere}
+  #royaleFinale p{margin:.55em 0}
+  #royaleFinale a{color:#ffda97;text-decoration:underline;text-underline-offset:.2em}
+</style>
+<section id="royaleFinale" aria-labelledby="royaleChampionName" hidden>
+  <div aria-hidden="true" style="font-size:2rem">🏆</div>
+  <p class="royale-final-kicker">Bozo Royale · Season ended</p>
+  <h2 id="royaleChampionName"></h2>
+  <p id="royaleFinaleDetail"></p>
+  <p><a href="#week">Final ticket</a> · <a href="#diagnostics">Season stats</a></p>
+</section>
 <div id="royaleAlert"></div>
 
 <!-- ---------- identity ----------
@@ -5997,7 +6014,7 @@ function paintSnav(v){
   const btn = (id,label,extra,cls) =>
     `<button data-v="${esc(id)}" class="${cls||''}${v===id?' on':''}"><span class="who">${esc(label)}</span>${extra||''}</button>`;
   el.innerHTML = btn('overview','Overview')
-    + btn('week','This Week')
+    + btn('week',royaleFinished() ? 'Final Ticket' : 'This Week')
     + btn('diagnostics','Diagnostics')
     + btn('menu','Bozo Menu')
     + btn('league','League Settings');
@@ -6190,6 +6207,8 @@ function render(){
   // On the hub every league-scoped card is hidden; the directory is the whole page.
   for(const id of ['snav','lgbar','sheetBar','royaleAlert','submitCard','ticketCard','seasonCard','sheetCard','leagueCard','drawCard','royaleCard','clvCard','survCard','diagCard','hierHistoryCard','diagExploreCard','gradeCard','verdict'])
     { const el=document.getElementById(id); if(el && hub) el.style.display='none'; }
+  const seasonEnded = !hub && boardReady && royaleFinished();
+  paintRoyaleFinale(seasonEnded);
   if(hub) return;
   if(!boardReady){
     for(const id of ['submitCard','ticketCard','seasonCard','sheetCard','leagueCard','drawCard','royaleCard','clvCard','survCard','diagCard','hierHistoryCard','diagExploreCard','gradeCard','verdict']){
@@ -6199,7 +6218,7 @@ function render(){
     return;
   }
   document.getElementById('snav').style.display = '';
-  document.getElementById('royaleAlert').style.display = view()==='week' ? '' : 'none';
+  document.getElementById('royaleAlert').style.display = !seasonEnded && view()==='week' ? '' : 'none';
 
   const v = view();
   const onOverview = v==='overview';
@@ -6210,7 +6229,7 @@ function render(){
 
   const c=document.getElementById('statusChip');
   c.className='chip '+status;
-  c.textContent='Week '+(S.week||1)+' · '+status;
+  c.textContent=seasonEnded ? 'Season ended · Week '+Number(S.royale.endedWeek) : 'Week '+(S.week||1)+' · '+status;
   /* ⚠️ In Bozo Royale the denominator is who is still ALIVE, not who is in the league.
      "3 of 8 in" when five have been chopped reads as a board still waiting on five
      people who are never coming.
@@ -6233,7 +6252,7 @@ function render(){
     ? live.length + ' of ' + expected + ' in · ' + settledN + ' settled'
     : live.length + ' of ' + expected + ' in';
 
-  const open = status==='open';
+  const open = !seasonEnded && status==='open';
   const mine = ME ? picks[kEnc(ME.name)] : null;
   const bd = band();
   // Personal entry is the last surface on This Week. A chopped Royale player doesn't
@@ -6244,13 +6263,13 @@ function render(){
   // theirs yet. The note below the card says so — a hidden card with no explanation is
   // how a successful mid-week join looks like a failed one.
   const meSeated = !ME || isActiveSeat(ME.name);
-  const correcting = !!ME && canProxy() && status==='placed' && onWeek;
+  const correcting = !seasonEnded && !!ME && canProxy() && status==='placed' && onWeek;
   document.getElementById('correctionFields').style.display = correcting ? '' : 'none';
   document.getElementById('submitCard').style.display = (correcting || (ME && open && onWeek && meAlive && meSeated)) ? '' : 'none';
   const seatNote = document.getElementById('seatNote');
   if(seatNote){
     const st = ME ? seatStatusOf(ME.name) : 'active';
-    const show = !!ME && onWeek && st !== 'active';
+    const show = !seasonEnded && !!ME && onWeek && st !== 'active';
     seatNote.style.display = show ? '' : 'none';
     if(show) seatNote.textContent = st==='pending'
       ? "You're in this league. This week's ticket was already placed when you joined, so your first leg is due when the manager opens the next week."
@@ -6342,7 +6361,7 @@ function render(){
   }
 
   // grading — the Worker is the authority; this only decides what to show
-  document.getElementById('gradeCard').style.display = (isManager() && status==='placed' && onWeek) ? '' : 'none';
+  document.getElementById('gradeCard').style.display = (!seasonEnded && isManager() && status==='placed' && onWeek) ? '' : 'none';
   // The per-leg editor moved into Manager Override. This card keeps the scheduled pull.
   {
     const n = document.getElementById('gradeToOverride');
@@ -6350,7 +6369,7 @@ function render(){
       + `under League settings &mdash; that panel also carries <b>Name the bozo</b>.`;
   }
   const ar=document.getElementById('adminRow');
-  if(ar) ar.style.display = (isManager() && status==='graded') ? '' : 'none';
+  if(ar) ar.style.display = (!seasonEnded && isManager() && status==='graded') ? '' : 'none';
 
   document.getElementById('verdict').style.display = (displayBozoKey() && onWeek) ? '' : 'none';
   if(displayBozoKey()){
@@ -9285,6 +9304,21 @@ function paintRoyaleAlert(){
 }
 
 /* ---- the receipt: the epitaph, the chop log and the rules ---- */
+// Use the committed Royale result, not a guess based on the number of remaining seats.
+function royaleFinished(){
+  const R = S.royale || {};
+  return isRoyale() && !isDemo() && !!R.survivor && Number.isInteger(Number(R.endedWeek)) && Number(R.endedWeek) > 0;
+}
+function paintRoyaleFinale(active){
+  const finale = document.getElementById('royaleFinale');
+  finale.hidden = !active;
+  if(!active) return;
+  const R = S.royale;
+  const name = playerName(R.survivor);
+  document.getElementById('royaleChampionName').textContent = name + ' is the champion';
+  document.getElementById('royaleFinaleDetail').textContent =
+    'Last Dawg standing · Season decided in Week ' + Number(R.endedWeek);
+}
 function paintRoyaleLog(){
   const card = document.getElementById('royaleCard');
   if(!isRoyale() || onHub() || view()!=='overview'){ card.style.display='none'; return; }
@@ -9294,7 +9328,7 @@ function paintRoyaleLog(){
   const alive = royaleAliveNames();
   const price = settings().buyback;
   document.getElementById('royaleState').textContent = R.survivor
-    ? `${teamOf(R.survivor)} took it — league over`
+    ? `${playerName(R.survivor)} took it — league over`
     : `${alive.length} still alive · one chop a week`;
 
   let h = '';
