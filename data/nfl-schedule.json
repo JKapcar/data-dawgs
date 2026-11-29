@@ -1,6 +1,6 @@
 {
- "as_of": "2026-11-28",
- "source": "nfelodcm 0.2.21 typed load of nflverse/nfldata data/games.csv at commit 5e4039ba67804919411870973ddadc99de51d0cc.",
+ "as_of": "2026-11-29",
+ "source": "nfelodcm 0.2.21 typed load of nflverse/nfldata data/games.csv at commit 011ebcf3283af4027842a6574ff0cc6ea5ae52d8.",
  "tier": "labs",
  "graded": false,
  "note": "Canonical schedule facts only. Market prices are deliberately excluded because the upstream table does not identify their book and observation timestamp. Git history retains every changed snapshot; models must record integrity.snapshot_id in receipts.",
@@ -10,10 +10,10 @@
   "loader_license": "MIT",
   "source_repository": "nflverse/nfldata",
   "source_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-  "source_commit": "5e4039ba67804919411870973ddadc99de51d0cc",
-  "source_committed_at": "2026-11-28T18:05:19Z",
+  "source_commit": "011ebcf3283af4027842a6574ff0cc6ea5ae52d8",
+  "source_committed_at": "2026-11-29T22:45:20Z",
   "source_data_license": "not-verified-for-nfldata-repository",
-  "captured_at": "2026-11-28T18:15:01.473781Z",
+  "captured_at": "2026-11-29T23:04:08.629409Z",
   "manual_result_amendments": [
    {
     "game_id": "2026_09_LAR_WAS",
@@ -107,7 +107,7 @@
   ]
  },
  "integrity": {
-  "snapshot_id": "sha256:36b37f36c24ea1647d41f25ea971cb6e4d047545ad0eddb87221784c30f6fddc",
+  "snapshot_id": "sha256:dc005390ff78a7e732e2ae2789e521b2050283e709b7f5a95ac3dcdbbc9ae08d",
   "algorithm": "SHA-256 of canonical UTF-8 JSON for data.games (sorted object keys, no insignificant whitespace).",
   "rows": 272,
   "regular_season_rows": 272
@@ -2984,9 +2984,9 @@
     "divisional": false,
     "away_rest_days": 14,
     "home_rest_days": 7,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 14,
+    "home_score": 28
    },
    {
     "game_id": "2026_12_BAL_HOU",
@@ -3001,9 +3001,9 @@
     "divisional": false,
     "away_rest_days": 7,
     "home_rest_days": 10,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 23,
+    "home_score": 26
    },
    {
     "game_id": "2026_12_LV_CLE",
@@ -3035,9 +3035,9 @@
     "divisional": false,
     "away_rest_days": 7,
     "home_rest_days": 6,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 9,
+    "home_score": 19
    },
    {
     "game_id": "2026_12_NYG_IND",
@@ -3052,9 +3052,9 @@
     "divisional": false,
     "away_rest_days": 7,
     "home_rest_days": 10,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 34,
+    "home_score": 30
    },
    {
     "game_id": "2026_12_NYJ_MIA",
@@ -3069,9 +3069,9 @@
     "divisional": true,
     "away_rest_days": 7,
     "home_rest_days": 7,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 23,
+    "home_score": 12
    },
    {
     "game_id": "2026_12_TEN_JAX",
@@ -4742,6 +4742,6 @@
   ]
  },
  "tier_meaning": "Pup — live and useful, not yet validated. It may compute real answers and still have open questions about calibration, assumptions, data quality or edge. Everything starts here.",
- "built": "2026-11-28",
+ "built": "2026-11-29",
  "canonical_url": "https://datadawgs216.com/data/nfl-schedule.json"
 }
