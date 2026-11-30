@@ -9,9 +9,9 @@
    {
     "path": "/data/538-classic.json",
     "url": "https://datadawgs216.com/data/538-classic.json",
-    "bytes": 37145,
+    "bytes": 37138,
     "as_of": "2026-11-30",
-    "sha256": "ec9919432eee481d3fc58275c66bb880f0a0f5ceb05287e8ae8590ddcbaee65e",
+    "sha256": "e69d0f6754513f1086ba09452858d96404ba88ba66c832f4360f00dee627ec25",
     "note": "Prospective 2026 probabilities from the original 538 Classic Elo mathematics. They are ungraded, contain no QB, injury, weather or market adjustment, and are a permanent simple benchmark rather than a claim of current superiority."
    },
    {
@@ -201,10 +201,10 @@
    {
     "path": "/data/draft-2026.json",
     "url": "https://datadawgs216.com/data/draft-2026.json",
-    "bytes": 158670,
+    "bytes": 158232,
     "as_of": "2026-11-30",
-    "sha256": "41f3de7cca04d1529ffd96ea5ac73992dd7afa926c7ef42890dd0dffca52945f",
-    "note": "A private eight-person pool: four NFL teams each, all 32 owned, total regular-season wins the only criterion. Expected wins are devigged from four books and normalized to 272; they are NOT the posted lines, and `line` carries those separately. 173/272 regular-season games are settled and banked in wins_tracker; 99 remain open (including any in-progress or not-yet-kicked slate). Nothing here is graded — banked cells are observed wins only. `drafters`, `undrafted`, `board` and `diagnostics` are derived from `picks` by scripts/team_draft_pool.py and are rewritten on every run."
+    "sha256": "7f216b337afebdc434c746503b08d196546eb6cefba9a0c2ecce5491ffc6f12d",
+    "note": "A private eight-person pool: four NFL teams each, all 32 owned, total regular-season wins the only criterion. Expected wins are devigged from four books and normalized to 272; they are NOT the posted lines, and `line` carries those separately. 178/272 regular-season games are settled and banked in wins_tracker; 94 remain open (including any in-progress or not-yet-kicked slate). Nothing here is graded — banked cells are observed wins only. `drafters`, `undrafted`, `board` and `diagnostics` are derived from `picks` by scripts/team_draft_pool.py and are rewritten on every run."
    },
    {
     "path": "/data/dynasty-ranks.json",
@@ -352,9 +352,9 @@
    {
     "path": "/data/nfl-schedule.json",
     "url": "https://datadawgs216.com/data/nfl-schedule.json",
-    "bytes": 115609,
+    "bytes": 117818,
     "as_of": "2026-11-30",
-    "sha256": "0e718f2dd07890af51d937c2339420ce3f38b3f2a34c802f59e82aa1ae9cf5ee",
+    "sha256": "b3972ef953b936bf31fc2927da563850184be5538945130a37234b597eefa6b1",
     "note": "Canonical schedule facts only. Market prices are deliberately excluded because the upstream table does not identify their book and observation timestamp. Git history retains every changed snapshot; models must record integrity.snapshot_id in receipts."
    },
    {
