@@ -1,6 +1,6 @@
 {
- "as_of": "2026-11-30",
- "source": "nfelodcm 0.2.21 typed load of nflverse/nfldata data/games.csv at commit e64403ca0cdc74b7ac7e13f04f6f63d3dc732e3f. Five owner-approved NFL flex-game kickoff and final-score amendments are listed separately in provenance and are not attributed to the pinned upstream CSV.",
+ "as_of": "2026-12-01",
+ "source": "nfelodcm 0.2.21 typed load of nflverse/nfldata data/games.csv at commit ee1cbf7ee494e15d5066fa516c1d9fdfc32670bf.",
  "tier": "labs",
  "graded": false,
  "note": "Canonical schedule facts only. Market prices are deliberately excluded because the upstream table does not identify their book and observation timestamp. Git history retains every changed snapshot; models must record integrity.snapshot_id in receipts.",
@@ -10,10 +10,10 @@
   "loader_license": "MIT",
   "source_repository": "nflverse/nfldata",
   "source_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-  "source_commit": "e64403ca0cdc74b7ac7e13f04f6f63d3dc732e3f",
-  "source_committed_at": "2026-11-30T03:35:20Z",
+  "source_commit": "ee1cbf7ee494e15d5066fa516c1d9fdfc32670bf",
+  "source_committed_at": "2026-12-01T11:15:18Z",
   "source_data_license": "not-verified-for-nfldata-repository",
-  "captured_at": "2026-11-30T04:09:39.850004Z",
+  "captured_at": "2026-12-01T11:43:33.996745Z",
   "manual_result_amendments": [
    {
     "game_id": "2026_09_LAR_WAS",
@@ -162,7 +162,7 @@
   ]
  },
  "integrity": {
-  "snapshot_id": "sha256:8181ea22cb81964175e46cb1416ae8536fe94d9760b0728cb2ba062de2605e93",
+  "snapshot_id": "sha256:b2d4e8a2445d04c515bf4c7ea2556d2f6e9f2b5172bcd880ac08133956a64ebf",
   "algorithm": "SHA-256 of canonical UTF-8 JSON for data.games (sorted object keys, no insignificant whitespace).",
   "rows": 272,
   "regular_season_rows": 272
@@ -3209,9 +3209,9 @@
     "divisional": true,
     "away_rest_days": 8,
     "home_rest_days": 8,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 38,
+    "home_score": 20
    },
    {
     "game_id": "2026_13_KC_LAR",
@@ -4797,6 +4797,6 @@
   ]
  },
  "tier_meaning": "Pup — live and useful, not yet validated. It may compute real answers and still have open questions about calibration, assumptions, data quality or edge. Everything starts here.",
- "built": "2026-11-30",
+ "built": "2026-12-01",
  "canonical_url": "https://datadawgs216.com/data/nfl-schedule.json"
 }
