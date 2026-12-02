@@ -4507,7 +4507,7 @@
       "feed_sha256": "9d5e318f7f60a69072d2fdfd5cd2e457b0e1b2e828cc92bd9c32ceda1a7043ad",
       "lineup_sha256": "8f2934c0e09c9101ee0a295b5f21e1643f037a6f5d15df7bd4d490fa18bed5c9",
       "n": 10000,
-      "status": "pending",
+      "status": "graded",
       "chop_line": 95.24,
       "rows": [
         {
@@ -4580,7 +4580,40 @@
           "draft_position": 6,
           "prior_season_points": 1063.76
         }
-      ]
+      ],
+      "graded_at": "2026-12-02T12:26:41.087Z",
+      "chopped_rid": 18,
+      "actual_scores": [
+        {
+          "rid": 5,
+          "points": 173.04
+        },
+        {
+          "rid": 7,
+          "points": 148.14
+        },
+        {
+          "rid": 15,
+          "points": 111.74
+        },
+        {
+          "rid": 18,
+          "points": 107.54
+        },
+        {
+          "rid": 2,
+          "points": 109.42
+        },
+        {
+          "rid": 3,
+          "points": 134.4
+        },
+        {
+          "rid": 1,
+          "points": 144.8
+        }
+      ],
+      "brier": 1.1647376
     },
     {
       "receipt_id": "1389344040964599808:2026:12",
@@ -4594,7 +4627,7 @@
       "feed_sha256": "9d5e318f7f60a69072d2fdfd5cd2e457b0e1b2e828cc92bd9c32ceda1a7043ad",
       "lineup_sha256": "d67739953b620360d5cb2a966d18571cd8ebe0fd24fd1e60b4728292b47bb20c",
       "n": 10000,
-      "status": "pending",
+      "status": "graded",
       "chop_line": 89.8,
       "rows": [
         {
@@ -4667,7 +4700,40 @@
           "draft_position": 15,
           "prior_season_points": 1088.68
         }
-      ]
+      ],
+      "graded_at": "2026-12-02T12:26:41.087Z",
+      "chopped_rid": 10,
+      "actual_scores": [
+        {
+          "rid": 3,
+          "points": 155.92
+        },
+        {
+          "rid": 13,
+          "points": 141.44
+        },
+        {
+          "rid": 7,
+          "points": 120.04
+        },
+        {
+          "rid": 10,
+          "points": 62.8
+        },
+        {
+          "rid": 17,
+          "points": 145.24
+        },
+        {
+          "rid": 11,
+          "points": 127.74
+        },
+        {
+          "rid": 14,
+          "points": 92.94
+        }
+      ],
+      "brier": 0.9849775000000001
     }
   ]
 }
