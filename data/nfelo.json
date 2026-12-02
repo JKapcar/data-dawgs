@@ -2,8 +2,8 @@
  "source_page": "/nfelo.html",
  "tier": "dawg",
  "graded": false,
- "as_of": "2026-12-01",
- "source": "nfelo 4.3.1 (greerreNFL/nfelo) at commit d27d6f7b.",
+ "as_of": "2026-12-02",
+ "source": "nfelo 4.3.1 (greerreNFL/nfelo) at commit 7cb73d48.",
  "note": "Backtest figures span 2009-2025 and OVERLAP the model's own optimisation window, so they are in-sample-ish and should not be read as out-of-sample skill. nfelo straight-up 0.6674 vs market 0.6677 over n=4053 is a difference well inside noise (SE 0.20 pp).",
  "data": {
   "headline": {
@@ -226,129 +226,143 @@
   "ratings": [
    {
     "team": "LAR",
-    "base": 1670.5,
-    "qb": -4.3,
-    "nfelo": 1666.2,
-    "pts": 7.31
-   },
-   {
-    "team": "KC",
-    "base": 1635.3,
-    "qb": 27.6,
-    "nfelo": 1662.8,
-    "pts": 7.18
+    "base": 1679.2,
+    "qb": -10.5,
+    "nfelo": 1668.7,
+    "pts": 6.25
    },
    {
     "team": "BUF",
-    "base": 1669,
-    "qb": -9.8,
-    "nfelo": 1659.2,
-    "pts": 7.03
-   },
-   {
-    "team": "SEA",
-    "base": 1629.2,
-    "qb": 17.1,
-    "nfelo": 1646.3,
-    "pts": 6.51
-   },
-   {
-    "team": "CIN",
-    "base": 1594.1,
-    "qb": 43.7,
-    "nfelo": 1637.8,
-    "pts": 6.17
+    "base": 1677.6,
+    "qb": -23.6,
+    "nfelo": 1654,
+    "pts": 5.66
    },
    {
     "team": "JAX",
-    "base": 1627.5,
-    "qb": 8.7,
-    "nfelo": 1636.2,
-    "pts": 6.11
+    "base": 1643.5,
+    "qb": 10.2,
+    "nfelo": 1653.6,
+    "pts": 5.65
    },
    {
-    "team": "HOU",
-    "base": 1590,
-    "qb": 30.7,
-    "nfelo": 1620.7,
-    "pts": 5.49
+    "team": "KC",
+    "base": 1624.6,
+    "qb": 17.7,
+    "nfelo": 1642.3,
+    "pts": 5.2
    },
    {
-    "team": "DET",
-    "base": 1609.9,
-    "qb": 4.8,
-    "nfelo": 1614.7,
-    "pts": 5.25
-   },
-   {
-    "team": "DEN",
-    "base": 1604.6,
-    "qb": -11,
-    "nfelo": 1593.6,
-    "pts": 4.41
+    "team": "CIN",
+    "base": 1595.9,
+    "qb": 36.8,
+    "nfelo": 1632.7,
+    "pts": 4.81
    },
    {
     "team": "CHI",
-    "base": 1582.1,
-    "qb": 11,
-    "nfelo": 1593.1,
-    "pts": 4.39
+    "base": 1610.9,
+    "qb": 14.8,
+    "nfelo": 1625.7,
+    "pts": 4.53
+   },
+   {
+    "team": "HOU",
+    "base": 1578.6,
+    "qb": 25.8,
+    "nfelo": 1604.4,
+    "pts": 3.68
    },
    {
     "team": "SF",
-    "base": 1643.1,
-    "qb": -60.6,
-    "nfelo": 1582.6,
-    "pts": 3.96
+    "base": 1652.5,
+    "qb": -52.8,
+    "nfelo": 1599.7,
+    "pts": 3.49
+   },
+   {
+    "team": "SEA",
+    "base": 1622.7,
+    "qb": -31.1,
+    "nfelo": 1591.6,
+    "pts": 3.17
+   },
+   {
+    "team": "DET",
+    "base": 1582.7,
+    "qb": 5.9,
+    "nfelo": 1588.6,
+    "pts": 3.05
+   },
+   {
+    "team": "DEN",
+    "base": 1591,
+    "qb": -22.6,
+    "nfelo": 1568.5,
+    "pts": 2.24
    },
    {
     "team": "MIN",
-    "base": 1506.5,
-    "qb": 50.3,
-    "nfelo": 1556.8,
-    "pts": 2.93
+    "base": 1520.3,
+    "qb": 43.1,
+    "nfelo": 1563.5,
+    "pts": 2.04
    },
    {
     "team": "DAL",
-    "base": 1527.5,
-    "qb": 22.9,
-    "nfelo": 1550.4,
-    "pts": 2.68
+    "base": 1517.7,
+    "qb": 23.5,
+    "nfelo": 1541.2,
+    "pts": 1.15
    },
    {
     "team": "GB",
-    "base": 1537.4,
-    "qb": 6.1,
-    "nfelo": 1543.5,
-    "pts": 2.4
-   },
-   {
-    "team": "WAS",
-    "base": 1477.1,
-    "qb": 11.4,
-    "nfelo": 1488.5,
-    "pts": 0.2
-   },
-   {
-    "team": "TB",
-    "base": 1505.8,
-    "qb": -20.5,
-    "nfelo": 1485.4,
-    "pts": 0.08
+    "base": 1528.8,
+    "qb": -0.5,
+    "nfelo": 1528.3,
+    "pts": 0.64
    },
    {
     "team": "PIT",
-    "base": 1510.7,
-    "qb": -29.1,
-    "nfelo": 1481.5,
-    "pts": -0.08
+    "base": 1524.5,
+    "qb": -28.1,
+    "nfelo": 1496.4,
+    "pts": -0.64
+   },
+   {
+    "team": "WAS",
+    "base": 1486.2,
+    "qb": 5.2,
+    "nfelo": 1491.4,
+    "pts": -0.84
    },
    {
     "team": "CAR",
-    "base": 1472.1,
-    "qb": -3.3,
-    "nfelo": 1468.8,
-    "pts": -0.58
+    "base": 1485.1,
+    "qb": 4.5,
+    "nfelo": 1489.7,
+    "pts": -0.91
+   },
+   {
+    "team": "TB",
+    "base": 1493.2,
+    "qb": -22.5,
+    "nfelo": 1470.7,
+    "pts": -1.67
+   },
+   {
+    "team": "NYG",
+    "base": 1505.8,
+    "qb": -38,
+    "nfelo": 1467.8,
+    "pts": -1.78
+   },
+   {
+    "team": "NE",
+    "base": 1543.9,
+    "qb": -82.9,
+    "nfelo": 1461,
+    "pts": -2.05
    },
    {
     "team": "BAL",
@@ -358,34 +372,6 @@
     "pts": -0.92
    },
    {
-    "team": "NYG",
-    "base": 1483.1,
-    "qb": -36.8,
-    "nfelo": 1446.3,
-    "pts": -1.49
-   },
-   {
-    "team": "CLE",
-    "base": 1430.5,
-    "qb": -0.3,
-    "nfelo": 1430.2,
-    "pts": -2.13
-   },
-   {
-    "team": "NO",
-    "base": 1419.7,
-    "qb": 5.7,
-    "nfelo": 1425.4,
-    "pts": -2.32
-   },
-   {
-    "team": "NE",
-    "base": 1515.2,
-    "qb": -90.5,
-    "nfelo": 1424.7,
-    "pts": -2.35
-   },
-   {
     "team": "IND",
     "base": 1391.4,
     "qb": 21.5,
@@ -393,18 +379,39 @@
     "pts": -2.82
    },
    {
-    "team": "ATL",
-    "base": 1397,
-    "qb": 15.5,
-    "nfelo": 1412.5,
-    "pts": -2.84
+    "team": "CLE",
+    "base": 1421.7,
+    "qb": -26,
+    "nfelo": 1395.7,
+    "pts": -4.67
    },
    {
     "team": "LAC",
-    "base": 1441.2,
-    "qb": -59.7,
-    "nfelo": 1381.5,
-    "pts": -4.08
+    "base": 1412.7,
+    "qb": -22,
+    "nfelo": 1390.7,
+    "pts": -4.87
+   },
+   {
+    "team": "ATL",
+    "base": 1379.8,
+    "qb": 10.8,
+    "nfelo": 1390.6,
+    "pts": -4.87
+   },
+   {
+    "team": "PHI",
+    "base": 1462.1,
+    "qb": -71.5,
+    "nfelo": 1390.6,
+    "pts": -4.87
+   },
+   {
+    "team": "NO",
+    "base": 1417.9,
+    "qb": -31,
+    "nfelo": 1386.9,
+    "pts": -5.02
    },
    {
     "team": "NYJ",
@@ -414,18 +421,11 @@
     "pts": -4.14
    },
    {
-    "team": "PHI",
-    "base": 1451.5,
-    "qb": -82.5,
-    "nfelo": 1369,
-    "pts": -4.58
-   },
-   {
     "team": "TEN",
-    "base": 1345.8,
-    "qb": 11.3,
-    "nfelo": 1357.2,
-    "pts": -5.05
+    "base": 1331.3,
+    "qb": 20.6,
+    "nfelo": 1351.9,
+    "pts": -6.42
    },
    {
     "team": "OAK",
@@ -436,17 +436,17 @@
    },
    {
     "team": "ARI",
-    "base": 1346.5,
-    "qb": -51.4,
-    "nfelo": 1295,
-    "pts": -7.54
+    "base": 1335.2,
+    "qb": -53.6,
+    "nfelo": 1281.6,
+    "pts": -9.23
    },
    {
     "team": "MIA",
-    "base": 1349.8,
-    "qb": -65.8,
-    "nfelo": 1284,
-    "pts": -7.98
+    "base": 1317.9,
+    "qb": -66.5,
+    "nfelo": 1251.4,
+    "pts": -10.44
    }
   ],
   "season_inputs": {
@@ -454,146 +454,134 @@
    "season": 2026,
    "z": 401.62,
    "qb_weight": 1,
-   "nfelo_sha": "d27d6f7ba0a7959fe4afc968f3802ec2ec177d4b",
-   "hfa_sha": "d79d19d50c442f51befd381d7563b9bfb85fc8a8",
-   "hfa_committed_at": "2026-11-24T19:07:53Z",
+   "nfelo_sha": "7cb73d48afde89bf3d083d6ba6fffd9648104141",
+   "hfa_sha": "04d8e9a6752d620fd3a4071c7c3c1c58f644507f",
+   "hfa_committed_at": "2026-12-02T05:03:53Z",
    "hfa_repo": "greerreNFL/nfelohfa",
    "ratings": {
     "LAR": {
-     "base": 1670.5261569736845,
-     "qb_adj": -4.347207069396973,
+     "base": 1679.1741636016293,
+     "qb_adj": -10.457618713378906,
      "season": 2026,
-     "week": 12
-    },
-    "KC": {
-     "base": 1635.2784268407297,
-     "qb_adj": 27.552526473999023,
-     "season": 2026,
-     "week": 12
+     "week": 13
     },
     "BUF": {
-     "base": 1668.9791179305703,
-     "qb_adj": -9.773515701293945,
+     "base": 1677.5500997658678,
+     "qb_adj": -23.593364715576172,
      "season": 2026,
-     "week": 12
-    },
-    "SEA": {
-     "base": 1629.1864192639612,
-     "qb_adj": 17.11587905883789,
-     "season": 2026,
-     "week": 12
-    },
-    "CIN": {
-     "base": 1594.144806817665,
-     "qb_adj": 43.650394439697266,
-     "season": 2026,
-     "week": 12
+     "week": 13
     },
     "JAX": {
-     "base": 1627.5014575072996,
-     "qb_adj": 8.680018424987793,
+     "base": 1643.452505652923,
+     "qb_adj": 10.180938720703125,
      "season": 2026,
-     "week": 12
+     "week": 13
     },
-    "HOU": {
-     "base": 1590.0345675127085,
-     "qb_adj": 30.65712547302246,
+    "KC": {
+     "base": 1624.6177645862872,
+     "qb_adj": 17.71396827697754,
      "season": 2026,
-     "week": 12
+     "week": 13
     },
-    "DET": {
-     "base": 1609.9135899977464,
-     "qb_adj": 4.7587571144104,
+    "CIN": {
+     "base": 1595.8651826777286,
+     "qb_adj": 36.78854751586914,
      "season": 2026,
-     "week": 12
-    },
-    "DEN": {
-     "base": 1604.593392284582,
-     "qb_adj": -11.003628730773926,
-     "season": 2026,
-     "week": 12
+     "week": 13
     },
     "CHI": {
-     "base": 1582.1048359094675,
-     "qb_adj": 11.002379417419434,
+     "base": 1610.8766587016098,
+     "qb_adj": 14.794835090637207,
      "season": 2026,
-     "week": 12
+     "week": 13
+    },
+    "HOU": {
+     "base": 1578.5772451839475,
+     "qb_adj": 25.80616569519043,
+     "season": 2026,
+     "week": 13
     },
     "SF": {
-     "base": 1643.1154461925719,
-     "qb_adj": -60.557472229003906,
+     "base": 1652.4986732440784,
+     "qb_adj": -52.818756103515625,
      "season": 2026,
-     "week": 12
+     "week": 13
+    },
+    "SEA": {
+     "base": 1622.7339550183103,
+     "qb_adj": -31.147241592407227,
+     "season": 2026,
+     "week": 13
+    },
+    "DET": {
+     "base": 1582.739484077206,
+     "qb_adj": 5.8752665519714355,
+     "season": 2026,
+     "week": 13
+    },
+    "DEN": {
+     "base": 1591.039061921723,
+     "qb_adj": -22.550010681152344,
+     "season": 2026,
+     "week": 13
     },
     "MIN": {
-     "base": 1506.4790349383895,
-     "qb_adj": 50.273494720458984,
+     "base": 1520.341645503046,
+     "qb_adj": 43.11927795410156,
      "season": 2026,
-     "week": 12
+     "week": 13
     },
     "DAL": {
-     "base": 1527.4881367318403,
-     "qb_adj": 22.865001678466797,
+     "base": 1517.6760738009013,
+     "qb_adj": 23.477487564086914,
      "season": 2026,
-     "week": 12
+     "week": 13
     },
     "GB": {
-     "base": 1537.3966649730976,
-     "qb_adj": 6.105734348297119,
+     "base": 1528.8315153523129,
+     "qb_adj": -0.4849475026130676,
      "season": 2026,
-     "week": 12
-    },
-    "WAS": {
-     "base": 1477.128111393593,
-     "qb_adj": 11.375304222106934,
-     "season": 2026,
-     "week": 12
-    },
-    "TB": {
-     "base": 1505.8278682746172,
-     "qb_adj": -20.455446243286133,
-     "season": 2026,
-     "week": 12
+     "week": 13
     },
     "PIT": {
-     "base": 1510.6559594993757,
-     "qb_adj": -29.120948791503906,
+     "base": 1524.5116847578124,
+     "qb_adj": -28.113018035888672,
      "season": 2026,
-     "week": 12
+     "week": 13
+    },
+    "WAS": {
+     "base": 1486.216212211626,
+     "qb_adj": 5.22042989730835,
+     "season": 2026,
+     "week": 13
     },
     "CAR": {
-     "base": 1472.1406552638437,
-     "qb_adj": -3.305389642715454,
+     "base": 1485.1193177364107,
+     "qb_adj": 4.539742946624756,
      "season": 2026,
-     "week": 12
+     "week": 13
+    },
+    "TB": {
+     "base": 1493.227188620999,
+     "qb_adj": -22.491506576538086,
+     "season": 2026,
+     "week": 13
+    },
+    "NYG": {
+     "base": 1505.7617283389072,
+     "qb_adj": -37.98712158203125,
+     "season": 2026,
+     "week": 13
+    },
+    "NE": {
+     "base": 1543.922682369534,
+     "qb_adj": -82.91552734375,
+     "season": 2026,
+     "week": 13
     },
     "BAL": {
      "base": 1515.5593755948466,
      "qb_adj": -55.05883026123047,
-     "season": 2026,
-     "week": 12
-    },
-    "NYG": {
-     "base": 1483.0910252171425,
-     "qb_adj": -36.81742477416992,
-     "season": 2026,
-     "week": 12
-    },
-    "CLE": {
-     "base": 1430.510465732755,
-     "qb_adj": -0.31306302547454834,
-     "season": 2026,
-     "week": 12
-    },
-    "NO": {
-     "base": 1419.663164284403,
-     "qb_adj": 5.688275337219238,
-     "season": 2026,
-     "week": 12
-    },
-    "NE": {
-     "base": 1515.187495773917,
-     "qb_adj": -90.53140258789062,
      "season": 2026,
      "week": 12
     },
@@ -603,17 +591,35 @@
      "season": 2026,
      "week": 12
     },
-    "ATL": {
-     "base": 1397.0075902154492,
-     "qb_adj": 15.535887718200684,
+    "CLE": {
+     "base": 1421.6701009158087,
+     "qb_adj": -25.955541610717773,
      "season": 2026,
-     "week": 12
+     "week": 13
     },
     "LAC": {
-     "base": 1441.241391259011,
-     "qb_adj": -59.73225784301758,
+     "base": 1412.7357373737966,
+     "qb_adj": -22.009870529174805,
      "season": 2026,
-     "week": 12
+     "week": 13
+    },
+    "ATL": {
+     "base": 1379.7746502171874,
+     "qb_adj": 10.794506072998047,
+     "season": 2026,
+     "week": 13
+    },
+    "PHI": {
+     "base": 1462.0728821566054,
+     "qb_adj": -71.51860046386719,
+     "season": 2026,
+     "week": 13
+    },
+    "NO": {
+     "base": 1417.9132368543537,
+     "qb_adj": -31.042593002319336,
+     "season": 2026,
+     "week": 13
     },
     "NYJ": {
      "base": 1376.8255763500022,
@@ -621,17 +627,11 @@
      "season": 2026,
      "week": 12
     },
-    "PHI": {
-     "base": 1451.4847949876614,
-     "qb_adj": -82.48535919189453,
-     "season": 2026,
-     "week": 12
-    },
     "TEN": {
-     "base": 1345.8410856121109,
-     "qb_adj": 11.320045471191406,
+     "base": 1331.2567687477285,
+     "qb_adj": 20.595638275146484,
      "season": 2026,
-     "week": 12
+     "week": 13
     },
     "LV": {
      "base": 1391.0037872661264,
@@ -640,16 +640,16 @@
      "week": 12
     },
     "ARI": {
-     "base": 1346.4511263868226,
-     "qb_adj": -51.43012619018555,
+     "base": 1335.2121861022297,
+     "qb_adj": -53.64784622192383,
      "season": 2026,
-     "week": 12
+     "week": 13
     },
     "MIA": {
-     "base": 1349.8423519462617,
-     "qb_adj": -65.80504608154297,
+     "base": 1317.9022184341056,
+     "qb_adj": -66.48822784423828,
      "season": 2026,
-     "week": 12
+     "week": 13
     }
    },
    "games": {
@@ -1798,21 +1798,21 @@
      "home": "LAR",
      "away": "GB",
      "week": 12,
-     "hfa_elo": 33.525,
+     "hfa_elo": 22.175,
      "neutral": false
     },
     "2026_12_CHI_DET": {
      "home": "DET",
      "away": "CHI",
      "week": 12,
-     "hfa_elo": 41.125,
+     "hfa_elo": 29.799999999999997,
      "neutral": false
     },
     "2026_12_PHI_DAL": {
      "home": "DAL",
      "away": "PHI",
      "week": 12,
-     "hfa_elo": 41.125,
+     "hfa_elo": 29.799999999999997,
      "neutral": false
     },
     "2026_12_KC_BUF": {
@@ -1840,7 +1840,7 @@
      "home": "HOU",
      "away": "BAL",
      "week": 12,
-     "hfa_elo": 39.85,
+     "hfa_elo": 28.525,
      "neutral": false
     },
     "2026_12_NYG_IND": {
@@ -1861,7 +1861,7 @@
      "home": "MIA",
      "away": "NYJ",
      "week": 12,
-     "hfa_elo": 35.199999999999996,
+     "hfa_elo": 23.875,
      "neutral": false
     },
     "2026_12_ATL_MIN": {
@@ -1889,7 +1889,7 @@
      "home": "SF",
      "away": "SEA",
      "week": 12,
-     "hfa_elo": 0.75,
+     "hfa_elo": -10.575,
      "neutral": false
     },
     "2026_12_LV_CLE": {
@@ -1910,651 +1910,651 @@
      "home": "LAR",
      "away": "KC",
      "week": 13,
-     "hfa_elo": 57.62500000000001,
+     "hfa_elo": 58.675,
      "neutral": false
     },
     "2026_13_DET_ATL": {
      "home": "ATL",
      "away": "DET",
      "week": 13,
-     "hfa_elo": 34.449999999999996,
+     "hfa_elo": 35.075,
      "neutral": false
     },
     "2026_13_JAX_CHI": {
      "home": "CHI",
      "away": "JAX",
      "week": 13,
-     "hfa_elo": 28.525,
+     "hfa_elo": 29.049999999999997,
      "neutral": false
     },
     "2026_13_CIN_CLE": {
      "home": "CLE",
      "away": "CIN",
      "week": 13,
-     "hfa_elo": 35.199999999999996,
+     "hfa_elo": 35.85,
      "neutral": false
     },
     "2026_13_GB_NO": {
      "home": "NO",
      "away": "GB",
      "week": 13,
-     "hfa_elo": 45.775,
+     "hfa_elo": 46.625,
      "neutral": false
     },
     "2026_13_SF_NYG": {
      "home": "NYG",
      "away": "SF",
      "week": 13,
-     "hfa_elo": 63.55,
+     "hfa_elo": 64.725,
      "neutral": false
     },
     "2026_13_LAC_TB": {
      "home": "TB",
      "away": "LAC",
      "week": 13,
-     "hfa_elo": 63.55,
+     "hfa_elo": 64.725,
      "neutral": false
     },
     "2026_13_WAS_TEN": {
      "home": "TEN",
      "away": "WAS",
      "week": 13,
-     "hfa_elo": 28.525,
+     "hfa_elo": 29.049999999999997,
      "neutral": false
     },
     "2026_13_PHI_ARI": {
      "home": "ARI",
      "away": "PHI",
      "week": 13,
-     "hfa_elo": 46.300000000000004,
+     "hfa_elo": 47.15,
      "neutral": false
     },
     "2026_13_MIA_DEN": {
      "home": "DEN",
      "away": "MIA",
      "week": 13,
-     "hfa_elo": 46.300000000000004,
+     "hfa_elo": 47.15,
      "neutral": false
     },
     "2026_13_CAR_MIN": {
      "home": "MIN",
      "away": "CAR",
      "week": 13,
-     "hfa_elo": 51.7,
+     "hfa_elo": 52.65,
      "neutral": false
     },
     "2026_13_BUF_NE": {
      "home": "NE",
      "away": "BUF",
      "week": 13,
-     "hfa_elo": 35.199999999999996,
+     "hfa_elo": 35.85,
      "neutral": false
     },
     "2026_13_HOU_PIT": {
      "home": "PIT",
      "away": "HOU",
      "week": 13,
-     "hfa_elo": 39.85,
+     "hfa_elo": 40.575,
      "neutral": false
     },
     "2026_13_DAL_SEA": {
      "home": "SEA",
      "away": "DAL",
      "week": 13,
-     "hfa_elo": 46.300000000000004,
+     "hfa_elo": 47.15,
      "neutral": false
     },
     "2026_14_MIN_NE": {
      "home": "NE",
      "away": "MIN",
      "week": 14,
-     "hfa_elo": 28.525,
+     "hfa_elo": 29.049999999999997,
      "neutral": false
     },
     "2026_14_TB_BAL": {
      "home": "BAL",
      "away": "TB",
      "week": 14,
-     "hfa_elo": 44.775,
+     "hfa_elo": 45.6,
      "neutral": false
     },
     "2026_14_NO_CAR": {
      "home": "CAR",
      "away": "NO",
      "week": 14,
-     "hfa_elo": 41.125,
-     "neutral": false
-    },
-    "2026_14_ATL_CLE": {
-     "home": "CLE",
-     "away": "ATL",
-     "week": 14,
-     "hfa_elo": 45.775,
-     "neutral": false
-    },
-    "2026_14_TEN_DET": {
-     "home": "DET",
-     "away": "TEN",
-     "week": 14,
-     "hfa_elo": 51.7,
-     "neutral": false
-    },
-    "2026_14_CHI_MIA": {
-     "home": "MIA",
-     "away": "CHI",
-     "week": 14,
-     "hfa_elo": 40.375,
-     "neutral": false
-    },
-    "2026_14_DEN_NYJ": {
-     "home": "NYJ",
-     "away": "DEN",
-     "week": 14,
-     "hfa_elo": 67.975,
-     "neutral": false
-    },
-    "2026_14_IND_PHI": {
-     "home": "PHI",
-     "away": "IND",
-     "week": 14,
-     "hfa_elo": 11.325000000000001,
-     "neutral": false
-    },
-    "2026_14_HOU_WAS": {
-     "home": "WAS",
-     "away": "HOU",
-     "week": 14,
-     "hfa_elo": 51.7,
-     "neutral": false
-    },
-    "2026_14_LAC_LV": {
-     "home": "LV",
-     "away": "LAC",
-     "week": 14,
-     "hfa_elo": 45.550000000000004,
+     "hfa_elo": 41.875,
      "neutral": false
     },
     "2026_14_KC_CIN": {
      "home": "CIN",
      "away": "KC",
      "week": 14,
-     "hfa_elo": 39.85,
+     "hfa_elo": 52.65,
+     "neutral": false
+    },
+    "2026_14_ATL_CLE": {
+     "home": "CLE",
+     "away": "ATL",
+     "week": 14,
+     "hfa_elo": 46.625,
+     "neutral": false
+    },
+    "2026_14_TEN_DET": {
+     "home": "DET",
+     "away": "TEN",
+     "week": 14,
+     "hfa_elo": 52.65,
+     "neutral": false
+    },
+    "2026_14_CHI_MIA": {
+     "home": "MIA",
+     "away": "CHI",
+     "week": 14,
+     "hfa_elo": 41.099999999999994,
+     "neutral": false
+    },
+    "2026_14_DEN_NYJ": {
+     "home": "NYJ",
+     "away": "DEN",
+     "week": 14,
+     "hfa_elo": 69.19999999999999,
+     "neutral": false
+    },
+    "2026_14_IND_PHI": {
+     "home": "PHI",
+     "away": "IND",
+     "week": 14,
+     "hfa_elo": 11.55,
+     "neutral": false
+    },
+    "2026_14_HOU_WAS": {
+     "home": "WAS",
+     "away": "HOU",
+     "week": 14,
+     "hfa_elo": 52.65,
+     "neutral": false
+    },
+    "2026_14_LAC_LV": {
+     "home": "LV",
+     "away": "LAC",
+     "week": 14,
+     "hfa_elo": 46.375,
      "neutral": false
     },
     "2026_14_NYG_SEA": {
      "home": "SEA",
      "away": "NYG",
      "week": 14,
-     "hfa_elo": 46.300000000000004,
+     "hfa_elo": 47.15,
      "neutral": false
     },
     "2026_14_LAR_SF": {
      "home": "SF",
      "away": "LAR",
      "week": 14,
-     "hfa_elo": 35.199999999999996,
+     "hfa_elo": 35.85,
      "neutral": false
     },
     "2026_14_BUF_GB": {
      "home": "GB",
      "away": "BUF",
      "week": 14,
-     "hfa_elo": 40.375,
+     "hfa_elo": 41.099999999999994,
      "neutral": false
     },
     "2026_14_PIT_JAX": {
      "home": "JAX",
      "away": "PIT",
      "week": 14,
-     "hfa_elo": 34.449999999999996,
+     "hfa_elo": 35.075,
      "neutral": false
     },
     "2026_15_SF_LAC": {
      "home": "LAC",
      "away": "SF",
      "week": 15,
-     "hfa_elo": 45.775,
+     "hfa_elo": 46.625,
      "neutral": false
     },
     "2026_15_SEA_PHI": {
      "home": "PHI",
      "away": "SEA",
      "week": 15,
-     "hfa_elo": 28.000000000000004,
+     "hfa_elo": 28.525,
      "neutral": false
     },
     "2026_15_CHI_BUF": {
      "home": "BUF",
      "away": "CHI",
      "week": 15,
-     "hfa_elo": 28.525,
+     "hfa_elo": 29.049999999999997,
      "neutral": false
     },
     "2026_15_CIN_CAR": {
      "home": "CAR",
      "away": "CIN",
      "week": 15,
-     "hfa_elo": 45.775,
+     "hfa_elo": 46.625,
      "neutral": false
     },
     "2026_15_MIA_GB": {
      "home": "GB",
      "away": "MIA",
      "week": 15,
-     "hfa_elo": 28.525,
+     "hfa_elo": 29.049999999999997,
      "neutral": false
     },
     "2026_15_JAX_HOU": {
      "home": "HOU",
      "away": "JAX",
      "week": 15,
-     "hfa_elo": 29.275000000000002,
+     "hfa_elo": 29.825000000000003,
      "neutral": false
     },
     "2026_15_CLE_NYG": {
      "home": "NYG",
      "away": "CLE",
      "week": 15,
-     "hfa_elo": 45.775,
+     "hfa_elo": 46.625,
      "neutral": false
     },
     "2026_15_BAL_PIT": {
      "home": "PIT",
      "away": "BAL",
      "week": 15,
-     "hfa_elo": 23.875,
+     "hfa_elo": 24.3,
      "neutral": false
     },
     "2026_15_NO_TB": {
      "home": "TB",
      "away": "NO",
      "week": 15,
-     "hfa_elo": 41.125,
+     "hfa_elo": 41.875,
      "neutral": false
     },
     "2026_15_IND_TEN": {
      "home": "TEN",
      "away": "IND",
      "week": 15,
-     "hfa_elo": 29.275000000000002,
+     "hfa_elo": 29.825000000000003,
      "neutral": false
     },
     "2026_15_ATL_WAS": {
      "home": "WAS",
      "away": "ATL",
      "week": 15,
-     "hfa_elo": 45.775,
+     "hfa_elo": 46.625,
      "neutral": false
     },
     "2026_15_NYJ_ARI": {
      "home": "ARI",
      "away": "NYJ",
      "week": 15,
-     "hfa_elo": 67.975,
+     "hfa_elo": 69.19999999999999,
      "neutral": false
     },
     "2026_15_DAL_LAR": {
      "home": "LAR",
      "away": "DAL",
      "week": 15,
-     "hfa_elo": 5.925,
+     "hfa_elo": 6.0249999999999995,
      "neutral": false
     },
     "2026_15_DEN_LV": {
      "home": "LV",
      "away": "DEN",
      "week": 15,
-     "hfa_elo": 23.875,
+     "hfa_elo": 24.3,
      "neutral": false
     },
     "2026_15_DET_MIN": {
      "home": "MIN",
      "away": "DET",
      "week": 15,
-     "hfa_elo": 29.799999999999997,
+     "hfa_elo": 30.349999999999998,
      "neutral": false
     },
     "2026_15_NE_KC": {
      "home": "KC",
      "away": "NE",
      "week": 15,
-     "hfa_elo": 51.7,
+     "hfa_elo": 52.65,
      "neutral": false
     },
     "2026_16_HOU_PHI": {
      "home": "PHI",
      "away": "HOU",
      "week": 16,
-     "hfa_elo": 39.85,
+     "hfa_elo": 40.575,
      "neutral": false
     },
     "2026_16_GB_CHI": {
      "home": "CHI",
      "away": "GB",
      "week": 16,
-     "hfa_elo": 23.875,
+     "hfa_elo": 24.3,
      "neutral": false
     },
     "2026_16_BUF_DEN": {
      "home": "DEN",
      "away": "BUF",
      "week": 16,
-     "hfa_elo": 46.300000000000004,
+     "hfa_elo": 47.15,
      "neutral": false
     },
     "2026_16_LAR_SEA": {
      "home": "SEA",
      "away": "LAR",
      "week": 16,
-     "hfa_elo": 23.875,
+     "hfa_elo": 24.3,
      "neutral": false
     },
     "2026_16_TB_ATL": {
      "home": "ATL",
      "away": "TB",
      "week": 16,
-     "hfa_elo": 35.199999999999996,
+     "hfa_elo": 35.85,
      "neutral": false
     },
     "2026_16_CLE_BAL": {
      "home": "BAL",
      "away": "CLE",
      "week": 16,
-     "hfa_elo": 23.875,
+     "hfa_elo": 24.3,
      "neutral": false
     },
     "2026_16_CIN_IND": {
      "home": "IND",
      "away": "CIN",
      "week": 16,
-     "hfa_elo": 34.449999999999996,
+     "hfa_elo": 35.075,
      "neutral": false
     },
     "2026_16_LAC_MIA": {
      "home": "MIA",
      "away": "LAC",
      "week": 16,
-     "hfa_elo": 63.55,
+     "hfa_elo": 64.725,
      "neutral": false
     },
     "2026_16_WAS_MIN": {
      "home": "MIN",
      "away": "WAS",
      "week": 16,
-     "hfa_elo": 39.85,
+     "hfa_elo": 40.575,
      "neutral": false
     },
     "2026_16_ARI_NO": {
      "home": "NO",
      "away": "ARI",
      "week": 16,
-     "hfa_elo": 51.7,
+     "hfa_elo": 52.65,
      "neutral": false
     },
     "2026_16_NE_NYJ": {
      "home": "NYJ",
      "away": "NE",
      "week": 16,
-     "hfa_elo": 23.875,
+     "hfa_elo": 24.3,
      "neutral": false
     },
     "2026_16_CAR_PIT": {
      "home": "PIT",
      "away": "CAR",
      "week": 16,
-     "hfa_elo": 34.449999999999996,
+     "hfa_elo": 35.075,
      "neutral": false
     },
     "2026_16_TEN_LV": {
      "home": "LV",
      "away": "TEN",
      "week": 16,
-     "hfa_elo": 34.449999999999996,
+     "hfa_elo": 35.075,
      "neutral": false
     },
     "2026_16_SF_KC": {
      "home": "KC",
      "away": "SF",
      "week": 16,
-     "hfa_elo": 28.525,
+     "hfa_elo": 29.049999999999997,
      "neutral": false
     },
     "2026_16_JAX_DAL": {
      "home": "DAL",
      "away": "JAX",
      "week": 16,
-     "hfa_elo": 51.7,
+     "hfa_elo": 52.65,
      "neutral": false
     },
     "2026_16_NYG_DET": {
      "home": "DET",
      "away": "NYG",
      "week": 16,
-     "hfa_elo": 34.449999999999996,
+     "hfa_elo": 35.075,
      "neutral": false
     },
     "2026_17_BAL_CIN": {
      "home": "CIN",
      "away": "BAL",
      "week": 17,
-     "hfa_elo": 35.199999999999996,
+     "hfa_elo": 35.85,
      "neutral": false
     },
     "2026_17_NO_ATL": {
      "home": "ATL",
      "away": "NO",
      "week": 17,
-     "hfa_elo": 29.799999999999997,
+     "hfa_elo": 30.349999999999998,
      "neutral": false
     },
     "2026_17_SEA_CAR": {
      "home": "CAR",
      "away": "SEA",
      "week": 17,
-     "hfa_elo": 63.55,
+     "hfa_elo": 64.725,
      "neutral": false
     },
     "2026_17_IND_CLE": {
      "home": "CLE",
      "away": "IND",
      "week": 17,
-     "hfa_elo": 45.775,
+     "hfa_elo": 46.625,
      "neutral": false
     },
     "2026_17_NYG_DAL": {
      "home": "DAL",
      "away": "NYG",
      "week": 17,
-     "hfa_elo": 17.95,
+     "hfa_elo": 18.275,
      "neutral": false
     },
     "2026_17_WAS_JAX": {
      "home": "JAX",
      "away": "WAS",
      "week": 17,
-     "hfa_elo": 34.449999999999996,
+     "hfa_elo": 35.075,
      "neutral": false
     },
     "2026_17_KC_LAC": {
      "home": "LAC",
      "away": "KC",
      "week": 17,
-     "hfa_elo": 23.35,
+     "hfa_elo": 23.775,
      "neutral": false
     },
     "2026_17_BUF_MIA": {
      "home": "MIA",
      "away": "BUF",
      "week": 17,
-     "hfa_elo": 23.875,
+     "hfa_elo": 24.3,
      "neutral": false
     },
     "2026_17_DEN_NE": {
      "home": "NE",
      "away": "DEN",
      "week": 17,
-     "hfa_elo": 57.62500000000001,
+     "hfa_elo": 58.675,
      "neutral": false
     },
     "2026_17_MIN_NYJ": {
      "home": "NYJ",
      "away": "MIN",
      "week": 17,
-     "hfa_elo": 40.375,
+     "hfa_elo": 41.099999999999994,
      "neutral": false
     },
     "2026_17_LAR_TB": {
      "home": "TB",
      "away": "LAR",
      "week": 17,
-     "hfa_elo": 63.55,
+     "hfa_elo": 64.725,
      "neutral": false
     },
     "2026_17_PIT_TEN": {
      "home": "TEN",
      "away": "PIT",
      "week": 17,
-     "hfa_elo": 28.525,
+     "hfa_elo": 29.049999999999997,
      "neutral": false
     },
     "2026_17_LV_ARI": {
      "home": "ARI",
      "away": "LV",
      "week": 17,
-     "hfa_elo": 40.375,
+     "hfa_elo": 41.099999999999994,
      "neutral": false
     },
     "2026_17_DET_CHI": {
      "home": "CHI",
      "away": "DET",
      "week": 17,
-     "hfa_elo": 41.125,
+     "hfa_elo": 41.875,
      "neutral": false
     },
     "2026_17_PHI_SF": {
      "home": "SF",
      "away": "PHI",
      "week": 17,
-     "hfa_elo": 52.225,
+     "hfa_elo": 53.175,
      "neutral": false
     },
     "2026_17_HOU_GB": {
      "home": "GB",
      "away": "HOU",
      "week": 17,
-     "hfa_elo": 45.775,
+     "hfa_elo": 46.625,
      "neutral": false
     },
     "2026_18_SF_ARI": {
      "home": "ARI",
      "away": "SF",
      "week": 18,
-     "hfa_elo": 29.799999999999997,
+     "hfa_elo": 30.349999999999998,
      "neutral": false
     },
     "2026_18_PIT_BAL": {
      "home": "BAL",
      "away": "PIT",
      "week": 18,
-     "hfa_elo": 23.875,
+     "hfa_elo": 24.3,
      "neutral": false
     },
     "2026_18_NYJ_BUF": {
      "home": "BUF",
      "away": "NYJ",
      "week": 18,
-     "hfa_elo": 23.875,
+     "hfa_elo": 24.3,
      "neutral": false
     },
     "2026_18_ATL_CAR": {
      "home": "CAR",
      "away": "ATL",
      "week": 18,
-     "hfa_elo": 35.199999999999996,
+     "hfa_elo": 35.85,
      "neutral": false
     },
     "2026_18_CLE_CIN": {
      "home": "CIN",
      "away": "CLE",
      "week": 18,
-     "hfa_elo": 35.199999999999996,
+     "hfa_elo": 35.85,
      "neutral": false
     },
     "2026_18_LAC_DEN": {
      "home": "DEN",
      "away": "LAC",
      "week": 18,
-     "hfa_elo": 41.125,
+     "hfa_elo": 41.875,
      "neutral": false
     },
     "2026_18_DET_GB": {
      "home": "GB",
      "away": "DET",
      "week": 18,
-     "hfa_elo": 29.275000000000002,
+     "hfa_elo": 29.825000000000003,
      "neutral": false
     },
     "2026_18_TEN_HOU": {
      "home": "HOU",
      "away": "TEN",
      "week": 18,
-     "hfa_elo": 35.199999999999996,
+     "hfa_elo": 35.85,
      "neutral": false
     },
     "2026_18_JAX_IND": {
      "home": "IND",
      "away": "JAX",
      "week": 18,
-     "hfa_elo": 35.199999999999996,
+     "hfa_elo": 35.85,
      "neutral": false
     },
     "2026_18_LV_KC": {
      "home": "KC",
      "away": "LV",
      "week": 18,
-     "hfa_elo": 35.725,
+     "hfa_elo": 36.375,
      "neutral": false
     },
     "2026_18_SEA_LAR": {
      "home": "LAR",
      "away": "SEA",
      "week": 18,
-     "hfa_elo": 23.875,
+     "hfa_elo": 24.3,
      "neutral": false
     },
     "2026_18_CHI_MIN": {
      "home": "MIN",
      "away": "CHI",
      "week": 18,
-     "hfa_elo": 35.199999999999996,
+     "hfa_elo": 35.85,
      "neutral": false
     },
     "2026_18_MIA_NE": {
      "home": "NE",
      "away": "MIA",
      "week": 18,
-     "hfa_elo": 35.199999999999996,
+     "hfa_elo": 35.85,
      "neutral": false
     },
     "2026_18_TB_NO": {
      "home": "NO",
      "away": "TB",
      "week": 18,
-     "hfa_elo": 29.275000000000002,
+     "hfa_elo": 29.825000000000003,
      "neutral": false
     },
     "2026_18_PHI_NYG": {
      "home": "NYG",
      "away": "PHI",
      "week": 18,
-     "hfa_elo": 35.199999999999996,
+     "hfa_elo": 35.85,
      "neutral": false
     },
     "2026_18_DAL_WAS": {
      "home": "WAS",
      "away": "DAL",
      "week": 18,
-     "hfa_elo": 41.125,
+     "hfa_elo": 41.875,
      "neutral": false
     }
    },
@@ -2571,574 +2571,504 @@
     }
    },
    "compatibility": {
-    "forecasts_checked": 179,
+    "forecasts_checked": 193,
     "rating_qb_tolerance": 0.000001
    },
    "assumption": "Data Dawgs-owned extrapolation with frozen retained z=401.62 and qb_weight=1 (2026-11-11), not current upstream configuration or an official nfelo forecast. Current base team strength and QB adjustments held fixed for future games; game-specific HFA from nfelohfa. No extra market regression."
   },
   "week1": [
    {
-    "id": "2026_12_TEN_JAX",
-    "week": 12,
-    "h": "JAX",
-    "a": "TEN",
-    "spread": -13.5,
-    "hwp": 0.8588,
-    "pick": "JAX",
-    "p": 0.8588,
+    "id": "2026_13_MIA_DEN",
+    "week": 13,
+    "h": "DEN",
+    "a": "MIA",
+    "spread": -16.5,
+    "hwp": 0.9263,
+    "pick": "DEN",
+    "p": 0.9263,
     "nfelo": {
-     "line_open": -12.5,
-     "line_close": -12,
-     "p_home_open": 0.8694,
-     "p_home_close": 0.8588,
-     "cover_home_close": 0.4592
+     "line_open": -14.5,
+     "line_close": -16.5,
+     "p_home_open": 0.9024,
+     "p_home_close": 0.9263,
+     "cover_home_close": 0.5
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -14.5,
      "line_open_price": [
-      -104,
-      -116
-     ],
-     "line_close": -13.5,
-     "line_close_price": [
       -113,
-      -105
+      -106
      ],
-     "total_open": 47.5,
-     "total_close": 47.5,
-     "p_home_implied_open": 0.9024,
-     "p_home_implied_close": 0.888
-    }
-   },
-   {
-    "id": "2026_12_NO_CIN",
-    "week": 12,
-    "h": "CIN",
-    "a": "NO",
-    "spread": -9.5,
-    "hwp": 0.8111,
-    "pick": "CIN",
-    "p": 0.8111,
-    "nfelo": {
-     "line_open": -10,
-     "line_close": -9.5,
-     "p_home_open": 0.8226,
-     "p_home_close": 0.8111,
-     "cover_home_close": 0.5
-    },
-    "market": {
-     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
-     "line_open": -10,
-     "line_open_price": [
-      -107,
-      -112
-     ],
-     "line_close": -9.5,
+     "line_close": -16.5,
      "line_close_price": [
-      -108,
-      -105
-     ],
-     "total_open": 50.5,
-     "total_close": 47.5,
-     "p_home_implied_open": 0.8226,
-     "p_home_implied_close": 0.8111
-    }
-   },
-   {
-    "id": "2026_12_PHI_DAL",
-    "week": 12,
-    "h": "DAL",
-    "a": "PHI",
-    "spread": -8.5,
-    "hwp": 0.7865,
-    "pick": "DAL",
-    "p": 0.7865,
-    "nfelo": {
-     "line_open": -8.5,
-     "line_close": -8.5,
-     "p_home_open": 0.7865,
-     "p_home_close": 0.7865,
-     "cover_home_close": 0.5
-    },
-    "market": {
-     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
-     "line_open": -8.5,
-     "line_open_price": [
       -111,
-      -108
+      -109
      ],
-     "line_close": -8.5,
-     "line_close_price": [
-      -110,
-      -108
-     ],
-     "total_open": 47.5,
-     "total_close": 49.5,
-     "p_home_implied_open": 0.7865,
-     "p_home_implied_close": 0.7865
+     "total_open": 35.5,
+     "total_close": 36.5,
+     "p_home_implied_open": 0.9024,
+     "p_home_implied_close": 0.9263
     }
    },
    {
-    "id": "2026_12_BAL_HOU",
-    "week": 12,
-    "h": "HOU",
-    "a": "BAL",
-    "spread": -6.5,
-    "hwp": 0.7305,
-    "pick": "HOU",
-    "p": 0.7305,
+    "id": "2026_13_BUF_NE",
+    "week": 13,
+    "h": "NE",
+    "a": "BUF",
+    "spread": 9.5,
+    "hwp": 0.2444,
+    "pick": "BUF",
+    "p": 0.7556,
     "nfelo": {
-     "line_open": -6.5,
-     "line_close": -6.5,
-     "p_home_open": 0.7305,
-     "p_home_close": 0.7305,
-     "cover_home_close": 0.5
+     "line_open": 7.5,
+     "line_close": 7.5,
+     "p_home_open": 0.2444,
+     "p_home_close": 0.2444,
+     "cover_home_close": 0.5578
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
-     "line_open": -6.5,
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": 9.5,
      "line_open_price": [
-      -110,
-      -110
+      -106,
+      -113
      ],
-     "line_close": -6.5,
+     "line_close": 9.5,
      "line_close_price": [
-      -108,
-      -110
+      -105,
+      -114
      ],
-     "total_open": 46.5,
-     "total_close": 47.5,
-     "p_home_implied_open": 0.7305,
-     "p_home_implied_close": 0.7305
+     "total_open": 42.5,
+     "total_close": 43,
+     "p_home_implied_open": 0.1889,
+     "p_home_implied_close": 0.1889
     }
    },
    {
-    "id": "2026_12_NYJ_MIA",
-    "week": 12,
-    "h": "MIA",
-    "a": "NYJ",
+    "id": "2026_13_CIN_CLE",
+    "week": 13,
+    "h": "CLE",
+    "a": "CIN",
     "spread": 6.5,
     "hwp": 0.2695,
-    "pick": "NYJ",
+    "pick": "CIN",
     "p": 0.7305,
     "nfelo": {
-     "line_open": 3.5,
+     "line_open": 7,
      "line_close": 6.5,
-     "p_home_open": 0.3689,
+     "p_home_open": 0.2547,
      "p_home_close": 0.2695,
      "cover_home_close": 0.5
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
-     "line_open": 3.5,
-     "line_open_price": [
-      -107,
-      -112
-     ],
-     "line_close": 6.5,
-     "line_close_price": [
-      -107,
-      -112
-     ],
-     "total_open": 40.5,
-     "total_close": 39.5,
-     "p_home_implied_open": 0.3689,
-     "p_home_implied_close": 0.2695
-    }
-   },
-   {
-    "id": "2026_12_ATL_MIN",
-    "week": 12,
-    "h": "MIN",
-    "a": "ATL",
-    "spread": -6.5,
-    "hwp": 0.7305,
-    "pick": "MIN",
-    "p": 0.7305,
-    "nfelo": {
-     "line_open": -6.5,
-     "line_close": -6.5,
-     "p_home_open": 0.7305,
-     "p_home_close": 0.7305,
-     "cover_home_close": 0.5
-    },
-    "market": {
-     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
-     "line_open": -6.5,
-     "line_open_price": [
-      -112,
-      -108
-     ],
-     "line_close": -6.5,
-     "line_close_price": [
-      -111,
-      -108
-     ],
-     "total_open": 41.5,
-     "total_close": 41.5,
-     "p_home_implied_open": 0.7305,
-     "p_home_implied_close": 0.7305
-    }
-   },
-   {
-    "id": "2026_12_OAK_CLE",
-    "week": 12,
-    "h": "CLE",
-    "a": "OAK",
-    "spread": -6.5,
-    "hwp": 0.7305,
-    "pick": "CLE",
-    "p": 0.7305,
-    "nfelo": {
-     "line_open": -4.5,
-     "line_close": -6.5,
-     "p_home_open": 0.666,
-     "p_home_close": 0.7305,
-     "cover_home_close": 0.5
-    },
-    "market": {
-     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
-     "line_open": -4.5,
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": 7,
      "line_open_price": [
       -105,
       -114
      ],
-     "line_close": -6.5,
-     "line_close_price": [
-      -105,
-      -114
-     ],
-     "total_open": 41.5,
-     "total_close": 37.5,
-     "p_home_implied_open": 0.666,
-     "p_home_implied_close": 0.7305
-    }
-   },
-   {
-    "id": "2026_12_WAS_ARI",
-    "week": 12,
-    "h": "ARI",
-    "a": "WAS",
-    "spread": 6.5,
-    "hwp": 0.2977,
-    "pick": "WAS",
-    "p": 0.7023,
-    "nfelo": {
-     "line_open": 6,
-     "line_close": 5.5,
-     "p_home_open": 0.2854,
-     "p_home_close": 0.2977,
-     "cover_home_close": 0.5537
-    },
-    "market": {
-     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
-     "line_open": 7.5,
-     "line_open_price": [
-      -110,
-      -109
-     ],
      "line_close": 6.5,
      "line_close_price": [
-      -108,
-      -113
-     ],
-     "total_open": 42.5,
-     "total_close": 42,
-     "p_home_implied_open": 0.2404,
-     "p_home_implied_close": 0.2695
-    }
-   },
-   {
-    "id": "2026_12_GB_LAR",
-    "week": 12,
-    "h": "LAR",
-    "a": "GB",
-    "spread": -2.5,
-    "hwp": 0.6708,
-    "pick": "LAR",
-    "p": 0.6708,
-    "nfelo": {
-     "line_open": -4.5,
-     "line_close": -4.5,
-     "p_home_open": 0.6708,
-     "p_home_close": 0.6708,
-     "cover_home_close": 0.6232
-    },
-    "market": {
-     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
-     "line_open": -2.5,
-     "line_open_price": [
-      -110,
-      -108
-     ],
-     "line_close": -2.5,
-     "line_close_price": [
-      -114,
-      -104
+      -109,
+      -110
      ],
      "total_open": 43.5,
-     "total_close": 43.5,
-     "p_home_implied_open": 0.5947,
-     "p_home_implied_close": 0.5947
+     "total_close": 43,
+     "p_home_implied_open": 0.2547,
+     "p_home_implied_close": 0.2695
     }
    },
    {
-    "id": "2026_12_DEN_PIT",
-    "week": 12,
-    "h": "PIT",
-    "a": "DEN",
+    "id": "2026_13_LAC_TB",
+    "week": 13,
+    "h": "TB",
+    "a": "LAC",
+    "spread": -7,
+    "hwp": 0.7015,
+    "pick": "TB",
+    "p": 0.7015,
+    "nfelo": {
+     "line_open": -5.5,
+     "line_close": -5.5,
+     "p_home_open": 0.7015,
+     "p_home_close": 0.7015,
+     "cover_home_close": 0.3748
+    },
+    "market": {
+     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": -7,
+     "line_open_price": [
+      -112,
+      -107
+     ],
+     "line_close": -7,
+     "line_close_price": [
+      -111,
+      -106
+     ],
+     "total_open": 40.5,
+     "total_close": 40.5,
+     "p_home_implied_open": 0.7453,
+     "p_home_implied_close": 0.7453
+    }
+   },
+   {
+    "id": "2026_13_DET_ATL",
+    "week": 13,
+    "h": "ATL",
+    "a": "DET",
+    "spread": 5.5,
+    "hwp": 0.3008,
+    "pick": "DET",
+    "p": 0.6992,
+    "nfelo": {
+     "line_open": 5.5,
+     "line_close": 5.5,
+     "p_home_open": 0.3008,
+     "p_home_close": 0.3008,
+     "cover_home_close": 0.5
+    },
+    "market": {
+     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": 5.5,
+     "line_open_price": [
+      -112,
+      -107
+     ],
+     "line_close": 5.5,
+     "line_close_price": [
+      -110,
+      -108
+     ],
+     "total_open": 52.5,
+     "total_close": 54.5,
+     "p_home_implied_open": 0.3008,
+     "p_home_implied_close": 0.3008
+    }
+   },
+   {
+    "id": "2026_13_WAS_TEN",
+    "week": 13,
+    "h": "TEN",
+    "a": "WAS",
     "spread": 4.5,
     "hwp": 0.334,
-    "pick": "DEN",
+    "pick": "WAS",
     "p": 0.666,
     "nfelo": {
-     "line_open": 3,
+     "line_open": 5.5,
      "line_close": 4.5,
-     "p_home_open": 0.387,
+     "p_home_open": 0.3008,
      "p_home_close": 0.334,
      "cover_home_close": 0.5
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
-     "line_open": 3,
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": 5.5,
      "line_open_price": [
-      -115,
-      -104
+      -110,
+      -109
      ],
      "line_close": 4.5,
      "line_close_price": [
-      -104,
+      -106,
       -113
      ],
-     "total_open": 38.5,
-     "total_close": 37,
-     "p_home_implied_open": 0.387,
+     "total_open": 48.5,
+     "total_close": 45.5,
+     "p_home_implied_open": 0.3008,
      "p_home_implied_close": 0.334
     }
    },
    {
-    "id": "2026_12_NE_LAC",
-    "week": 12,
-    "h": "LAC",
-    "a": "NE",
-    "spread": 3.5,
-    "hwp": 0.3943,
-    "pick": "NE",
-    "p": 0.6057,
+    "id": "2026_13_GB_NO",
+    "week": 13,
+    "h": "NO",
+    "a": "GB",
+    "spread": 6.5,
+    "hwp": 0.3354,
+    "pick": "GB",
+    "p": 0.6646,
     "nfelo": {
-     "line_open": 0.5,
-     "line_close": 3,
-     "p_home_open": 0.4755,
-     "p_home_close": 0.3943,
-     "cover_home_close": 0.5543
+     "line_open": 5,
+     "line_close": 4.5,
+     "p_home_open": 0.3218,
+     "p_home_close": 0.3354,
+     "cover_home_close": 0.5827
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
-     "line_open": -1.5,
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": 7,
      "line_open_price": [
-      -103,
-      -116
-     ],
-     "line_close": 3.5,
-     "line_close_price": [
-      -117,
-      -102
-     ],
-     "total_open": 35.5,
-     "total_close": 36.5,
-     "p_home_implied_open": 0.5573,
-     "p_home_implied_close": 0.3689
-    }
-   },
-   {
-    "id": "2026_12_SEA_SF",
-    "week": 12,
-    "h": "SF",
-    "a": "SEA",
-    "spread": 1.5,
-    "hwp": 0.4085,
-    "pick": "SEA",
-    "p": 0.5915,
-    "nfelo": {
-     "line_open": -1,
-     "line_close": 2.5,
-     "p_home_open": 0.5329,
-     "p_home_close": 0.4085,
-     "cover_home_close": 0.4537
-    },
-    "market": {
-     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
-     "line_open": -3,
-     "line_open_price": [
-      -121,
-      101
-     ],
-     "line_close": 1.5,
-     "line_close_price": [
       -111,
-      -109
+      -108
      ],
-     "total_open": 46.5,
-     "total_close": 40.5,
-     "p_home_implied_open": 0.613,
-     "p_home_implied_close": 0.4427
-    }
-   },
-   {
-    "id": "2026_12_NYG_IND",
-    "week": 12,
-    "h": "IND",
-    "a": "NYG",
-    "spread": 4,
-    "hwp": 0.4292,
-    "pick": "NYG",
-    "p": 0.5708,
-    "nfelo": {
-     "line_open": 4.5,
-     "line_close": 2,
-     "p_home_open": 0.3388,
-     "p_home_close": 0.4292,
-     "cover_home_close": 0.6096
-    },
-    "market": {
-     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
-     "line_open": 6.5,
-     "line_open_price": [
-      -104,
-      -115
-     ],
-     "line_close": 4,
+     "line_close": 6.5,
      "line_close_price": [
       -108,
-      -117
+      -111
      ],
-     "total_open": 41.5,
-     "total_close": 41.5,
-     "p_home_implied_open": 0.2695,
-     "p_home_implied_close": 0.3513
-    }
-   },
-   {
-    "id": "2026_12_CAR_TB",
-    "week": 12,
-    "h": "TB",
-    "a": "CAR",
-    "spread": -3.5,
-    "hwp": 0.5652,
-    "pick": "TB",
-    "p": 0.5652,
-    "nfelo": {
-     "line_open": -1.5,
-     "line_close": -1.5,
-     "p_home_open": 0.5489,
-     "p_home_close": 0.5652,
-     "cover_home_close": 0.3803
-    },
-    "market": {
-     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
-     "line_open": -3,
-     "line_open_price": [
-      -102,
-      -117
-     ],
-     "line_close": -3.5,
-     "line_close_price": [
-      -102,
-      -114
-     ],
-     "total_open": 43.5,
+     "total_open": 44.5,
      "total_close": 43.5,
-     "p_home_implied_open": 0.613,
-     "p_home_implied_close": 0.6311
+     "p_home_implied_open": 0.2547,
+     "p_home_implied_close": 0.2695
     }
    },
    {
-    "id": "2026_12_KC_BUF",
-    "week": 12,
-    "h": "BUF",
-    "a": "KC",
-    "spread": -3,
-    "hwp": 0.544,
-    "pick": "BUF",
-    "p": 0.544,
+    "id": "2026_13_SF_NYG",
+    "week": 13,
+    "h": "NYG",
+    "a": "SF",
+    "spread": 6.5,
+    "hwp": 0.3383,
+    "pick": "SF",
+    "p": 0.6617,
     "nfelo": {
-     "line_open": -1,
-     "line_close": -1,
-     "p_home_open": 0.544,
-     "p_home_close": 0.544,
-     "cover_home_close": 0.3462
+     "line_open": 4,
+     "line_close": 4.5,
+     "p_home_open": 0.3562,
+     "p_home_close": 0.3383,
+     "cover_home_close": 0.5828
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
-     "line_open": -3,
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": 6,
      "line_open_price": [
-      100,
-      -120
+      -112,
+      -107
      ],
-     "line_close": -3,
+     "line_close": 6.5,
      "line_close_price": [
-      -105,
+      -112,
+      -106
+     ],
+     "total_open": 45.5,
+     "total_close": 46.5,
+     "p_home_implied_open": 0.2849,
+     "p_home_implied_close": 0.2695
+    }
+   },
+   {
+    "id": "2026_13_CAR_MIN",
+    "week": 13,
+    "h": "MIN",
+    "a": "CAR",
+    "spread": -6.5,
+    "hwp": 0.6612,
+    "pick": "MIN",
+    "p": 0.6612,
+    "nfelo": {
+     "line_open": -4.5,
+     "line_close": -4.5,
+     "p_home_open": 0.6612,
+     "p_home_close": 0.6612,
+     "cover_home_close": 0.4172
+    },
+    "market": {
+     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": -6.5,
+     "line_open_price": [
+      -110,
       -110
      ],
-     "total_open": 47.5,
-     "total_close": 46,
-     "p_home_implied_open": 0.613,
-     "p_home_implied_close": 0.613
+     "line_close": -6.5,
+     "line_close_price": [
+      -106,
+      -112
+     ],
+     "total_open": 43.5,
+     "total_close": 44,
+     "p_home_implied_open": 0.7305,
+     "p_home_implied_close": 0.7305
     }
    },
    {
-    "id": "2026_12_CHI_DET",
-    "week": 12,
-    "h": "DET",
-    "a": "CHI",
-    "spread": 1.5,
-    "hwp": 0.5245,
-    "pick": "DET",
-    "p": 0.5245,
+    "id": "2026_13_DAL_SEA",
+    "week": 13,
+    "h": "SEA",
+    "a": "DAL",
+    "spread": -6.5,
+    "hwp": 0.6612,
+    "pick": "SEA",
+    "p": 0.6612,
     "nfelo": {
-     "line_open": 0.5,
-     "line_close": -0.5,
-     "p_home_open": 0.4862,
-     "p_home_close": 0.5245,
-     "cover_home_close": 0.5538
+     "line_open": -4.5,
+     "line_close": -4.5,
+     "p_home_open": 0.6612,
+     "p_home_close": 0.6612,
+     "cover_home_close": 0.4172
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
-     "line_open": 2.5,
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": -6.5,
+     "line_open_price": [
+      -115,
+      -105
+     ],
+     "line_close": -6.5,
+     "line_close_price": [
+      -114,
+      -105
+     ],
+     "total_open": 51.5,
+     "total_close": 51.5,
+     "p_home_implied_open": 0.7305,
+     "p_home_implied_close": 0.7305
+    }
+   },
+   {
+    "id": "2026_13_PHI_ARI",
+    "week": 13,
+    "h": "ARI",
+    "a": "PHI",
+    "spread": 4.5,
+    "hwp": 0.3853,
+    "pick": "PHI",
+    "p": 0.6147,
+    "nfelo": {
+     "line_open": 3,
+     "line_close": 3,
+     "p_home_open": 0.3853,
+     "p_home_close": 0.3853,
+     "cover_home_close": 0.5897
+    },
+    "market": {
+     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": 4.5,
      "line_open_price": [
       -106,
       -114
      ],
-     "line_close": 1.5,
+     "line_close": 4.5,
      "line_close_price": [
-      -111,
-      -109
+      -108,
+      -110
      ],
-     "total_open": 55.5,
-     "total_close": 56.5,
+     "total_open": 38.5,
+     "total_close": 38.5,
+     "p_home_implied_open": 0.334,
+     "p_home_implied_close": 0.334
+    }
+   },
+   {
+    "id": "2026_13_HOU_PIT",
+    "week": 13,
+    "h": "PIT",
+    "a": "HOU",
+    "spread": 2.5,
+    "hwp": 0.4053,
+    "pick": "HOU",
+    "p": 0.5947,
+    "nfelo": {
+     "line_open": 2.5,
+     "line_close": 2.5,
+     "p_home_open": 0.4053,
+     "p_home_close": 0.4053,
+     "cover_home_close": 0.5
+    },
+    "market": {
+     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": 2.5,
+     "line_open_price": [
+      -102,
+      -118
+     ],
+     "line_close": 2.5,
+     "line_close_price": [
+      -108,
+      -111
+     ],
+     "total_open": 40.5,
+     "total_close": 39.5,
      "p_home_implied_open": 0.4053,
-     "p_home_implied_close": 0.4427
+     "p_home_implied_close": 0.4053
+    }
+   },
+   {
+    "id": "2026_13_JAX_CHI",
+    "week": 13,
+    "h": "CHI",
+    "a": "JAX",
+    "spread": -3.5,
+    "hwp": 0.552,
+    "pick": "CHI",
+    "p": 0.552,
+    "nfelo": {
+     "line_open": -1.5,
+     "line_close": -1.5,
+     "p_home_open": 0.552,
+     "p_home_close": 0.552,
+     "cover_home_close": 0.3798
+    },
+    "market": {
+     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": -3.5,
+     "line_open_price": [
+      -107,
+      -112
+     ],
+     "line_close": -3.5,
+     "line_close_price": [
+      -107,
+      -111
+     ],
+     "total_open": 47.5,
+     "total_close": 47,
+     "p_home_implied_open": 0.6311,
+     "p_home_implied_close": 0.6311
+    }
+   },
+   {
+    "id": "2026_13_KC_LAR",
+    "week": 13,
+    "h": "LAR",
+    "a": "KC",
+    "spread": 2.5,
+    "hwp": 0.4862,
+    "pick": "KC",
+    "p": 0.5138,
+    "nfelo": {
+     "line_open": 0.5,
+     "line_close": 0.5,
+     "p_home_open": 0.4862,
+     "p_home_close": 0.4862,
+     "cover_home_close": 0.5444
+    },
+    "market": {
+     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": 2.5,
+     "line_open_price": [
+      -113,
+      -106
+     ],
+     "line_close": 2.5,
+     "line_close_price": [
+      -112,
+      -107
+     ],
+     "total_open": 43.5,
+     "total_close": 42.5,
+     "p_home_implied_open": 0.4053,
+     "p_home_implied_close": 0.4053
     }
    }
   ],
-  "upcoming_week": 12,
+  "upcoming_week": 13,
   "games": [
    {
     "id": "2026_01_CLE_JAX",
@@ -3158,7 +3088,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -8.5,
      "line_open_price": [
       -109,
@@ -3181,19 +3111,19 @@
     "h": "LAC",
     "a": "ARI",
     "spread": -9.5,
-    "hwp": 0.7811,
+    "hwp": 0.7815,
     "pick": "LAC",
-    "p": 0.7811,
+    "p": 0.7815,
     "nfelo": {
      "line_open": -8.5,
      "line_close": -8.5,
-     "p_home_open": 0.7881,
-     "p_home_close": 0.7811,
+     "p_home_open": 0.7884,
+     "p_home_close": 0.7815,
      "cover_home_close": 0.4824
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -10,
      "line_open_price": [
       -105,
@@ -3228,7 +3158,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -7,
      "line_open_price": [
       -113,
@@ -3263,7 +3193,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3.5,
      "line_open_price": [
       -102,
@@ -3286,19 +3216,19 @@
     "h": "PHI",
     "a": "WAS",
     "spread": -6,
-    "hwp": 0.6692,
+    "hwp": 0.6697,
     "pick": "PHI",
-    "p": 0.6692,
+    "p": 0.6697,
     "nfelo": {
      "line_open": -4,
      "line_close": -4.5,
-     "p_home_open": 0.6536,
-     "p_home_close": 0.6692,
+     "p_home_open": 0.654,
+     "p_home_close": 0.6697,
      "cover_home_close": 0.4175
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -5.5,
      "line_open_price": [
       -108,
@@ -3333,7 +3263,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3.5,
      "line_open_price": [
       -101,
@@ -3368,7 +3298,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3.5,
      "line_open_price": [
       -113,
@@ -3403,7 +3333,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 2.5,
      "line_open_price": [
       101,
@@ -3438,7 +3368,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 3.5,
      "line_open_price": [
       -115,
@@ -3473,7 +3403,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3.5,
      "line_open_price": [
       -105,
@@ -3508,7 +3438,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 3,
      "line_open_price": [
       -112,
@@ -3531,19 +3461,19 @@
     "h": "LAR",
     "a": "SF",
     "spread": -3.5,
-    "hwp": 0.5805,
+    "hwp": 0.5825,
     "pick": "LAR",
-    "p": 0.5805,
+    "p": 0.5825,
     "nfelo": {
      "line_open": -2,
      "line_close": -2,
-     "p_home_open": 0.5805,
-     "p_home_close": 0.5805,
-     "cover_home_close": 0.3906
+     "p_home_open": 0.5825,
+     "p_home_close": 0.5825,
+     "cover_home_close": 0.3907
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3.5,
      "line_open_price": [
       -110,
@@ -3578,7 +3508,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 1.5,
      "line_open_price": [
       -118,
@@ -3613,7 +3543,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -1.5,
      "line_open_price": [
       -110,
@@ -3636,19 +3566,19 @@
     "h": "KC",
     "a": "DEN",
     "spread": -2.5,
-    "hwp": 0.5434,
+    "hwp": 0.543,
     "pick": "KC",
-    "p": 0.5434,
+    "p": 0.543,
     "nfelo": {
      "line_open": -1.5,
      "line_close": -1,
-     "p_home_open": 0.5538,
-     "p_home_close": 0.5434,
-     "cover_home_close": 0.4307
+     "p_home_open": 0.5534,
+     "p_home_close": 0.543,
+     "cover_home_close": 0.4311
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3,
      "line_open_price": [
       -107,
@@ -3683,7 +3613,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -1.5,
      "line_open_price": [
       -111,
@@ -3706,19 +3636,19 @@
     "h": "SF",
     "a": "MIA",
     "spread": -13,
-    "hwp": 0.8544,
+    "hwp": 0.8545,
     "pick": "SF",
-    "p": 0.8544,
+    "p": 0.8545,
     "nfelo": {
      "line_open": -12,
      "line_close": -11.5,
-     "p_home_open": 0.8596,
-     "p_home_close": 0.8544,
-     "cover_home_close": 0.4485
+     "p_home_open": 0.8598,
+     "p_home_close": 0.8545,
+     "cover_home_close": 0.4486
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -13.5,
      "line_open_price": [
       -105,
@@ -3753,7 +3683,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -8.5,
      "line_open_price": [
       -110,
@@ -3788,7 +3718,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -8.5,
      "line_open_price": [
       -112,
@@ -3823,7 +3753,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 7,
      "line_open_price": [
       -110,
@@ -3858,7 +3788,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -7,
      "line_open_price": [
       -115,
@@ -3893,7 +3823,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 4.5,
      "line_open_price": [
       -115,
@@ -3928,7 +3858,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -4.5,
      "line_open_price": [
       -108,
@@ -3963,7 +3893,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -6.5,
      "line_open_price": [
       -120,
@@ -3986,19 +3916,19 @@
     "h": "LAC",
     "a": "OAK",
     "spread": -6.5,
-    "hwp": 0.687,
+    "hwp": 0.6876,
     "pick": "LAC",
-    "p": 0.687,
+    "p": 0.6876,
     "nfelo": {
      "line_open": -5.5,
      "line_close": -5,
-     "p_home_open": 0.696,
-     "p_home_close": 0.687,
+     "p_home_open": 0.6965,
+     "p_home_close": 0.6876,
      "cover_home_close": 0.4318
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -7,
      "line_open_price": [
       -105,
@@ -4033,7 +3963,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -5.5,
      "line_open_price": [
       -110,
@@ -4068,7 +3998,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -5.5,
      "line_open_price": [
       -110,
@@ -4103,7 +4033,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3.5,
      "line_open_price": [
       -112,
@@ -4138,7 +4068,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 4.5,
      "line_open_price": [
       -118,
@@ -4173,7 +4103,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 1.5,
      "line_open_price": [
       -112,
@@ -4196,19 +4126,19 @@
     "h": "HOU",
     "a": "CIN",
     "spread": -3,
-    "hwp": 0.5329,
+    "hwp": 0.5332,
     "pick": "HOU",
-    "p": 0.5329,
+    "p": 0.5332,
     "nfelo": {
      "line_open": -1,
      "line_close": -1,
-     "p_home_open": 0.5329,
-     "p_home_close": 0.5329,
-     "cover_home_close": 0.3544
+     "p_home_open": 0.5332,
+     "p_home_close": 0.5332,
+     "cover_home_close": 0.3541
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3,
      "line_open_price": [
       -105,
@@ -4231,19 +4161,19 @@
     "h": "DEN",
     "a": "JAX",
     "spread": -2.5,
-    "hwp": 0.5165,
+    "hwp": 0.5168,
     "pick": "DEN",
-    "p": 0.5165,
+    "p": 0.5168,
     "nfelo": {
      "line_open": -0.5,
      "line_close": -0.5,
-     "p_home_open": 0.5165,
-     "p_home_close": 0.5165,
-     "cover_home_close": 0.4598
+     "p_home_open": 0.5168,
+     "p_home_close": 0.5168,
+     "cover_home_close": 0.46
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -2.5,
      "line_open_price": [
       -110,
@@ -4266,19 +4196,19 @@
     "h": "MIA",
     "a": "KC",
     "spread": 9.5,
-    "hwp": 0.1915,
+    "hwp": 0.1912,
     "pick": "KC",
-    "p": 0.8085,
+    "p": 0.8088,
     "nfelo": {
      "line_open": 10,
      "line_close": 9.5,
-     "p_home_open": 0.1809,
-     "p_home_close": 0.1915,
+     "p_home_open": 0.1807,
+     "p_home_close": 0.1912,
      "cover_home_close": 0.5
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 11.5,
      "line_open_price": [
       -112,
@@ -4301,19 +4231,19 @@
     "h": "DET",
     "a": "NYJ",
     "spread": -7,
-    "hwp": 0.786,
+    "hwp": 0.7862,
     "pick": "DET",
-    "p": 0.786,
+    "p": 0.7862,
     "nfelo": {
      "line_open": -8,
      "line_close": -8.5,
-     "p_home_open": 0.7787,
-     "p_home_close": 0.786,
+     "p_home_open": 0.7789,
+     "p_home_close": 0.7862,
      "cover_home_close": 0.531
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -6.5,
      "line_open_price": [
       -110,
@@ -4336,19 +4266,19 @@
     "h": "BUF",
     "a": "LAC",
     "spread": -7,
-    "hwp": 0.7844,
+    "hwp": 0.7842,
     "pick": "BUF",
-    "p": 0.7844,
+    "p": 0.7842,
     "nfelo": {
      "line_open": -8.5,
      "line_close": -8.5,
-     "p_home_open": 0.7844,
-     "p_home_close": 0.7844,
+     "p_home_open": 0.7842,
+     "p_home_close": 0.7842,
      "cover_home_close": 0.5307
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -7,
      "line_open_price": [
       -112,
@@ -4371,19 +4301,19 @@
     "h": "SF",
     "a": "ARI",
     "spread": -7.5,
-    "hwp": 0.7668,
+    "hwp": 0.7661,
     "pick": "SF",
-    "p": 0.7668,
+    "p": 0.7661,
     "nfelo": {
      "line_open": -9,
-     "line_close": -8,
-     "p_home_open": 0.7993,
-     "p_home_close": 0.7668,
-     "cover_home_close": 0.5186
+     "line_close": -7.5,
+     "p_home_open": 0.7983,
+     "p_home_close": 0.7661,
+     "cover_home_close": 0.5
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -8.5,
      "line_open_price": [
       -105,
@@ -4418,7 +4348,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 7,
      "line_open_price": [
       -115,
@@ -4453,7 +4383,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -6,
      "line_open_price": [
       -112,
@@ -4488,7 +4418,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 3.5,
      "line_open_price": [
       -105,
@@ -4523,7 +4453,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 3,
      "line_open_price": [
       -112,
@@ -4558,7 +4488,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3,
      "line_open_price": [
       -120,
@@ -4581,19 +4511,19 @@
     "h": "CHI",
     "a": "PHI",
     "spread": 3.5,
-    "hwp": 0.3835,
+    "hwp": 0.3779,
     "pick": "PHI",
-    "p": 0.6165,
+    "p": 0.6221,
     "nfelo": {
      "line_open": 2.5,
-     "line_close": 3,
-     "p_home_open": 0.4073,
-     "p_home_close": 0.3835,
-     "cover_home_close": 0.5547
+     "line_close": 3.5,
+     "p_home_open": 0.4005,
+     "p_home_close": 0.3779,
+     "cover_home_close": 0.5
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 3,
      "line_open_price": [
       -102,
@@ -4628,7 +4558,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 2.5,
      "line_open_price": [
       100,
@@ -4663,7 +4593,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3.5,
      "line_open_price": [
       -115,
@@ -4698,7 +4628,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 2.5,
      "line_open_price": [
       -105,
@@ -4733,7 +4663,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 1.5,
      "line_open_price": [
       -110,
@@ -4768,7 +4698,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 2.5,
      "line_open_price": [
       -115,
@@ -4803,7 +4733,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3,
      "line_open_price": [
       -108,
@@ -4838,7 +4768,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -11.5,
      "line_open_price": [
       -110,
@@ -4873,7 +4803,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -10.5,
      "line_open_price": [
       -110,
@@ -4908,7 +4838,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -6.5,
      "line_open_price": [
       -115,
@@ -4943,7 +4873,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -7,
      "line_open_price": [
       -111,
@@ -4978,7 +4908,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 3.5,
      "line_open_price": [
       -110,
@@ -5013,7 +4943,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 4.5,
      "line_open_price": [
       -110,
@@ -5048,7 +4978,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 3.5,
      "line_open_price": [
       -110,
@@ -5071,19 +5001,19 @@
     "h": "CLE",
     "a": "PIT",
     "spread": 2.5,
-    "hwp": 0.3569,
+    "hwp": 0.3568,
     "pick": "PIT",
-    "p": 0.6431,
+    "p": 0.6432,
     "nfelo": {
      "line_open": 4,
      "line_close": 4,
-     "p_home_open": 0.3569,
-     "p_home_close": 0.3569,
-     "cover_home_close": 0.4013
+     "p_home_open": 0.3568,
+     "p_home_close": 0.3568,
+     "cover_home_close": 0.4012
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 2.5,
      "line_open_price": [
       -100,
@@ -5118,7 +5048,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3.5,
      "line_open_price": [
       -107,
@@ -5141,19 +5071,19 @@
     "h": "PHI",
     "a": "LAR",
     "spread": 3.5,
-    "hwp": 0.3691,
+    "hwp": 0.3689,
     "pick": "LAR",
-    "p": 0.6309,
+    "p": 0.6311,
     "nfelo": {
      "line_open": 2.5,
      "line_close": 3.5,
-     "p_home_open": 0.4056,
-     "p_home_close": 0.3691,
+     "p_home_open": 0.4053,
+     "p_home_close": 0.3689,
      "cover_home_close": 0.5
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 2.5,
      "line_open_price": [
       -100,
@@ -5188,7 +5118,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3,
      "line_open_price": [
       -110,
@@ -5223,7 +5153,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -2.5,
      "line_open_price": [
       -113,
@@ -5258,7 +5188,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 3.5,
      "line_open_price": [
       -107,
@@ -5293,7 +5223,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -2.5,
      "line_open_price": [
       -119,
@@ -5322,13 +5252,13 @@
     "nfelo": {
      "line_open": -0.5,
      "line_close": -1,
-     "p_home_open": 0.5243,
+     "p_home_open": 0.5244,
      "p_home_close": 0.5406,
      "cover_home_close": 0.3487
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -2.5,
      "line_open_price": [
       -113,
@@ -5363,7 +5293,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 1.5,
      "line_open_price": [
       -115,
@@ -5398,7 +5328,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -9.5,
      "line_open_price": [
       -105,
@@ -5433,7 +5363,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 7,
      "line_open_price": [
       -108,
@@ -5468,7 +5398,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -6.5,
      "line_open_price": [
       -108,
@@ -5503,7 +5433,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 4.5,
      "line_open_price": [
       -115,
@@ -5526,19 +5456,19 @@
     "h": "NE",
     "a": "OAK",
     "spread": -3.5,
-    "hwp": 0.6957,
+    "hwp": 0.6952,
     "pick": "NE",
-    "p": 0.6957,
+    "p": 0.6952,
     "nfelo": {
      "line_open": -5.5,
      "line_close": -5.5,
-     "p_home_open": 0.6957,
-     "p_home_close": 0.6957,
-     "cover_home_close": 0.5604
+     "p_home_open": 0.6952,
+     "p_home_close": 0.6952,
+     "cover_home_close": 0.5603
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3.5,
      "line_open_price": [
       -110,
@@ -5561,19 +5491,19 @@
     "h": "TEN",
     "a": "HOU",
     "spread": 6.5,
-    "hwp": 0.3212,
+    "hwp": 0.3206,
     "pick": "HOU",
-    "p": 0.6788,
+    "p": 0.6794,
     "nfelo": {
      "line_open": 5,
      "line_close": 5,
-     "p_home_open": 0.3118,
-     "p_home_close": 0.3212,
+     "p_home_open": 0.3112,
+     "p_home_close": 0.3206,
      "cover_home_close": 0.5683
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 7,
      "line_open_price": [
       -115,
@@ -5608,7 +5538,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 2.5,
      "line_open_price": [
       -112,
@@ -5643,7 +5573,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -2.5,
      "line_open_price": [
       -118,
@@ -5666,19 +5596,19 @@
     "h": "LAC",
     "a": "DEN",
     "spread": 3.5,
-    "hwp": 0.37,
+    "hwp": 0.3753,
     "pick": "DEN",
-    "p": 0.63,
+    "p": 0.6247,
     "nfelo": {
      "line_open": 3.5,
      "line_close": 3.5,
-     "p_home_open": 0.37,
-     "p_home_close": 0.37,
+     "p_home_open": 0.3753,
+     "p_home_close": 0.3753,
      "cover_home_close": 0.5
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 3.5,
      "line_open_price": [
       -115,
@@ -5713,7 +5643,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 1.5,
      "line_open_price": [
       -110,
@@ -5748,7 +5678,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -1.5,
      "line_open_price": [
       -115,
@@ -5771,19 +5701,19 @@
     "h": "WAS",
     "a": "NYG",
     "spread": -3.5,
-    "hwp": 0.564,
+    "hwp": 0.5643,
     "pick": "WAS",
-    "p": 0.564,
+    "p": 0.5643,
     "nfelo": {
-     "line_open": -1,
+     "line_open": -1.5,
      "line_close": -1.5,
-     "p_home_open": 0.5477,
-     "p_home_close": 0.564,
+     "p_home_open": 0.5481,
+     "p_home_close": 0.5643,
      "cover_home_close": 0.3802
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3,
      "line_open_price": [
       -115,
@@ -5806,19 +5736,19 @@
     "h": "SEA",
     "a": "SF",
     "spread": -3,
-    "hwp": 0.5559,
+    "hwp": 0.5555,
     "pick": "SEA",
-    "p": 0.5559,
+    "p": 0.5555,
     "nfelo": {
      "line_open": -1,
      "line_close": -1.5,
-     "p_home_open": 0.5391,
-     "p_home_close": 0.5559,
+     "p_home_open": 0.5388,
+     "p_home_close": 0.5555,
      "cover_home_close": 0.3799
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -2.5,
      "line_open_price": [
       -120,
@@ -5841,19 +5771,19 @@
     "h": "PIT",
     "a": "IND",
     "spread": -3,
-    "hwp": 0.5338,
+    "hwp": 0.5337,
     "pick": "PIT",
-    "p": 0.5338,
+    "p": 0.5337,
     "nfelo": {
      "line_open": -0.5,
      "line_close": -1,
      "p_home_open": 0.5138,
-     "p_home_close": 0.5338,
+     "p_home_close": 0.5337,
      "cover_home_close": 0.3538
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -2.5,
      "line_open_price": [
       -110,
@@ -5884,11 +5814,11 @@
      "line_close": -0.5,
      "p_home_open": 0.4671,
      "p_home_close": 0.5129,
-     "cover_home_close": 0.5426
+     "cover_home_close": 0.5425
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 3,
      "line_open_price": [
       -115,
@@ -5923,7 +5853,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -13,
      "line_open_price": [
       -108,
@@ -5958,7 +5888,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -7.5,
      "line_open_price": [
       -103,
@@ -5993,7 +5923,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -7.5,
      "line_open_price": [
       -108,
@@ -6028,7 +5958,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -7,
      "line_open_price": [
       -108,
@@ -6051,19 +5981,19 @@
     "h": "KC",
     "a": "LAC",
     "spread": -7.5,
-    "hwp": 0.7204,
+    "hwp": 0.7199,
     "pick": "KC",
-    "p": 0.7204,
+    "p": 0.7199,
     "nfelo": {
      "line_open": -6.5,
      "line_close": -6,
-     "p_home_open": 0.7339,
-     "p_home_close": 0.7204,
+     "p_home_open": 0.7335,
+     "p_home_close": 0.7199,
      "cover_home_close": 0.3977
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -8.5,
      "line_open_price": [
       -105,
@@ -6098,7 +6028,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 6,
      "line_open_price": [
       -110,
@@ -6133,7 +6063,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 4.5,
      "line_open_price": [
       -115,
@@ -6168,7 +6098,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 3,
      "line_open_price": [
       -118,
@@ -6191,19 +6121,19 @@
     "h": "PHI",
     "a": "CAR",
     "spread": 3,
-    "hwp": 0.4363,
+    "hwp": 0.437,
     "pick": "CAR",
-    "p": 0.5637,
+    "p": 0.563,
     "nfelo": {
      "line_open": 0.5,
      "line_close": 1.5,
      "p_home_open": 0.4755,
-     "p_home_close": 0.4363,
+     "p_home_close": 0.437,
      "cover_home_close": 0.5281
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -1.5,
      "line_open_price": [
       -105,
@@ -6238,7 +6168,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 3.5,
      "line_open_price": [
       -108,
@@ -6273,7 +6203,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -1.5,
      "line_open_price": [
       -101,
@@ -6296,19 +6226,19 @@
     "h": "DEN",
     "a": "SEA",
     "spread": 2.5,
-    "hwp": 0.4598,
+    "hwp": 0.4603,
     "pick": "SEA",
-    "p": 0.5402,
+    "p": 0.5397,
     "nfelo": {
      "line_open": 1.5,
      "line_close": 1,
-     "p_home_open": 0.4492,
-     "p_home_close": 0.4598,
-     "cover_home_close": 0.5645
+     "p_home_open": 0.4497,
+     "p_home_close": 0.4603,
+     "cover_home_close": 0.564
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 3,
      "line_open_price": [
       -118,
@@ -6331,19 +6261,19 @@
     "h": "NYG",
     "a": "NO",
     "spread": 1.5,
-    "hwp": 0.5204,
+    "hwp": 0.5205,
     "pick": "NYG",
-    "p": 0.5204,
+    "p": 0.5205,
     "nfelo": {
      "line_open": -1,
      "line_close": -0.5,
      "p_home_open": 0.5436,
-     "p_home_close": 0.5204,
-     "cover_home_close": 0.5498
+     "p_home_close": 0.5205,
+     "cover_home_close": 0.5499
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 1,
      "line_open_price": [
       -116,
@@ -6366,19 +6296,19 @@
     "h": "JAX",
     "a": "HOU",
     "spread": -2.5,
-    "hwp": 0.5152,
+    "hwp": 0.515,
     "pick": "JAX",
-    "p": 0.5152,
+    "p": 0.515,
     "nfelo": {
      "line_open": -0.5,
      "line_close": -0.5,
-     "p_home_open": 0.5152,
-     "p_home_close": 0.5152,
-     "cover_home_close": 0.4586
+     "p_home_open": 0.515,
+     "p_home_close": 0.515,
+     "cover_home_close": 0.4584
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -2.5,
      "line_open_price": [
       -115,
@@ -6413,7 +6343,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -10,
      "line_open_price": [
       -108,
@@ -6436,19 +6366,19 @@
     "h": "MIN",
     "a": "IND",
     "spread": -6.5,
-    "hwp": 0.6712,
+    "hwp": 0.6722,
     "pick": "MIN",
-    "p": 0.6712,
+    "p": 0.6722,
     "nfelo": {
      "line_open": -4.5,
      "line_close": -4.5,
-     "p_home_open": 0.6712,
-     "p_home_close": 0.6712,
-     "cover_home_close": 0.4175
+     "p_home_open": 0.6722,
+     "p_home_close": 0.6722,
+     "cover_home_close": 0.4176
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -6.5,
      "line_open_price": [
       -108,
@@ -6483,7 +6413,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 4.5,
      "line_open_price": [
       -110,
@@ -6518,7 +6448,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 4.5,
      "line_open_price": [
       -108,
@@ -6553,7 +6483,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3,
      "line_open_price": [
       -105,
@@ -6588,7 +6518,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 4.5,
      "line_open_price": [
       -115,
@@ -6623,7 +6553,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 3.5,
      "line_open_price": [
       -118,
@@ -6646,19 +6576,19 @@
     "h": "BAL",
     "a": "CIN",
     "spread": 3,
-    "hwp": 0.3905,
+    "hwp": 0.3915,
     "pick": "CIN",
-    "p": 0.6095,
+    "p": 0.6085,
     "nfelo": {
      "line_open": -0.5,
      "line_close": 3,
      "p_home_open": 0.5138,
-     "p_home_close": 0.3905,
+     "p_home_close": 0.3915,
      "cover_home_close": 0.4455
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -2.5,
      "line_open_price": [
       -118,
@@ -6693,7 +6623,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 3.5,
      "line_open_price": [
       -105,
@@ -6716,19 +6646,19 @@
     "h": "NYJ",
     "a": "MIA",
     "spread": -3.5,
-    "hwp": 0.5797,
+    "hwp": 0.5807,
     "pick": "NYJ",
-    "p": 0.5797,
+    "p": 0.5807,
     "nfelo": {
      "line_open": -2.5,
      "line_close": -2,
-     "p_home_open": 0.5965,
-     "p_home_close": 0.5797,
+     "p_home_open": 0.5974,
+     "p_home_close": 0.5807,
      "cover_home_close": 0.3906
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -4.5,
      "line_open_price": [
       -118,
@@ -6751,19 +6681,19 @@
     "h": "CAR",
     "a": "TB",
     "spread": -3,
-    "hwp": 0.573,
+    "hwp": 0.5727,
     "pick": "CAR",
-    "p": 0.573,
+    "p": 0.5727,
     "nfelo": {
      "line_open": -2,
      "line_close": -2,
-     "p_home_open": 0.5838,
-     "p_home_close": 0.573,
+     "p_home_open": 0.5833,
+     "p_home_close": 0.5727,
      "cover_home_close": 0.3904
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3.5,
      "line_open_price": [
       -105,
@@ -6786,19 +6716,19 @@
     "h": "CHI",
     "a": "NE",
     "spread": -3,
-    "hwp": 0.5517,
+    "hwp": 0.5523,
     "pick": "CHI",
-    "p": 0.5517,
+    "p": 0.5523,
     "nfelo": {
      "line_open": -1.5,
      "line_close": -1.5,
-     "p_home_open": 0.5517,
-     "p_home_close": 0.5517,
+     "p_home_open": 0.5523,
+     "p_home_close": 0.5523,
      "cover_home_close": 0.3798
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3,
      "line_open_price": [
       -108,
@@ -6821,19 +6751,19 @@
     "h": "SEA",
     "a": "KC",
     "spread": -3,
-    "hwp": 0.5366,
+    "hwp": 0.5359,
     "pick": "SEA",
-    "p": 0.5366,
+    "p": 0.5359,
     "nfelo": {
      "line_open": -0.5,
      "line_close": -1,
-     "p_home_open": 0.5204,
-     "p_home_close": 0.5366,
-     "cover_home_close": 0.3517
+     "p_home_open": 0.5198,
+     "p_home_close": 0.5359,
+     "cover_home_close": 0.3521
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -2.5,
      "line_open_price": [
       -110,
@@ -6856,19 +6786,19 @@
     "h": "TEN",
     "a": "CLE",
     "spread": 1.5,
-    "hwp": 0.502,
+    "hwp": 0.5012,
     "pick": "TEN",
-    "p": 0.502,
+    "p": 0.5012,
     "nfelo": {
      "line_open": 0,
      "line_close": 0,
-     "p_home_open": 0.502,
-     "p_home_close": 0.502,
-     "cover_home_close": 0.5319
+     "p_home_open": 0.5012,
+     "p_home_close": 0.5012,
+     "cover_home_close": 0.5311
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 1.5,
      "line_open_price": [
       -105,
@@ -6903,7 +6833,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -10,
      "line_open_price": [
       -112,
@@ -6932,13 +6862,13 @@
     "nfelo": {
      "line_open": -7.5,
      "line_close": -10,
-     "p_home_open": 0.7594,
+     "p_home_open": 0.7593,
      "p_home_close": 0.8225,
      "cover_home_close": 0.4727
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -7.5,
      "line_open_price": [
       -112,
@@ -6961,19 +6891,19 @@
     "h": "DAL",
     "a": "ARI",
     "spread": -7,
-    "hwp": 0.7943,
+    "hwp": 0.7944,
     "pick": "DAL",
-    "p": 0.7943,
+    "p": 0.7944,
     "nfelo": {
      "line_open": -8.5,
      "line_close": -9,
-     "p_home_open": 0.7869,
-     "p_home_close": 0.7943,
-     "cover_home_close": 0.5392
+     "p_home_open": 0.787,
+     "p_home_close": 0.7944,
+     "cover_home_close": 0.5393
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -6.5,
      "line_open_price": [
       -107,
@@ -7008,7 +6938,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 7.5,
      "line_open_price": [
       -115,
@@ -7043,7 +6973,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -6.5,
      "line_open_price": [
       -112,
@@ -7072,13 +7002,13 @@
     "nfelo": {
      "line_open": -4.5,
      "line_close": -6,
-     "p_home_open": 0.6658,
+     "p_home_open": 0.6657,
      "p_home_close": 0.715,
      "cover_home_close": 0.4726
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -4.5,
      "line_open_price": [
       -108,
@@ -7101,19 +7031,19 @@
     "h": "PIT",
     "a": "CLE",
     "spread": -3.5,
-    "hwp": 0.68,
+    "hwp": 0.6803,
     "pick": "PIT",
-    "p": 0.68,
+    "p": 0.6803,
     "nfelo": {
      "line_open": -5,
      "line_close": -5,
-     "p_home_open": 0.68,
-     "p_home_close": 0.68,
+     "p_home_open": 0.6803,
+     "p_home_close": 0.6803,
      "cover_home_close": 0.5477
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3.5,
      "line_open_price": [
       -112,
@@ -7148,7 +7078,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3.5,
      "line_open_price": [
       -110,
@@ -7183,7 +7113,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3,
      "line_open_price": [
       -118,
@@ -7218,7 +7148,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3.5,
      "line_open_price": [
       -102,
@@ -7253,7 +7183,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3,
      "line_open_price": [
       -112,
@@ -7288,7 +7218,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -2.5,
      "line_open_price": [
       -105,
@@ -7323,7 +7253,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 1.5,
      "line_open_price": [
       -110,
@@ -7346,19 +7276,19 @@
     "h": "NYJ",
     "a": "OAK",
     "spread": -1.5,
-    "hwp": 0.5264,
+    "hwp": 0.5097,
     "pick": "NYJ",
-    "p": 0.5264,
+    "p": 0.5097,
     "nfelo": {
      "line_open": -0.5,
      "line_close": -0.5,
-     "p_home_open": 0.5264,
-     "p_home_close": 0.5264,
-     "cover_home_close": 0.4973
+     "p_home_open": 0.5097,
+     "p_home_close": 0.5097,
+     "cover_home_close": 0.4812
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -1.5,
      "line_open_price": [
       102,
@@ -7393,7 +7323,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -9.5,
      "line_open_price": [
       -111,
@@ -7428,7 +7358,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -11,
      "line_open_price": [
       -110,
@@ -7451,19 +7381,19 @@
     "h": "BAL",
     "a": "JAX",
     "spread": 8.5,
-    "hwp": 0.2495,
+    "hwp": 0.2501,
     "pick": "JAX",
-    "p": 0.7505,
+    "p": 0.7499,
     "nfelo": {
      "line_open": 7,
      "line_close": 7,
-     "p_home_open": 0.2495,
-     "p_home_close": 0.2495,
+     "p_home_open": 0.2501,
+     "p_home_close": 0.2501,
      "cover_home_close": 0.5772
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 8.5,
      "line_open_price": [
       -110,
@@ -7486,19 +7416,19 @@
     "h": "SF",
     "a": "OAK",
     "spread": -9,
-    "hwp": 0.7413,
+    "hwp": 0.7412,
     "pick": "SF",
-    "p": 0.7413,
+    "p": 0.7412,
     "nfelo": {
      "line_open": -8,
      "line_close": -7,
      "p_home_open": 0.7695,
-     "p_home_close": 0.7413,
+     "p_home_close": 0.7412,
      "cover_home_close": 0.4074
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -10,
      "line_open_price": [
       -112,
@@ -7533,7 +7463,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 7,
      "line_open_price": [
       -110,
@@ -7568,7 +7498,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -6,
      "line_open_price": [
       -108,
@@ -7591,19 +7521,19 @@
     "h": "ATL",
     "a": "CIN",
     "spread": 3.5,
-    "hwp": 0.2963,
+    "hwp": 0.2964,
     "pick": "CIN",
-    "p": 0.7037,
+    "p": 0.7036,
     "nfelo": {
      "line_open": 5,
      "line_close": 5.5,
      "p_home_open": 0.3125,
-     "p_home_close": 0.2963,
+     "p_home_close": 0.2964,
      "cover_home_close": 0.4375
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 3,
      "line_open_price": [
       -105,
@@ -7638,7 +7568,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 4.5,
      "line_open_price": [
       -105,
@@ -7661,19 +7591,19 @@
     "h": "NO",
     "a": "CLE",
     "spread": -4.5,
-    "hwp": 0.6746,
+    "hwp": 0.6752,
     "pick": "NO",
-    "p": 0.6746,
+    "p": 0.6752,
     "nfelo": {
      "line_open": -4.5,
      "line_close": -5,
-     "p_home_open": 0.658,
-     "p_home_close": 0.6746,
+     "p_home_open": 0.6585,
+     "p_home_close": 0.6752,
      "cover_home_close": 0.5155
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -2.5,
      "line_open_price": [
       -112,
@@ -7708,7 +7638,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 5.5,
      "line_open_price": [
       -105,
@@ -7743,7 +7673,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3,
      "line_open_price": [
       -113,
@@ -7778,7 +7708,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 3.5,
      "line_open_price": [
       -118,
@@ -7801,19 +7731,19 @@
     "h": "IND",
     "a": "DAL",
     "spread": 3.5,
-    "hwp": 0.372,
+    "hwp": 0.3717,
     "pick": "DAL",
-    "p": 0.628,
+    "p": 0.6283,
     "nfelo": {
      "line_open": 4,
      "line_close": 3.5,
-     "p_home_open": 0.3522,
-     "p_home_close": 0.372,
+     "p_home_open": 0.352,
+     "p_home_close": 0.3717,
      "cover_home_close": 0.5
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 6,
      "line_open_price": [
       -107,
@@ -7848,7 +7778,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 3,
      "line_open_price": [
       -116,
@@ -7883,7 +7813,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 3.5,
      "line_open_price": [
       -115,
@@ -7918,7 +7848,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 10.5,
      "line_open_price": [
       -111,
@@ -7953,7 +7883,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 9.5,
      "line_open_price": [
       -110,
@@ -7976,19 +7906,19 @@
     "h": "NYJ",
     "a": "BUF",
     "spread": 7.5,
-    "hwp": 0.1916,
+    "hwp": 0.1917,
     "pick": "BUF",
-    "p": 0.8084,
+    "p": 0.8083,
     "nfelo": {
      "line_open": 9.5,
      "line_close": 9.5,
-     "p_home_open": 0.1916,
-     "p_home_close": 0.1916,
+     "p_home_open": 0.1917,
+     "p_home_close": 0.1917,
      "cover_home_close": 0.4533
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 7.5,
      "line_open_price": [
       -119,
@@ -8023,7 +7953,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 3.5,
      "line_open_price": [
       -116,
@@ -8046,19 +7976,19 @@
     "h": "IND",
     "a": "MIA",
     "spread": -4.5,
-    "hwp": 0.698,
+    "hwp": 0.6986,
     "pick": "IND",
-    "p": 0.698,
+    "p": 0.6986,
     "nfelo": {
      "line_open": -4.5,
      "line_close": -5.5,
      "p_home_open": 0.6708,
-     "p_home_close": 0.698,
-     "cover_home_close": 0.5279
+     "p_home_close": 0.6986,
+     "cover_home_close": 0.528
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -2.5,
      "line_open_price": [
       -110,
@@ -8081,19 +8011,19 @@
     "h": "ATL",
     "a": "KC",
     "spread": 3.5,
-    "hwp": 0.3198,
+    "hwp": 0.32,
     "pick": "KC",
-    "p": 0.6802,
+    "p": 0.68,
     "nfelo": {
      "line_open": 5,
      "line_close": 5,
-     "p_home_open": 0.3198,
-     "p_home_close": 0.3198,
+     "p_home_open": 0.32,
+     "p_home_close": 0.32,
      "cover_home_close": 0.4527
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 3.5,
      "line_open_price": [
       -118,
@@ -8116,19 +8046,19 @@
     "h": "CLE",
     "a": "HOU",
     "spread": 3.5,
-    "hwp": 0.3207,
+    "hwp": 0.3206,
     "pick": "HOU",
-    "p": 0.6793,
+    "p": 0.6794,
     "nfelo": {
      "line_open": 6,
      "line_close": 5,
-     "p_home_open": 0.2875,
-     "p_home_close": 0.3207,
+     "p_home_open": 0.2874,
+     "p_home_close": 0.3206,
      "cover_home_close": 0.4529
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 4.5,
      "line_open_price": [
       -105,
@@ -8163,7 +8093,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3.5,
      "line_open_price": [
       -110,
@@ -8186,19 +8116,19 @@
     "h": "BAL",
     "a": "LAC",
     "spread": -4.5,
-    "hwp": 0.5984,
+    "hwp": 0.5983,
     "pick": "BAL",
-    "p": 0.5984,
+    "p": 0.5983,
     "nfelo": {
      "line_open": -3.5,
      "line_close": -2.5,
      "p_home_open": 0.6261,
-     "p_home_close": 0.5984,
+     "p_home_close": 0.5983,
      "cover_home_close": 0.3722
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -5.5,
      "line_open_price": [
       -109,
@@ -8221,19 +8151,19 @@
     "h": "DAL",
     "a": "SF",
     "spread": 3.5,
-    "hwp": 0.4124,
+    "hwp": 0.4126,
     "pick": "SF",
-    "p": 0.5876,
+    "p": 0.5874,
     "nfelo": {
      "line_open": 2.5,
      "line_close": 2.5,
-     "p_home_open": 0.4025,
-     "p_home_close": 0.4124,
+     "p_home_open": 0.4027,
+     "p_home_close": 0.4126,
      "cover_home_close": 0.5964
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 4,
      "line_open_price": [
       -110,
@@ -8256,19 +8186,19 @@
     "h": "DET",
     "a": "NE",
     "spread": -2.5,
-    "hwp": 0.5312,
+    "hwp": 0.5326,
     "pick": "DET",
-    "p": 0.5312,
+    "p": 0.5326,
     "nfelo": {
      "line_open": -1,
      "line_close": -1,
-     "p_home_open": 0.5312,
-     "p_home_close": 0.5312,
-     "cover_home_close": 0.4421
+     "p_home_open": 0.5326,
+     "p_home_close": 0.5326,
+     "cover_home_close": 0.4407
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -2.5,
      "line_open_price": [
       -120,
@@ -8303,7 +8233,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -2.5,
      "line_open_price": [
       -111,
@@ -8326,19 +8256,19 @@
     "h": "GB",
     "a": "MIN",
     "spread": -2.5,
-    "hwp": 0.5194,
+    "hwp": 0.5188,
     "pick": "GB",
-    "p": 0.5194,
+    "p": 0.5188,
     "nfelo": {
      "line_open": -2.5,
      "line_close": -0.5,
      "p_home_open": 0.5895,
-     "p_home_close": 0.5194,
-     "cover_home_close": 0.4625
+     "p_home_close": 0.5188,
+     "cover_home_close": 0.4619
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -4.5,
      "line_open_price": [
       -113,
@@ -8361,19 +8291,19 @@
     "h": "NO",
     "a": "CAR",
     "spread": 1.5,
-    "hwp": 0.4839,
+    "hwp": 0.4846,
     "pick": "CAR",
-    "p": 0.5161,
+    "p": 0.5154,
     "nfelo": {
      "line_open": 0,
      "line_close": 0.5,
-     "p_home_open": 0.5019,
-     "p_home_close": 0.4839,
-     "cover_home_close": 0.5145
+     "p_home_open": 0.5028,
+     "p_home_close": 0.4846,
+     "cover_home_close": 0.5152
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -1.5,
      "line_open_price": [
       -105,
@@ -8396,19 +8326,19 @@
     "h": "BUF",
     "a": "MIA",
     "spread": -16.5,
-    "hwp": 0.9069,
+    "hwp": 0.9071,
     "pick": "BUF",
-    "p": 0.9069,
+    "p": 0.9071,
     "nfelo": {
      "line_open": -15,
      "line_close": -15,
-     "p_home_open": 0.9069,
-     "p_home_close": 0.9069,
+     "p_home_open": 0.9071,
+     "p_home_close": 0.9071,
      "cover_home_close": 0.4534
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -16.5,
      "line_open_price": [
       -108,
@@ -8443,7 +8373,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -16.5,
      "line_open_price": [
       -105,
@@ -8478,7 +8408,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -10,
      "line_open_price": [
       -112,
@@ -8513,7 +8443,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -12.5,
      "line_open_price": [
       -108,
@@ -8548,7 +8478,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -11.5,
      "line_open_price": [
       -110,
@@ -8571,19 +8501,19 @@
     "h": "NYG",
     "a": "JAX",
     "spread": 6,
-    "hwp": 0.2329,
+    "hwp": 0.2328,
     "pick": "JAX",
-    "p": 0.7671,
+    "p": 0.7672,
     "nfelo": {
      "line_open": 8,
      "line_close": 8,
-     "p_home_open": 0.2329,
-     "p_home_close": 0.2329,
-     "cover_home_close": 0.383
+     "p_home_open": 0.2328,
+     "p_home_close": 0.2328,
+     "cover_home_close": 0.3829
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 6,
      "line_open_price": [
       -110,
@@ -8618,7 +8548,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -8,
      "line_open_price": [
       -110,
@@ -8653,7 +8583,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 6.5,
      "line_open_price": [
       -118,
@@ -8688,7 +8618,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3,
      "line_open_price": [
       -112,
@@ -8711,19 +8641,19 @@
     "h": "DET",
     "a": "TB",
     "spread": -3.5,
-    "hwp": 0.6534,
+    "hwp": 0.6538,
     "pick": "DET",
-    "p": 0.6534,
+    "p": 0.6538,
     "nfelo": {
      "line_open": -4.5,
      "line_close": -4,
-     "p_home_open": 0.671,
-     "p_home_close": 0.6534,
+     "p_home_open": 0.6713,
+     "p_home_close": 0.6538,
      "cover_home_close": 0.5194
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -6.5,
      "line_open_price": [
       -108,
@@ -8758,7 +8688,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 4.5,
      "line_open_price": [
       -115,
@@ -8793,7 +8723,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3,
      "line_open_price": [
       -105,
@@ -8816,19 +8746,19 @@
     "h": "CAR",
     "a": "BAL",
     "spread": -2.5,
-    "hwp": 0.545,
+    "hwp": 0.5435,
     "pick": "CAR",
-    "p": 0.545,
+    "p": 0.5435,
     "nfelo": {
      "line_open": -1,
      "line_close": -1,
-     "p_home_open": 0.545,
-     "p_home_close": 0.545,
-     "cover_home_close": 0.4292
+     "p_home_open": 0.5435,
+     "p_home_close": 0.5435,
+     "cover_home_close": 0.4306
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -2.5,
      "line_open_price": [
       -111,
@@ -8863,7 +8793,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -14.5,
      "line_open_price": [
       -104,
@@ -8898,7 +8828,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -10,
      "line_open_price": [
       -107,
@@ -8933,7 +8863,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -8.5,
      "line_open_price": [
       -111,
@@ -8968,7 +8898,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -6.5,
      "line_open_price": [
       -110,
@@ -9003,7 +8933,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 3.5,
      "line_open_price": [
       -107,
@@ -9018,41 +8948,6 @@
      "total_close": 39.5,
      "p_home_implied_open": 0.3689,
      "p_home_implied_close": 0.2695
-    }
-   },
-   {
-    "id": "2026_12_ATL_MIN",
-    "week": 12,
-    "h": "MIN",
-    "a": "ATL",
-    "spread": -6.5,
-    "hwp": 0.7305,
-    "pick": "MIN",
-    "p": 0.7305,
-    "nfelo": {
-     "line_open": -6.5,
-     "line_close": -6.5,
-     "p_home_open": 0.7305,
-     "p_home_close": 0.7305,
-     "cover_home_close": 0.5
-    },
-    "market": {
-     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
-     "line_open": -6.5,
-     "line_open_price": [
-      -112,
-      -108
-     ],
-     "line_close": -6.5,
-     "line_close_price": [
-      -111,
-      -108
-     ],
-     "total_open": 41.5,
-     "total_close": 41.5,
-     "p_home_implied_open": 0.7305,
-     "p_home_implied_close": 0.7305
     }
    },
    {
@@ -9073,7 +8968,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -4.5,
      "line_open_price": [
       -105,
@@ -9087,6 +8982,41 @@
      "total_open": 41.5,
      "total_close": 37.5,
      "p_home_implied_open": 0.666,
+     "p_home_implied_close": 0.7305
+    }
+   },
+   {
+    "id": "2026_12_ATL_MIN",
+    "week": 12,
+    "h": "MIN",
+    "a": "ATL",
+    "spread": -6.5,
+    "hwp": 0.7277,
+    "pick": "MIN",
+    "p": 0.7277,
+    "nfelo": {
+     "line_open": -6.5,
+     "line_close": -6.5,
+     "p_home_open": 0.7277,
+     "p_home_close": 0.7277,
+     "cover_home_close": 0.5
+    },
+    "market": {
+     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": -6.5,
+     "line_open_price": [
+      -112,
+      -108
+     ],
+     "line_close": -6.5,
+     "line_close_price": [
+      -111,
+      -108
+     ],
+     "total_open": 41.5,
+     "total_close": 41.5,
+     "p_home_implied_open": 0.7305,
      "p_home_implied_close": 0.7305
     }
    },
@@ -9108,7 +9038,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 7.5,
      "line_open_price": [
       -110,
@@ -9143,7 +9073,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -2.5,
      "line_open_price": [
       -110,
@@ -9178,7 +9108,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 3,
      "line_open_price": [
       -115,
@@ -9201,19 +9131,19 @@
     "h": "LAC",
     "a": "NE",
     "spread": 3.5,
-    "hwp": 0.3943,
+    "hwp": 0.389,
     "pick": "NE",
-    "p": 0.6057,
+    "p": 0.611,
     "nfelo": {
      "line_open": 0.5,
      "line_close": 3,
      "p_home_open": 0.4755,
-     "p_home_close": 0.3943,
-     "cover_home_close": 0.5543
+     "p_home_close": 0.389,
+     "cover_home_close": 0.5546
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -1.5,
      "line_open_price": [
       -103,
@@ -9228,41 +9158,6 @@
      "total_close": 36.5,
      "p_home_implied_open": 0.5573,
      "p_home_implied_close": 0.3689
-    }
-   },
-   {
-    "id": "2026_12_SEA_SF",
-    "week": 12,
-    "h": "SF",
-    "a": "SEA",
-    "spread": 1.5,
-    "hwp": 0.4085,
-    "pick": "SEA",
-    "p": 0.5915,
-    "nfelo": {
-     "line_open": -1,
-     "line_close": 2.5,
-     "p_home_open": 0.5329,
-     "p_home_close": 0.4085,
-     "cover_home_close": 0.4537
-    },
-    "market": {
-     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
-     "line_open": -3,
-     "line_open_price": [
-      -121,
-      101
-     ],
-     "line_close": 1.5,
-     "line_close_price": [
-      -111,
-      -109
-     ],
-     "total_open": 46.5,
-     "total_close": 40.5,
-     "p_home_implied_open": 0.613,
-     "p_home_implied_close": 0.4427
     }
    },
    {
@@ -9283,7 +9178,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 6.5,
      "line_open_price": [
       -104,
@@ -9306,19 +9201,19 @@
     "h": "TB",
     "a": "CAR",
     "spread": -3.5,
-    "hwp": 0.5652,
+    "hwp": 0.5651,
     "pick": "TB",
-    "p": 0.5652,
+    "p": 0.5651,
     "nfelo": {
      "line_open": -1.5,
      "line_close": -1.5,
-     "p_home_open": 0.5489,
-     "p_home_close": 0.5652,
-     "cover_home_close": 0.3803
+     "p_home_open": 0.5488,
+     "p_home_close": 0.5651,
+     "cover_home_close": 0.3802
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3,
      "line_open_price": [
       -102,
@@ -9353,7 +9248,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": -3,
      "line_open_price": [
       100,
@@ -9388,7 +9283,7 @@
     },
     "market": {
      "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
-     "observed_at": "2026-12-01T02:42:49.000Z",
+     "observed_at": "2026-12-02T02:42:46.000Z",
      "line_open": 2.5,
      "line_open_price": [
       -106,
@@ -9404,26 +9299,551 @@
      "p_home_implied_open": 0.4053,
      "p_home_implied_close": 0.4427
     }
+   },
+   {
+    "id": "2026_12_SEA_SF",
+    "week": 12,
+    "h": "SF",
+    "a": "SEA",
+    "spread": 1.5,
+    "hwp": 0.4779,
+    "pick": "SEA",
+    "p": 0.5221,
+    "nfelo": {
+     "line_open": -1,
+     "line_close": 0.5,
+     "p_home_open": 0.5329,
+     "p_home_close": 0.4779,
+     "cover_home_close": 0.5087
+    },
+    "market": {
+     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": -3,
+     "line_open_price": [
+      -121,
+      101
+     ],
+     "line_close": 1.5,
+     "line_close_price": [
+      -111,
+      -109
+     ],
+     "total_open": 46.5,
+     "total_close": 40.5,
+     "p_home_implied_open": 0.613,
+     "p_home_implied_close": 0.4427
+    }
+   },
+   {
+    "id": "2026_13_MIA_DEN",
+    "week": 13,
+    "h": "DEN",
+    "a": "MIA",
+    "spread": -16.5,
+    "hwp": 0.9263,
+    "pick": "DEN",
+    "p": 0.9263,
+    "nfelo": {
+     "line_open": -14.5,
+     "line_close": -16.5,
+     "p_home_open": 0.9024,
+     "p_home_close": 0.9263,
+     "cover_home_close": 0.5
+    },
+    "market": {
+     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": -14.5,
+     "line_open_price": [
+      -113,
+      -106
+     ],
+     "line_close": -16.5,
+     "line_close_price": [
+      -111,
+      -109
+     ],
+     "total_open": 35.5,
+     "total_close": 36.5,
+     "p_home_implied_open": 0.9024,
+     "p_home_implied_close": 0.9263
+    }
+   },
+   {
+    "id": "2026_13_BUF_NE",
+    "week": 13,
+    "h": "NE",
+    "a": "BUF",
+    "spread": 9.5,
+    "hwp": 0.2444,
+    "pick": "BUF",
+    "p": 0.7556,
+    "nfelo": {
+     "line_open": 7.5,
+     "line_close": 7.5,
+     "p_home_open": 0.2444,
+     "p_home_close": 0.2444,
+     "cover_home_close": 0.5578
+    },
+    "market": {
+     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": 9.5,
+     "line_open_price": [
+      -106,
+      -113
+     ],
+     "line_close": 9.5,
+     "line_close_price": [
+      -105,
+      -114
+     ],
+     "total_open": 42.5,
+     "total_close": 43,
+     "p_home_implied_open": 0.1889,
+     "p_home_implied_close": 0.1889
+    }
+   },
+   {
+    "id": "2026_13_CIN_CLE",
+    "week": 13,
+    "h": "CLE",
+    "a": "CIN",
+    "spread": 6.5,
+    "hwp": 0.2695,
+    "pick": "CIN",
+    "p": 0.7305,
+    "nfelo": {
+     "line_open": 7,
+     "line_close": 6.5,
+     "p_home_open": 0.2547,
+     "p_home_close": 0.2695,
+     "cover_home_close": 0.5
+    },
+    "market": {
+     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": 7,
+     "line_open_price": [
+      -105,
+      -114
+     ],
+     "line_close": 6.5,
+     "line_close_price": [
+      -109,
+      -110
+     ],
+     "total_open": 43.5,
+     "total_close": 43,
+     "p_home_implied_open": 0.2547,
+     "p_home_implied_close": 0.2695
+    }
+   },
+   {
+    "id": "2026_13_LAC_TB",
+    "week": 13,
+    "h": "TB",
+    "a": "LAC",
+    "spread": -7,
+    "hwp": 0.7015,
+    "pick": "TB",
+    "p": 0.7015,
+    "nfelo": {
+     "line_open": -5.5,
+     "line_close": -5.5,
+     "p_home_open": 0.7015,
+     "p_home_close": 0.7015,
+     "cover_home_close": 0.3748
+    },
+    "market": {
+     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": -7,
+     "line_open_price": [
+      -112,
+      -107
+     ],
+     "line_close": -7,
+     "line_close_price": [
+      -111,
+      -106
+     ],
+     "total_open": 40.5,
+     "total_close": 40.5,
+     "p_home_implied_open": 0.7453,
+     "p_home_implied_close": 0.7453
+    }
+   },
+   {
+    "id": "2026_13_DET_ATL",
+    "week": 13,
+    "h": "ATL",
+    "a": "DET",
+    "spread": 5.5,
+    "hwp": 0.3008,
+    "pick": "DET",
+    "p": 0.6992,
+    "nfelo": {
+     "line_open": 5.5,
+     "line_close": 5.5,
+     "p_home_open": 0.3008,
+     "p_home_close": 0.3008,
+     "cover_home_close": 0.5
+    },
+    "market": {
+     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": 5.5,
+     "line_open_price": [
+      -112,
+      -107
+     ],
+     "line_close": 5.5,
+     "line_close_price": [
+      -110,
+      -108
+     ],
+     "total_open": 52.5,
+     "total_close": 54.5,
+     "p_home_implied_open": 0.3008,
+     "p_home_implied_close": 0.3008
+    }
+   },
+   {
+    "id": "2026_13_WAS_TEN",
+    "week": 13,
+    "h": "TEN",
+    "a": "WAS",
+    "spread": 4.5,
+    "hwp": 0.334,
+    "pick": "WAS",
+    "p": 0.666,
+    "nfelo": {
+     "line_open": 5.5,
+     "line_close": 4.5,
+     "p_home_open": 0.3008,
+     "p_home_close": 0.334,
+     "cover_home_close": 0.5
+    },
+    "market": {
+     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": 5.5,
+     "line_open_price": [
+      -110,
+      -109
+     ],
+     "line_close": 4.5,
+     "line_close_price": [
+      -106,
+      -113
+     ],
+     "total_open": 48.5,
+     "total_close": 45.5,
+     "p_home_implied_open": 0.3008,
+     "p_home_implied_close": 0.334
+    }
+   },
+   {
+    "id": "2026_13_GB_NO",
+    "week": 13,
+    "h": "NO",
+    "a": "GB",
+    "spread": 6.5,
+    "hwp": 0.3354,
+    "pick": "GB",
+    "p": 0.6646,
+    "nfelo": {
+     "line_open": 5,
+     "line_close": 4.5,
+     "p_home_open": 0.3218,
+     "p_home_close": 0.3354,
+     "cover_home_close": 0.5827
+    },
+    "market": {
+     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": 7,
+     "line_open_price": [
+      -111,
+      -108
+     ],
+     "line_close": 6.5,
+     "line_close_price": [
+      -108,
+      -111
+     ],
+     "total_open": 44.5,
+     "total_close": 43.5,
+     "p_home_implied_open": 0.2547,
+     "p_home_implied_close": 0.2695
+    }
+   },
+   {
+    "id": "2026_13_SF_NYG",
+    "week": 13,
+    "h": "NYG",
+    "a": "SF",
+    "spread": 6.5,
+    "hwp": 0.3383,
+    "pick": "SF",
+    "p": 0.6617,
+    "nfelo": {
+     "line_open": 4,
+     "line_close": 4.5,
+     "p_home_open": 0.3562,
+     "p_home_close": 0.3383,
+     "cover_home_close": 0.5828
+    },
+    "market": {
+     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": 6,
+     "line_open_price": [
+      -112,
+      -107
+     ],
+     "line_close": 6.5,
+     "line_close_price": [
+      -112,
+      -106
+     ],
+     "total_open": 45.5,
+     "total_close": 46.5,
+     "p_home_implied_open": 0.2849,
+     "p_home_implied_close": 0.2695
+    }
+   },
+   {
+    "id": "2026_13_CAR_MIN",
+    "week": 13,
+    "h": "MIN",
+    "a": "CAR",
+    "spread": -6.5,
+    "hwp": 0.6612,
+    "pick": "MIN",
+    "p": 0.6612,
+    "nfelo": {
+     "line_open": -4.5,
+     "line_close": -4.5,
+     "p_home_open": 0.6612,
+     "p_home_close": 0.6612,
+     "cover_home_close": 0.4172
+    },
+    "market": {
+     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": -6.5,
+     "line_open_price": [
+      -110,
+      -110
+     ],
+     "line_close": -6.5,
+     "line_close_price": [
+      -106,
+      -112
+     ],
+     "total_open": 43.5,
+     "total_close": 44,
+     "p_home_implied_open": 0.7305,
+     "p_home_implied_close": 0.7305
+    }
+   },
+   {
+    "id": "2026_13_DAL_SEA",
+    "week": 13,
+    "h": "SEA",
+    "a": "DAL",
+    "spread": -6.5,
+    "hwp": 0.6612,
+    "pick": "SEA",
+    "p": 0.6612,
+    "nfelo": {
+     "line_open": -4.5,
+     "line_close": -4.5,
+     "p_home_open": 0.6612,
+     "p_home_close": 0.6612,
+     "cover_home_close": 0.4172
+    },
+    "market": {
+     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": -6.5,
+     "line_open_price": [
+      -115,
+      -105
+     ],
+     "line_close": -6.5,
+     "line_close_price": [
+      -114,
+      -105
+     ],
+     "total_open": 51.5,
+     "total_close": 51.5,
+     "p_home_implied_open": 0.7305,
+     "p_home_implied_close": 0.7305
+    }
+   },
+   {
+    "id": "2026_13_PHI_ARI",
+    "week": 13,
+    "h": "ARI",
+    "a": "PHI",
+    "spread": 4.5,
+    "hwp": 0.3853,
+    "pick": "PHI",
+    "p": 0.6147,
+    "nfelo": {
+     "line_open": 3,
+     "line_close": 3,
+     "p_home_open": 0.3853,
+     "p_home_close": 0.3853,
+     "cover_home_close": 0.5897
+    },
+    "market": {
+     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": 4.5,
+     "line_open_price": [
+      -106,
+      -114
+     ],
+     "line_close": 4.5,
+     "line_close_price": [
+      -108,
+      -110
+     ],
+     "total_open": 38.5,
+     "total_close": 38.5,
+     "p_home_implied_open": 0.334,
+     "p_home_implied_close": 0.334
+    }
+   },
+   {
+    "id": "2026_13_HOU_PIT",
+    "week": 13,
+    "h": "PIT",
+    "a": "HOU",
+    "spread": 2.5,
+    "hwp": 0.4053,
+    "pick": "HOU",
+    "p": 0.5947,
+    "nfelo": {
+     "line_open": 2.5,
+     "line_close": 2.5,
+     "p_home_open": 0.4053,
+     "p_home_close": 0.4053,
+     "cover_home_close": 0.5
+    },
+    "market": {
+     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": 2.5,
+     "line_open_price": [
+      -102,
+      -118
+     ],
+     "line_close": 2.5,
+     "line_close_price": [
+      -108,
+      -111
+     ],
+     "total_open": 40.5,
+     "total_close": 39.5,
+     "p_home_implied_open": 0.4053,
+     "p_home_implied_close": 0.4053
+    }
+   },
+   {
+    "id": "2026_13_JAX_CHI",
+    "week": 13,
+    "h": "CHI",
+    "a": "JAX",
+    "spread": -3.5,
+    "hwp": 0.552,
+    "pick": "CHI",
+    "p": 0.552,
+    "nfelo": {
+     "line_open": -1.5,
+     "line_close": -1.5,
+     "p_home_open": 0.552,
+     "p_home_close": 0.552,
+     "cover_home_close": 0.3798
+    },
+    "market": {
+     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": -3.5,
+     "line_open_price": [
+      -107,
+      -112
+     ],
+     "line_close": -3.5,
+     "line_close_price": [
+      -107,
+      -111
+     ],
+     "total_open": 47.5,
+     "total_close": 47,
+     "p_home_implied_open": 0.6311,
+     "p_home_implied_close": 0.6311
+    }
+   },
+   {
+    "id": "2026_13_KC_LAR",
+    "week": 13,
+    "h": "LAR",
+    "a": "KC",
+    "spread": 2.5,
+    "hwp": 0.4862,
+    "pick": "KC",
+    "p": 0.5138,
+    "nfelo": {
+     "line_open": 0.5,
+     "line_close": 0.5,
+     "p_home_open": 0.4862,
+     "p_home_close": 0.4862,
+     "cover_home_close": 0.5444
+    },
+    "market": {
+     "source": "as republished by greerreNFL/nfelo output_data/nfelo_games.csv; book not identified upstream",
+     "observed_at": "2026-12-02T02:42:46.000Z",
+     "line_open": 2.5,
+     "line_open_price": [
+      -113,
+      -106
+     ],
+     "line_close": 2.5,
+     "line_close_price": [
+      -112,
+      -107
+     ],
+     "total_open": 43.5,
+     "total_close": 42.5,
+     "p_home_implied_open": 0.4053,
+     "p_home_implied_close": 0.4053
+    }
    }
   ],
   "meta": {
-   "sha": "d27d6f7b",
-   "sha_full": "d27d6f7ba0a7959fe4afc968f3802ec2ec177d4b",
+   "sha": "7cb73d48",
+   "sha_full": "7cb73d48afde89bf3d083d6ba6fffd9648104141",
    "repo": "greerreNFL/nfelo",
-   "captured": "2026-12-01",
-   "captured_at": "2026-12-01T05:01:54.790Z",
-   "upstream_committed_at": "2026-12-01T02:42:49.000Z",
+   "captured": "2026-12-02",
+   "captured_at": "2026-12-02T12:39:07.737Z",
+   "upstream_committed_at": "2026-12-02T02:42:46.000Z",
    "model_version": "4.3.1",
    "model_version_note": "Last public changelog version; current private model version is not verified.",
    "ratings_as_of": {
     "season": 2026,
-    "week": 12
+    "week": 13
    },
    "backtest_captured": "2026-08-06",
    "refresh": "tools/nfelo-refresh.mjs, scheduled daily at 14:45 UTC by .github/workflows/nfelo-refresh.yml"
   }
  },
  "tier_meaning": "Working Dawg — earned its collar. Evidence survived validation: receipts against a benchmark chosen in advance for forecasters, named sources and reproducible maths for measurement tools.",
- "built": "2026-12-01",
+ "built": "2026-12-02",
  "canonical_url": "https://datadawgs216.com/data/nfelo.json"
 }
