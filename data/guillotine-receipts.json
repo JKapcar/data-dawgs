@@ -2,7 +2,7 @@
   "tier": "labs",
   "tier_meaning": "Pup — live and useful, not yet validated. It may compute real answers and still have open questions about calibration, assumptions, data quality or edge. Everything starts here.",
   "graded": false,
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "source": "Sleeper league current starters and completed matchup points; Data Dawgs weekly player simulation",
   "note": "Prospective pregame forecasts. Roster IDs only; no ownership identities or player rosters. Multiclass Brier is the sum of squared chop-probability errors; lower is better. Repeated full ties await resolution.",
   "canonical_url": "https://datadawgs216.com/data/guillotine-receipts.json",
@@ -4734,6 +4734,160 @@
         }
       ],
       "brier": 0.9849775000000001
+    },
+    {
+      "receipt_id": "1400972302392262656:2026:13",
+      "league_id": "1400972302392262656",
+      "season": 2026,
+      "week": 13,
+      "captured_at": "2026-12-03T10:13:21.768Z",
+      "kickoff_at": "2026-12-04T01:15:00.000Z",
+      "last_kickoff_at": "2026-12-08T01:15:00.000Z",
+      "model_version": "guillotine-weekly-v1",
+      "feed_sha256": "c0034f64b567b3ece0f71e528c52c0b207faa668922186c8c8c31e654711cd8a",
+      "lineup_sha256": "ab95a1e0e11f6fe90c54f0e4e98900d47457813e8079242f278c98045b5b6c1e",
+      "n": 10000,
+      "status": "pending",
+      "chop_line": 101.13,
+      "rows": [
+        {
+          "rid": 5,
+          "mean": 141.37446969504506,
+          "lo": 113.48834061448103,
+          "hi": 169.75778958262438,
+          "risk": 0.0559,
+          "survival": 0.9441,
+          "draft_position": 5,
+          "prior_season_points": 1536.58
+        },
+        {
+          "rid": 7,
+          "mean": 134.0119242936827,
+          "lo": 105.56268436308144,
+          "hi": 162.39947443709346,
+          "risk": 0.1064,
+          "survival": 0.8936,
+          "draft_position": 7,
+          "prior_season_points": 1394.12
+        },
+        {
+          "rid": 2,
+          "mean": 132.9807574080558,
+          "lo": 105.68883394338766,
+          "hi": 160.52312304399658,
+          "risk": 0.1065,
+          "survival": 0.8935,
+          "draft_position": 10,
+          "prior_season_points": 1482.34
+        },
+        {
+          "rid": 1,
+          "mean": 126.97940012441306,
+          "lo": 101.41966628193876,
+          "hi": 152.9794419758175,
+          "risk": 0.1649,
+          "survival": 0.8351,
+          "draft_position": 6,
+          "prior_season_points": 1208.56
+        },
+        {
+          "rid": 3,
+          "mean": 123.56145168317231,
+          "lo": 96.6366482157074,
+          "hi": 151.0853917024589,
+          "risk": 0.2178,
+          "survival": 0.7822,
+          "draft_position": 11,
+          "prior_season_points": 1309.6
+        },
+        {
+          "rid": 15,
+          "mean": 115.86028249850723,
+          "lo": 89.91537899897811,
+          "hi": 141.65378933822572,
+          "risk": 0.3485,
+          "survival": 0.6515,
+          "draft_position": 3,
+          "prior_season_points": 1387.12
+        }
+      ]
+    },
+    {
+      "receipt_id": "1389344040964599808:2026:13",
+      "league_id": "1389344040964599808",
+      "season": 2026,
+      "week": 13,
+      "captured_at": "2026-12-03T10:13:21.768Z",
+      "kickoff_at": "2026-12-04T01:15:00.000Z",
+      "last_kickoff_at": "2026-12-08T01:15:00.000Z",
+      "model_version": "guillotine-weekly-v1",
+      "feed_sha256": "c0034f64b567b3ece0f71e528c52c0b207faa668922186c8c8c31e654711cd8a",
+      "lineup_sha256": "de6f20dd09134175e91f3fda3039f21495b419513b57f15e3304e2e143fabc23",
+      "n": 10000,
+      "status": "pending",
+      "chop_line": 88.43,
+      "rows": [
+        {
+          "rid": 3,
+          "mean": 127.05714251994952,
+          "lo": 101.85536296486255,
+          "hi": 152.1491990274144,
+          "risk": 0.0478,
+          "survival": 0.9522,
+          "draft_position": 7,
+          "prior_season_points": 1231.02
+        },
+        {
+          "rid": 13,
+          "mean": 123.51711740601675,
+          "lo": 98.7388260771712,
+          "hi": 149.09202885769864,
+          "risk": 0.0679,
+          "survival": 0.9321,
+          "draft_position": 14,
+          "prior_season_points": 1455.24
+        },
+        {
+          "rid": 11,
+          "mean": 117.9425746659023,
+          "lo": 92.81192968837621,
+          "hi": 143.21254636264635,
+          "risk": 0.1125,
+          "survival": 0.8875,
+          "draft_position": 16,
+          "prior_season_points": 1246.96
+        },
+        {
+          "rid": 14,
+          "mean": 116.94273596306138,
+          "lo": 91.99423603509307,
+          "hi": 141.81432282298312,
+          "risk": 0.1172,
+          "survival": 0.8828,
+          "draft_position": 15,
+          "prior_season_points": 1181.62
+        },
+        {
+          "rid": 7,
+          "mean": 105.60446947847095,
+          "lo": 81.72995426597012,
+          "hi": 129.49489942919064,
+          "risk": 0.2736,
+          "survival": 0.7263999999999999,
+          "draft_position": 10,
+          "prior_season_points": 1363.9
+        },
+        {
+          "rid": 17,
+          "mean": 100.88837720856382,
+          "lo": 76.39876556556644,
+          "hi": 125.43948839593172,
+          "risk": 0.381,
+          "survival": 0.619,
+          "draft_position": 9,
+          "prior_season_points": 1134.56
+        }
+      ]
     }
   ]
 }
