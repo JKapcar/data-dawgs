@@ -10,8 +10,8 @@
     "path": "/data/538-classic.json",
     "url": "https://datadawgs216.com/data/538-classic.json",
     "bytes": 36513,
-    "as_of": "2026-12-04",
-    "sha256": "932af1ea6b4cea40a9bea57d5c35b4570f66790a31b00cf2ae369a3ffb15f9e9",
+    "as_of": "2026-12-05",
+    "sha256": "0bbe4dddb4d5ab76d50abb8d9021915bb9958f9e7c62e6a11bee9b22cf60ab69",
     "note": "Prospective 2026 probabilities from the original 538 Classic Elo mathematics. They are ungraded, contain no QB, injury, weather or market adjustment, and are a permanent simple benchmark rather than a claim of current superiority."
    },
    {
@@ -352,9 +352,9 @@
    {
     "path": "/data/nfl-schedule.json",
     "url": "https://datadawgs216.com/data/nfl-schedule.json",
-    "bytes": 117646,
-    "as_of": "2026-12-04",
-    "sha256": "778129518c6c4527465fe645c64c758362dda277fa8b699df72cb953950dc979",
+    "bytes": 112704,
+    "as_of": "2026-12-05",
+    "sha256": "b58ce47787ee4ba9f8df4e2f397d175859aa72fb5ec07a4afe8608c8b09f1a57",
     "note": "Canonical schedule facts only. Market prices are deliberately excluded because the upstream table does not identify their book and observation timestamp. Git history retains every changed snapshot; models must record integrity.snapshot_id in receipts."
    },
    {
@@ -401,8 +401,8 @@
     "path": "/data/receipts-inventory.json",
     "url": "https://datadawgs216.com/data/receipts-inventory.json",
     "bytes": 3413,
-    "as_of": "2026-12-04",
-    "sha256": "cba0213b812e41662987ffbece91ea88a345008045c8ee8a1b166165db5c5b1f",
+    "as_of": "2026-12-05",
+    "sha256": "b990e7ad8e4e09c459c55f40137ff1794aabde540bae1ade873738f5f22fa851",
     "note": "An INVENTORY, not a scoreboard. There is no honest Brier across domains, so this file counts what has been registered and settled and never scores it. The ledgers OVERLAP: receipts.json and the nfelo half of model-receipts.json are the same forecasts, as are 538-classic.json and its half. aggregate is therefore computed from aggregate.counted_from alone; aggregate.naive_sum is what summing the registered column would wrongly give, published so it can be named and corrected rather than quietly reproduced."
    },
    {
