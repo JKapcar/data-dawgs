@@ -1,17 +1,17 @@
 {
- "as_of": "2026-12-06",
+ "as_of": "2026-12-07",
  "source": "Generated manifest of every machine-readable surface on datadawgs216.com.",
  "note": "Start here. Each entry carries its own as_of — check it before quoting anything. The sha256 is of the file as served; recompute it if you care.",
  "site": "https://datadawgs216.com",
- "built": "2026-12-06",
+ "built": "2026-12-07",
  "data": {
   "files": [
    {
     "path": "/data/538-classic.json",
     "url": "https://datadawgs216.com/data/538-classic.json",
-    "bytes": 33016,
-    "as_of": "2026-12-06",
-    "sha256": "b83ae85fc71418f70b81a2f1373de12ff4c2a692c371245bb19047789931dac2",
+    "bytes": 32697,
+    "as_of": "2026-12-07",
+    "sha256": "3c5824a79c57d2b317465a22d0a1c5ae05a422d77025b948bf885c608bf2c8f7",
     "note": "Prospective 2026 probabilities from the original 538 Classic Elo mathematics. They are ungraded, contain no QB, injury, weather or market adjustment, and are a permanent simple benchmark rather than a claim of current superiority."
    },
    {
@@ -201,10 +201,10 @@
    {
     "path": "/data/draft-2026.json",
     "url": "https://datadawgs216.com/data/draft-2026.json",
-    "bytes": 157188,
-    "as_of": "2026-12-06",
-    "sha256": "1ed7870b20bb4532c33800185ad9b85e28a8e9edcb1f9f84cc6e686641cf1f08",
-    "note": "A private eight-person pool: four NFL teams each, all 32 owned, total regular-season wins the only criterion. Expected wins are devigged from four books and normalized to 272; they are NOT the posted lines, and `line` carries those separately. 187/272 regular-season games are settled and banked in wins_tracker; 85 remain open (including any in-progress or not-yet-kicked slate). Nothing here is graded — banked cells are observed wins only. `drafters`, `undrafted`, `board` and `diagnostics` are derived from `picks` by scripts/team_draft_pool.py and are rewritten on every run."
+    "bytes": 156679,
+    "as_of": "2026-12-07",
+    "sha256": "ad81d53fa0ab1236610dcd26eff0a20d1535f13a48bb0515f468ab77a922cdee",
+    "note": "A private eight-person pool: four NFL teams each, all 32 owned, total regular-season wins the only criterion. Expected wins are devigged from four books and normalized to 272; they are NOT the posted lines, and `line` carries those separately. 192/272 regular-season games are settled and banked in wins_tracker; 80 remain open (including any in-progress or not-yet-kicked slate). Nothing here is graded — banked cells are observed wins only. `drafters`, `undrafted`, `board` and `diagnostics` are derived from `picks` by scripts/team_draft_pool.py and are rewritten on every run."
    },
    {
     "path": "/data/dynasty-ranks.json",
@@ -352,9 +352,9 @@
    {
     "path": "/data/nfl-schedule.json",
     "url": "https://datadawgs216.com/data/nfl-schedule.json",
-    "bytes": 117589,
-    "as_of": "2026-12-06",
-    "sha256": "dc5f56bf5b502a5166f51e2ebe4707d168183e1c83a44e7bd8ac6daacd51f168",
+    "bytes": 117549,
+    "as_of": "2026-12-07",
+    "sha256": "dccf68ee927fa0b909c24172f407d43e3f9eb5ff16b95029aa450912f8a00ff0",
     "note": "Canonical schedule facts only. Market prices are deliberately excluded because the upstream table does not identify their book and observation timestamp. Git history retains every changed snapshot; models must record integrity.snapshot_id in receipts."
    },
    {
@@ -401,8 +401,8 @@
     "path": "/data/receipts-inventory.json",
     "url": "https://datadawgs216.com/data/receipts-inventory.json",
     "bytes": 3413,
-    "as_of": "2026-12-06",
-    "sha256": "b2923f10fb8b783384690862f8dd51d16dbd0c738a054357d8fe5344d7904f7d",
+    "as_of": "2026-12-07",
+    "sha256": "82b497ac5367919091b401f9f4657b5a5349eb8a6ba396b1f8a859588efef6f3",
     "note": "An INVENTORY, not a scoreboard. There is no honest Brier across domains, so this file counts what has been registered and settled and never scores it. The ledgers OVERLAP: receipts.json and the nfelo half of model-receipts.json are the same forecasts, as are 538-classic.json and its half. aggregate is therefore computed from aggregate.counted_from alone; aggregate.naive_sum is what summing the registered column would wrongly give, published so it can be named and corrected rather than quietly reproduced."
    },
    {
