@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-07",
- "source": "Data Dawgs reimplementation of FiveThirtyEight 538 Classic Elo at commit fbec1afa38ece5befe24fb21be8ddba8eb160fe6; state extended with nflverse/nfldata at d2100c367b35c51f06ee0731f5d3d7d92992edf7.",
+ "as_of": "2026-12-08",
+ "source": "Data Dawgs reimplementation of FiveThirtyEight 538 Classic Elo at commit fbec1afa38ece5befe24fb21be8ddba8eb160fe6; state extended with nflverse/nfldata at dc2b4c4949e250bb6edbe747ae06aac2753784d8.",
  "tier": "labs",
  "graded": false,
  "note": "Prospective 2026 probabilities from the original 538 Classic Elo mathematics. They are ungraded, contain no QB, injury, weather or market adjustment, and are a permanent simple benchmark rather than a claim of current superiority.",
@@ -14,7 +14,7 @@
   "methodology_url": "https://datadawgs216.com/data/538-classic-methodology.md"
  },
  "provenance": {
-  "generated_at": "2026-12-07T04:33:29.589597Z",
+  "generated_at": "2026-12-08T08:09:22.497998Z",
   "official_reference": {
    "repository": "fivethirtyeight/nfl-elo-game",
    "commit": "fbec1afa38ece5befe24fb21be8ddba8eb160fe6",
@@ -24,15 +24,15 @@
   },
   "modern_history": {
    "repository": "nflverse/nfldata",
-   "commit": "d2100c367b35c51f06ee0731f5d3d7d92992edf7",
+   "commit": "dc2b4c4949e250bb6edbe747ae06aac2753784d8",
    "source_data_license": "not-verified-for-nfldata-repository",
-   "games_sha256": "e36c7f22b0992a2bceb82b607e7bd67b1691f306a40a2f6f3c7ef3422199e6be",
+   "games_sha256": "c38bdb9a45195b23fe3b9dd70a5165cb0b0d31665514a43d7942c1c796f85f2d",
    "games_replayed": 1424,
    "first_game": "2021_01_DAL_TB",
    "last_game": "2025_22_SEA_NE",
    "last_game_date": "2026-02-08"
   },
-  "schedule_snapshot_id": "sha256:064cbc3e7b1b8b7a478089d650afe68b91a4705f69193d6a8d19bcc2a814dbb7",
+  "schedule_snapshot_id": "sha256:1751cd62e121e46338697dbc0ee010b900ca901295f75afa40e21db0f598e1bb",
   "input_material": {
    "model": {
     "id": "538-classic",
@@ -50,11 +50,11 @@
    },
    "modern_history": {
     "repository": "nflverse/nfldata",
-    "commit": "d2100c367b35c51f06ee0731f5d3d7d92992edf7",
-    "games_sha256": "e36c7f22b0992a2bceb82b607e7bd67b1691f306a40a2f6f3c7ef3422199e6be",
+    "commit": "dc2b4c4949e250bb6edbe747ae06aac2753784d8",
+    "games_sha256": "c38bdb9a45195b23fe3b9dd70a5165cb0b0d31665514a43d7942c1c796f85f2d",
     "games_replayed": 1424
    },
-   "schedule_snapshot_id": "sha256:064cbc3e7b1b8b7a478089d650afe68b91a4705f69193d6a8d19bcc2a814dbb7",
+   "schedule_snapshot_id": "sha256:1751cd62e121e46338697dbc0ee010b900ca901295f75afa40e21db0f598e1bb",
    "target_season_ratings": [
     {
      "team": "ARI",
@@ -196,9 +196,9 @@
   "note": "This proves the published mathematics were reproduced; it does not establish current predictive skill or betting profitability."
  },
  "integrity": {
-  "input_snapshot_id": "sha256:d1aa7655c897ced892e38e373ce986436083de85c2c4ef387472d0b1d52b4827",
-  "snapshot_id": "sha256:e8daa1d8b6fcbbb612b546b1cad3fc3baa4ec27709b4859e02de63b844296303",
-  "forecast_rows": 80,
+  "input_snapshot_id": "sha256:703093c2b891d77faee21be181967bf6a3c7dd93a3cfbe9f183a0a48febd1b31",
+  "snapshot_id": "sha256:99e30af72509dfbfbe4ce4828b4c7cd79f4776489bbde2752a42d0303c950160",
+  "forecast_rows": 79,
   "team_rows": 32
  },
  "data": {
@@ -334,19 +334,6 @@
    }
   ],
   "forecasts": [
-   {
-    "game_id": "2026_13_DAL_SEA",
-    "season": 2026,
-    "week": 13,
-    "kickoff_at": "2026-12-08T01:15:00Z",
-    "home_team": "SEA",
-    "away_team": "DAL",
-    "neutral_site": false,
-    "home_elo": 1676.307045,
-    "away_elo": 1461.458616,
-    "home_field_elo": 65,
-    "home_win_probability": 0.833541
-   },
    {
     "game_id": "2026_14_MIN_NE",
     "season": 2026,
@@ -1377,6 +1364,6 @@
   ]
  },
  "tier_meaning": "Pup — live and useful, not yet validated. It may compute real answers and still have open questions about calibration, assumptions, data quality or edge. Everything starts here.",
- "built": "2026-12-07",
+ "built": "2026-12-08",
  "canonical_url": "https://datadawgs216.com/data/538-classic.json"
 }
