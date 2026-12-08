@@ -2,7 +2,7 @@
  "source_page": "/teamdraft.html",
  "tier": "labs",
  "graded": false,
- "as_of": "2026-12-08",
+ "as_of": "2026-12-07",
  "source": "VegasInsider 4-book devigged win totals (2026-08-09) normalized to 272; per-game probabilities refit to those totals over the nflverse 2026 schedule",
  "note": "A private eight-person pool: four NFL teams each, all 32 owned, total regular-season wins the only criterion. Expected wins are devigged from four books and normalized to 272; they are NOT the posted lines, and `line` carries those separately. 192/272 regular-season games are settled and banked in wins_tracker; 80 remain open (including any in-progress or not-yet-kicked slate). Nothing here is graded — banked cells are observed wins only. `drafters`, `undrafted`, `board` and `diagnostics` are derived from `picks` by scripts/team_draft_pool.py and are rewritten on every run.",
  "field_notes": {
@@ -1606,14 +1606,14 @@
     "division": "NFC East",
     "line": 9.5,
     "ew": 9.15,
-    "sd": 1.076,
+    "sd": 1.083,
     "dist": {
-     "5": 0.04925,
-     "6": 0.21546,
-     "7": 0.35163,
-     "8": 0.27236,
-     "9": 0.09806,
-     "10": 0.01324
+     "5": 0.04664,
+     "6": 0.20703,
+     "7": 0.34779,
+     "8": 0.27858,
+     "9": 0.1051,
+     "10": 0.01486
     },
     "p10": 6.0,
     "p50": 7.0,
@@ -1747,7 +1747,7 @@
       "wpf": 0.34989,
       "tier": "model",
       "settled": false,
-      "live": 0.3173
+      "live": 0.3562
      },
      {
       "week": 15,
@@ -1791,8 +1791,8 @@
      }
     ],
     "banked": 5.0,
-    "remaining": 2.192,
-    "projected": 7.192
+    "remaining": 2.231,
+    "projected": 7.231
    },
    "DEN": {
     "name": "Broncos",
@@ -5273,15 +5273,15 @@
     "division": "NFC West",
     "line": 10.5,
     "ew": 10.53,
-    "sd": 1.156,
+    "sd": 1.162,
     "dist": {
-     "6": 0.00402,
-     "7": 0.03896,
-     "8": 0.15386,
-     "9": 0.30362,
-     "10": 0.31263,
-     "11": 0.15618,
-     "12": 0.03073
+     "6": 0.00455,
+     "7": 0.04223,
+     "8": 0.16093,
+     "9": 0.30662,
+     "10": 0.30667,
+     "11": 0.1501,
+     "12": 0.0289
     },
     "p10": 8.0,
     "p50": 9.0,
@@ -5405,7 +5405,7 @@
       "wpf": 0.65011,
       "tier": "model",
       "settled": false,
-      "live": 0.6827
+      "live": 0.6438
      },
      {
       "week": 14,
@@ -5459,8 +5459,8 @@
      }
     ],
     "banked": 6.0,
-    "remaining": 3.473,
-    "projected": 9.473
+    "remaining": 3.435,
+    "projected": 9.435
    },
    "SF": {
     "name": "49ers",
@@ -7043,8 +7043,8 @@
      "WAS"
     ],
     "total": 28.5,
-    "projected": 40.608,
-    "remaining": 12.108
+    "projected": 40.57,
+    "remaining": 12.07
    },
    "Jared": {
     "rounds": [
@@ -7060,8 +7060,8 @@
      "ATL"
     ],
     "total": 24.5,
-    "projected": 34.379,
-    "remaining": 9.879
+    "projected": 34.418,
+    "remaining": 9.918
    },
    "Alan": {
     "rounds": [
@@ -7182,8 +7182,8 @@
     ],
     "ew": 36.78,
     "banked": 28.5,
-    "remaining": 12.108,
-    "projected": 40.608,
+    "remaining": 12.07,
+    "projected": 40.57,
     "par_delta": 2.78,
     "internal_games": 3,
     "sd_sim": 4.76,
@@ -7200,8 +7200,8 @@
     ],
     "ew": 33.67,
     "banked": 24.5,
-    "remaining": 9.879,
-    "projected": 34.379,
+    "remaining": 9.918,
+    "projected": 34.418,
     "par_delta": -0.33,
     "internal_games": 3,
     "sd_sim": 4.46,
@@ -7649,7 +7649,7 @@
    "trials": 100000,
    "seed": 20260812,
    "method": "game-level Bernoulli over the refitted schedule; one win per game, so every simulated season pays exactly 272",
-   "tie_for_first_rate": 0.00808,
+   "tie_for_first_rate": 0.00841,
    "no_tie_outcome": true,
    "first_place_ties_broken": "at random — the league's real tiebreakers (playoff wins, then point differential) are not in this payload",
    "drafters": {
@@ -7679,9 +7679,9 @@
       "40": 0.00015,
       "41": 1e-05
      },
-     "p_first": 0.00041,
-     "p_second": 0.00527,
-     "p_top2": 0.00568
+     "p_first": 0.00042,
+     "p_second": 0.00535,
+     "p_top2": 0.00577
     },
     "Rob": {
      "mean": 27.882,
@@ -7735,9 +7735,9 @@
       "42": 0.00049,
       "43": 4e-05
      },
-     "p_first": 0.01127,
-     "p_second": 0.10406,
-     "p_top2": 0.11533
+     "p_first": 0.01153,
+     "p_second": 0.1049,
+     "p_top2": 0.11643
     },
     "Chris": {
      "mean": 29.58,
@@ -7794,68 +7794,68 @@
       "47": 0.00069,
       "48": 6e-05
      },
-     "p_first": 0.45155,
-     "p_second": 0.45878,
-     "p_top2": 0.91033
+     "p_first": 0.45618,
+     "p_second": 0.45385,
+     "p_top2": 0.91003
     },
     "Kap": {
-     "mean": 40.604,
-     "sd": 2.045,
+     "mean": 40.565,
+     "sd": 2.049,
      "p10": 37.5,
      "p50": 40.5,
      "p90": 43.5,
      "dist": {
       "31.5": 1e-05,
-      "32.5": 0.0001,
-      "33.5": 0.0005,
-      "34.5": 0.00261,
-      "35.5": 0.00923,
-      "36.5": 0.02705,
-      "37.5": 0.06199,
-      "38.5": 0.1134,
-      "39.5": 0.16461,
-      "40.5": 0.19282,
-      "41.5": 0.17978,
-      "42.5": 0.1287,
-      "43.5": 0.07435,
-      "44.5": 0.03188,
-      "45.5": 0.0105,
-      "46.5": 0.00217,
-      "47.5": 0.00028,
+      "32.5": 0.00012,
+      "33.5": 0.00053,
+      "34.5": 0.00273,
+      "35.5": 0.0098,
+      "36.5": 0.02812,
+      "37.5": 0.06389,
+      "38.5": 0.11587,
+      "39.5": 0.16584,
+      "40.5": 0.1927,
+      "41.5": 0.17802,
+      "42.5": 0.12677,
+      "43.5": 0.07238,
+      "44.5": 0.0308,
+      "45.5": 0.01006,
+      "46.5": 0.00207,
+      "47.5": 0.00027,
       "48.5": 2e-05
      },
-     "p_first": 0.53187,
-     "p_second": 0.39899,
-     "p_top2": 0.93086
+     "p_first": 0.5267,
+     "p_second": 0.40125,
+     "p_top2": 0.92795
     },
     "Jared": {
-     "mean": 34.389,
-     "sd": 1.967,
+     "mean": 34.428,
+     "sd": 1.971,
      "p10": 31.5,
      "p50": 34.5,
      "p90": 36.5,
      "dist": {
       "26.5": 2e-05,
-      "27.5": 0.00023,
-      "28.5": 0.00177,
-      "29.5": 0.00932,
-      "30.5": 0.02855,
-      "31.5": 0.06923,
-      "32.5": 0.13198,
-      "33.5": 0.18275,
-      "34.5": 0.20033,
-      "35.5": 0.17028,
-      "36.5": 0.11372,
-      "37.5": 0.05968,
-      "38.5": 0.02307,
-      "39.5": 0.00728,
-      "40.5": 0.00149,
-      "41.5": 0.00024,
+      "27.5": 0.00022,
+      "28.5": 0.00167,
+      "29.5": 0.00895,
+      "30.5": 0.02783,
+      "31.5": 0.06727,
+      "32.5": 0.12911,
+      "33.5": 0.1815,
+      "34.5": 0.19976,
+      "35.5": 0.17153,
+      "36.5": 0.1167,
+      "37.5": 0.06158,
+      "38.5": 0.02414,
+      "39.5": 0.00784,
+      "40.5": 0.00157,
+      "41.5": 0.00025,
       "42.5": 6e-05
      },
-     "p_first": 0.0049,
-     "p_second": 0.03268,
-     "p_top2": 0.03758
+     "p_first": 0.00517,
+     "p_second": 0.03443,
+     "p_top2": 0.0396
     },
     "Alan": {
      "mean": 30.527,
@@ -8007,18 +8007,18 @@
      }
     },
     "DAL": {
-     "mean": 7.194,
-     "sd": 1.076,
+     "mean": 7.233,
+     "sd": 1.083,
      "p10": 6.0,
      "p50": 7.0,
      "p90": 9.0,
      "dist": {
-      "5": 0.04925,
-      "6": 0.21546,
-      "7": 0.35163,
-      "8": 0.27236,
-      "9": 0.09806,
-      "10": 0.01324
+      "5": 0.04664,
+      "6": 0.20703,
+      "7": 0.34779,
+      "8": 0.27858,
+      "9": 0.1051,
+      "10": 0.01486
      }
     },
     "DEN": {
@@ -8292,19 +8292,19 @@
      }
     },
     "SEA": {
-     "mean": 9.473,
-     "sd": 1.156,
+     "mean": 9.435,
+     "sd": 1.162,
      "p10": 8.0,
      "p50": 9.0,
      "p90": 11.0,
      "dist": {
-      "6": 0.00402,
-      "7": 0.03896,
-      "8": 0.15386,
-      "9": 0.30362,
-      "10": 0.31263,
-      "11": 0.15618,
-      "12": 0.03073
+      "6": 0.00455,
+      "7": 0.04223,
+      "8": 0.16093,
+      "9": 0.30662,
+      "10": 0.30667,
+      "11": 0.1501,
+      "12": 0.0289
      }
     },
     "SF": {
@@ -8370,7 +8370,7 @@
    }
   },
   "diagnostics": {
-   "checked_at_as_of": "2026-12-07",
+   "checked_at_as_of": "2026-12-08",
    "hard_failures": [],
    "checks": [
     {
@@ -8473,8 +8473,8 @@
      "id": "tie_rate",
      "label": "A tie for first is common, and this payload cannot break one",
      "ok": true,
-     "detail": "0.8% of simulated seasons end with two or more rosters level at the top — roughly one in 124. The league breaks that on total playoff wins and then point differential; neither is in this payload, so the simulation breaks it at random and the page reports the rate instead of pretending to a winner. The simulation also has no tie OUTCOME: every game is decided, so no half-wins are produced.",
-     "value": 0.00808,
+     "detail": "0.8% of simulated seasons end with two or more rosters level at the top — roughly one in 119. The league breaks that on total playoff wins and then point differential; neither is in this payload, so the simulation breaks it at random and the page reports the rate instead of pretending to a winner. The simulation also has no tie OUTCOME: every game is decided, so no half-wins are produced.",
+     "value": 0.00841,
      "severity": "info"
     },
     {
@@ -8490,7 +8490,7 @@
      "label": "Banked plus projected still totals the season",
      "ok": true,
      "detail": "192.00 banked + 80.00 projected = 272.00 against 272. 192 of 272 games are played. Per-game basis: settled 384, model 160.",
-     "value": 272.001,
+     "value": 272.002,
      "severity": "hard"
     },
     {
