@@ -4747,7 +4747,7 @@
       "feed_sha256": "c0034f64b567b3ece0f71e528c52c0b207faa668922186c8c8c31e654711cd8a",
       "lineup_sha256": "ab95a1e0e11f6fe90c54f0e4e98900d47457813e8079242f278c98045b5b6c1e",
       "n": 10000,
-      "status": "pending",
+      "status": "graded",
       "chop_line": 101.13,
       "rows": [
         {
@@ -4810,7 +4810,36 @@
           "draft_position": 3,
           "prior_season_points": 1387.12
         }
-      ]
+      ],
+      "graded_at": "2026-12-09T23:26:30.129Z",
+      "chopped_rid": 15,
+      "actual_scores": [
+        {
+          "rid": 5,
+          "points": 113.62
+        },
+        {
+          "rid": 7,
+          "points": 114.98
+        },
+        {
+          "rid": 2,
+          "points": 136.76
+        },
+        {
+          "rid": 1,
+          "points": 130.9
+        },
+        {
+          "rid": 3,
+          "points": 108.06
+        },
+        {
+          "rid": 15,
+          "points": 81.44
+        }
+      ],
+      "brier": 0.52486912
     },
     {
       "receipt_id": "1389344040964599808:2026:13",
@@ -4824,7 +4853,7 @@
       "feed_sha256": "c0034f64b567b3ece0f71e528c52c0b207faa668922186c8c8c31e654711cd8a",
       "lineup_sha256": "de6f20dd09134175e91f3fda3039f21495b419513b57f15e3304e2e143fabc23",
       "n": 10000,
-      "status": "pending",
+      "status": "graded",
       "chop_line": 88.43,
       "rows": [
         {
@@ -4887,7 +4916,36 @@
           "draft_position": 9,
           "prior_season_points": 1134.56
         }
-      ]
+      ],
+      "graded_at": "2026-12-09T23:26:30.129Z",
+      "chopped_rid": 7,
+      "actual_scores": [
+        {
+          "rid": 3,
+          "points": 80.7
+        },
+        {
+          "rid": 13,
+          "points": 126.36
+        },
+        {
+          "rid": 11,
+          "points": 108.18
+        },
+        {
+          "rid": 14,
+          "points": 142.22
+        },
+        {
+          "rid": 7,
+          "points": 77.26
+        },
+        {
+          "rid": 17,
+          "points": 105.62
+        }
+      ],
+      "brier": 0.7061052999999999
     }
   ]
 }
