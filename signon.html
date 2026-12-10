@@ -2404,7 +2404,6 @@ TIERS: Pup = live and useful but not yet validated. Working Dawg = it survived a
   // them (lookup answers "unknown" and offers a brand-new account), so they need this
   // name path. Names match the roster case-insensitively because phones type lowercase
   // here (autocapitalize is off) and the Worker looks names up exactly.
-  var rosterNames=null;
   $("sGo").addEventListener("click",signIn); $("sPw").addEventListener("keydown",function(e){if(e.key==="Enter")signIn();});
   $("nGo").addEventListener("click",async function(){
     var name=$("nName").value.trim(), pw=$("nPw").value;
