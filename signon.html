@@ -2264,13 +2264,12 @@ TIERS: Pup = live and useful but not yet validated. Working Dawg = it survived a
     <div class="card" id="sJoin" hidden><h3>Claim your slot <span class="rt" id="jWho"></span></h3><p class="sub">This one-use link claims the slot Kap sent you.</p><label class="fld"><span>Password <span class="hint">— 8+ characters</span></span><input class="fi" id="jPw" type="password" autocomplete="new-password"></label><label class="fld"><span>Confirm</span><input class="fi" id="jPw2" type="password" autocomplete="new-password"></label><label class="fld"><span>Email <span class="hint">— needed for self-service recovery</span></span><input class="fi" id="jEmail" type="email" autocomplete="email"></label><div class="btnrow"><button class="btn" id="jGo">Claim it</button></div><p class="note" id="jMsg"></p></div>
 
     <div class="card signcard" id="sIn">
-      <div id="stepEmail"><h3>Your email</h3><p class="sub">We'll check whether you already have an account.</p><label class="fld"><span>Email</span><input class="fi" id="sEmail" type="email" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" placeholder="you@example.com"></label><div class="btnrow"><button class="btn" id="lookupGo">Continue</button></div><p class="note" id="lookupMsg"></p><p class="note"><button class="linkbtn" data-name-open>Signed up with just a name and no email? Sign in with your name</button></p></div>
+      <div id="stepEmail"><h3>Your email</h3><p class="sub">We'll check whether you already have an account.</p><label class="fld"><span>Email</span><input class="fi" id="sEmail" type="email" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" placeholder="you@example.com"></label><div class="btnrow"><button class="btn" id="lookupGo">Continue</button></div><p class="note" id="lookupMsg"></p><p class="note">Already play? Use the email you signed up with. Every account has one.</p></div>
       <div id="stepKnown" hidden><h3>Welcome back</h3><p class="sub"><span class="mono" id="knownEmail"></span> · <button class="linkbtn" data-email-back>change</button></p><label class="fld"><span>Password</span><input class="fi" id="sPw" type="password" autocomplete="current-password"></label><label class="showpw"><input type="checkbox" data-show="sPw"> Show password</label><div class="btnrow"><button class="btn" id="sGo">Sign in</button><button class="linkbtn" id="forgotOpen">Forgot your password?</button></div><p class="note" id="sMsg"></p></div>
-      <div id="stepCreate" hidden><h3>Create your account</h3><p class="account-email"><span>Your sign-in and confirmation email</span><strong class="mono" id="createEmail"></strong></p><button class="linkbtn" data-email-back>Change email</button><label class="fld"><span>Name <span class="hint">— what shows on rosters</span></span><input class="fi" id="nName" maxlength="40" autocomplete="nickname"></label><label class="fld"><span>Password <span class="hint">— 8 characters or more</span></span><input class="fi" id="nPw" type="password" autocomplete="new-password"></label><label class="showpw"><input type="checkbox" data-show="nPw"> Show password</label><div class="btnrow"><button class="btn" id="nGo">Create account</button></div><p class="note" id="nMsg">You can join and play right away. Confirm your email before creating a personal AI credential.</p><p class="note"><button class="linkbtn" data-name-open>Already play in a league? Sign in with your name instead</button></p></div>
-      <div id="stepName" hidden><h3>Sign in with your name</h3><p class="sub">For accounts set up from a join link before emails were added. <button class="linkbtn" data-email-back>Use email instead</button></p><label class="fld"><span>Name <span class="hint">— as it shows on the board</span></span><input class="fi" id="nmName" list="nmRoster" autocomplete="username" autocapitalize="none" spellcheck="false"></label><datalist id="nmRoster"></datalist><label class="fld"><span>Password</span><input class="fi" id="nmPw" type="password" autocomplete="current-password"></label><label class="showpw"><input type="checkbox" data-show="nmPw"> Show password</label><div class="btnrow"><button class="btn" id="nmGo">Sign in</button></div><p class="note" id="nmMsg"></p><p class="note">Once you are in, add your email under Account so you can reset your own password next time.</p></div>
+      <div id="stepCreate" hidden><h3>Create your account</h3><p class="account-email"><span>Your sign-in and confirmation email</span><strong class="mono" id="createEmail"></strong></p><button class="linkbtn" data-email-back>Change email</button><label class="fld"><span>Name <span class="hint">— what shows on rosters</span></span><input class="fi" id="nName" maxlength="40" autocomplete="nickname"></label><label class="fld"><span>Password <span class="hint">— 8 characters or more</span></span><input class="fi" id="nPw" type="password" autocomplete="new-password"></label><label class="showpw"><input type="checkbox" data-show="nPw"> Show password</label><div class="btnrow"><button class="btn" id="nGo">Create account</button></div><p class="note" id="nMsg">You can join and play right away. Confirm your email before creating a personal AI credential.</p><p class="note">Already play in a league? This email is not on any account. Go back and use the one you signed up with, or open Locked out? below.</p></div>
     </div>
     <p class="note signcard">One account per email address. An account alone does not put you in a league. After signing in, search for the league under Your Dawgs and enter its shared password.</p>
-    <details class="drawer signcard" id="sHelp"><summary>Locked out?</summary><div class="dbody"><p class="sub">Enter the email on your account. The reset link works once and expires in an hour.</p><label class="fld"><span>Email</span><input class="fi" id="fEmail" type="email" autocomplete="email"></label><div class="btnrow"><button class="btn sm" id="fGo">Send the link</button></div><p class="note" id="fMsg"></p><p class="note">No email on a legacy account? Text Kap.</p></div></details>
+    <details class="drawer signcard" id="sHelp"><summary>Locked out?</summary><div class="dbody"><p class="sub">Enter the email on your account. The reset link works once and expires in an hour.</p><label class="fld"><span>Email</span><input class="fi" id="fEmail" type="email" autocomplete="email"></label><div class="btnrow"><button class="btn sm" id="fGo">Send the link</button></div><p class="note" id="fMsg"></p><p class="note">Not sure which email you used? Text Kap.</p></div></details>
   </div>
 
   <div class="card" id="sReset" hidden><h3>Set a new password</h3><p class="sub">This link works once. A new password ends every other session on every device.</p><label class="fld"><span>New password</span><input class="fi" id="rPw" type="password" autocomplete="new-password"></label><label class="fld"><span>Confirm</span><input class="fi" id="rPw2" type="password" autocomplete="new-password"></label><div class="btnrow"><button class="btn" id="rGo">Set it</button></div><p class="note" id="rMsg"></p></div>
@@ -2378,7 +2377,7 @@ TIERS: Pup = live and useful but not yet validated. Working Dawg = it survived a
   });
 
   function showEmailStep() {
-    selectedEmail=""; $("stepEmail").hidden=false; $("stepKnown").hidden=true; $("stepCreate").hidden=true; $("stepName").hidden=true; msg("lookupMsg",""); $("sEmail").focus();
+    selectedEmail=""; $("stepEmail").hidden=false; $("stepKnown").hidden=true; $("stepCreate").hidden=true; msg("lookupMsg",""); $("sEmail").focus();
   }
   document.querySelectorAll("[data-email-back]").forEach(function (b) { b.addEventListener("click", showEmailStep); });
   async function lookup() {
@@ -2405,34 +2404,6 @@ TIERS: Pup = live and useful but not yet validated. Working Dawg = it survived a
   // them (lookup answers "unknown" and offers a brand-new account), so they need this
   // name path. Names match the roster case-insensitively because phones type lowercase
   // here (autocapitalize is off) and the Worker looks names up exactly.
-  var rosterNames=null;
-  async function loadRosterNames(){
-    if (rosterNames) return rosterNames;
-    try {
-      var r=await fetch(WORKER+"/auth/roster?cb="+Date.now().toString(36),{cache:"no-store"});
-      var j=await r.json();
-      rosterNames=(j.players||[]).filter(function(p){return p&&p.claimed&&typeof p.name==="string";}).map(function(p){return p.name;});
-      var dl=$("nmRoster"); dl.replaceChildren();
-      rosterNames.forEach(function(n){var o=document.createElement("option");o.value=n;dl.appendChild(o);});
-    } catch(_) { return []; }
-    return rosterNames;
-  }
-  function showNameStep(){
-    $("stepEmail").hidden=true; $("stepKnown").hidden=true; $("stepCreate").hidden=true; $("stepName").hidden=false;
-    msg("nmMsg",""); loadRosterNames(); $("nmName").focus();
-  }
-  document.querySelectorAll("[data-name-open]").forEach(function (b) { b.addEventListener("click", showNameStep); });
-  async function nameSignIn(){
-    var typed=$("nmName").value.trim(), pw=$("nmPw").value;
-    if (!typed || !pw) { msg("nmMsg","Name and password, both.","warn"); return; }
-    var names=await loadRosterNames(), lower=typed.toLowerCase();
-    var hits=names.filter(function(n){return n.toLowerCase()===lower;});
-    var name=hits.length===1?hits[0]:typed;
-    msg("nmMsg","Signing in…");
-    try { var j=await api("/auth/login",{name:name,password:pw}); $("nmPw").value=""; setSession(j,{name:name}); if (!leave()) render(); }
-    catch(e){ msg("nmMsg", e.status===401 ? "That name and password don't match. Forgot the password? Text Kap to reset it." : e.message, "bad"); }
-  }
-  $("nmGo").addEventListener("click",nameSignIn); $("nmPw").addEventListener("keydown",function(e){if(e.key==="Enter")nameSignIn();});
   $("sGo").addEventListener("click",signIn); $("sPw").addEventListener("keydown",function(e){if(e.key==="Enter")signIn();});
   $("nGo").addEventListener("click",async function(){
     var name=$("nName").value.trim(), pw=$("nPw").value;
