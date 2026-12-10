@@ -5301,7 +5301,7 @@ const MCP_TOOLS = [
     title: "Live scores",
     catalog: "core",
     readOnlyHint: true,
-    description: "NFL/CFB schedule and scores (sport + optional YYYYMMDD dates). The schedule is the Worker's nflverse/cfbfastR cache; games the schedule has not finalized are overlaid from ESPN's public scoreboard (scoreSource espn; completed games only, never in-progress scores), refreshed every 5 minutes while a game is due; no paid score feed is used. An official nflverse/cfbfastR final always wins over ESPN. Each game names its scoreSource and scoreObservedAt; `feeds` reports each feed's freshness and any refresh error (feeds.live is ESPN). Other sports fail until an adapter exists.",
+    description: "NFL/CFB/NHL schedule and scores (sport + optional YYYYMMDD dates). NHL is ESPN's public NHL scoreboard only (schedule and finals, refreshed on the five-minute tick; finals include OT and the shootout goal, as DraftKings settles game lines). The NFL/CFB schedule is the Worker's nflverse/cfbfastR cache; games the schedule has not finalized are overlaid from ESPN's public scoreboard (scoreSource espn; completed games only, never in-progress scores), refreshed every 5 minutes while a game is due; no paid score feed is used. An official nflverse/cfbfastR final always wins over ESPN. Each game names its scoreSource and scoreObservedAt; `feeds` reports each feed's freshness and any refresh error (feeds.live is ESPN). Other sports fail until an adapter exists.",
     inputSchema: {
       type: "object",
       properties: {

@@ -86,7 +86,8 @@ ok(/bozo:autograde:lasterror/.test(worker),
 // Chained after the live-score job so a final landing this tick settles this tick — but
 // only after that job's own catch, so a score-feed failure can never stop grading.
 ok(/const scoresRun = runBozoLiveScores\(env, tickMs\)\.catch\(/.test(worker) &&
-   /const gradeRun = scoresRun\.then\(\(\) => runBozoAutoGrade\(env, tickMs\)\)\s*\.catch\(/.test(worker) &&
+   /const gradeRun = Promise\.all\(\[scoresRun, nhlRun\]\)\.then\(\(\) => runBozoAutoGrade\(env, tickMs\)\)\s*\.catch\(/.test(worker) &&
+   /const nhlRun = runBozoNhlSchedule\(env, tickMs\)\.catch\(/.test(worker) &&
    /ctx\.waitUntil\(gradeRun\)/.test(worker),
    "it runs in its own failure domain and is kept alive past the tick");
 ok(/bozo:scores:lasterror/.test(worker) && /ctx\.waitUntil\(scoresRun\)/.test(worker),
