@@ -1,21 +1,21 @@
 {
- "as_of": "2026-10-17",
- "source": "cfbfastR 3.0 / SportsDataverse espn_cfb_team_summaries release asset for 2026: https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_cfb_team_summaries/cfb_team_summaries_2026.csv (sha256:8d8314d738de30e1205cd9d318ad9123a39ca510a521280e1bc2558178a37554).",
+ "as_of": "2026-12-11",
+ "source": "cfbfastR 3.0 / SportsDataverse espn_cfb_team_summaries release asset for 2026: https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_cfb_team_summaries/cfb_team_summaries_2026.csv (sha256:51189418d8476b0d91d3c059d62b842819f45c4a103b7ca00a864a05afe25000).",
  "tier": "labs",
  "graded": false,
  "tier_meaning": "Pup — live and useful, not yet validated. It may compute real answers and still have open questions about calibration, assumptions, data quality or edge. Everything starts here.",
  "note": "MODELLED, DESCRIPTIVE SEASON SNAPSHOT. EPA/WPA play values and opponent adjustments are produced upstream by cfbfastR/SportsDataverse. Data Dawgs selects and labels fields but does not refit or independently validate those models here. This is not a forecast, betting line, poll or Data Dawgs power rating. Early-season samples can be very small; use games and plays with every comparison.",
- "built": "2026-10-18T01:58:51Z",
+ "built": "2026-12-12T04:29:39Z",
  "canonical_url": "https://datadawgs216.com/data/cfb-efficiency.json",
  "provenance": {
   "generator": "scripts/cfb_efficiency_backbone.py",
   "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_cfb_team_summaries/cfb_team_summaries_2026.csv",
-  "source_sha256": "sha256:8d8314d738de30e1205cd9d318ad9123a39ca510a521280e1bc2558178a37554",
+  "source_sha256": "sha256:51189418d8476b0d91d3c059d62b842819f45c4a103b7ca00a864a05afe25000",
   "source_package": "cfbfastR 3.0",
   "upstream_model_ownership": "SportsDataverse/cfbfastR"
  },
  "integrity": {
-  "snapshot_id": "sha256:1e5a53e5abfb855f3675eaa2e1a3f6f528a3f9bee5486f46f333ddcc310723f0",
+  "snapshot_id": "sha256:5d89ac8cf80a92362eb70d0d49e094cc32e6cbdf071edbfbc74957ba32ab3734",
   "algorithm": "SHA-256 of canonical UTF-8 JSON for the data object (sorted object keys, no insignificant whitespace).",
   "rows": 138
  },
@@ -34,333 +34,25 @@
   },
   "teams": [
    {
-    "team_id": "2641",
-    "team": "Texas Tech",
-    "conference": "Big 12",
-    "season": 2026,
-    "games": 5,
-    "plays": 275,
-    "adjusted": {
-     "off_epa_play": 0.052368,
-     "def_epa_play_allowed": -0.542242,
-     "net_epa_play": 0.59461,
-     "off_rank": 46,
-     "def_rank": 1,
-     "net_rank": 1
-    },
-    "raw": {
-     "off_epa_play": 0.00618,
-     "def_epa_play_allowed": -0.112188,
-     "off_success_rate": 0.447273,
-     "def_success_rate_allowed": 0.40273
-    }
-   },
-   {
     "team_id": "87",
     "team": "Notre Dame",
     "conference": "FBS Independents",
     "season": 2026,
-    "games": 6,
-    "plays": 393,
+    "games": 12,
+    "plays": 791,
     "adjusted": {
-     "off_epa_play": 0.198481,
-     "def_epa_play_allowed": -0.234983,
-     "net_epa_play": 0.433464,
-     "off_rank": 9,
-     "def_rank": 7,
-     "net_rank": 2
-    },
-    "raw": {
-     "off_epa_play": 0.264869,
-     "def_epa_play_allowed": -0.162757,
-     "off_success_rate": 0.531807,
-     "def_success_rate_allowed": 0.368254
-    }
-   },
-   {
-    "team_id": "99",
-    "team": "LSU",
-    "conference": "SEC",
-    "season": 2026,
-    "games": 6,
-    "plays": 452,
-    "adjusted": {
-     "off_epa_play": 0.126353,
-     "def_epa_play_allowed": -0.306567,
-     "net_epa_play": 0.43292,
-     "off_rank": 27,
-     "def_rank": 3,
-     "net_rank": 3
-    },
-    "raw": {
-     "off_epa_play": 0.124678,
-     "def_epa_play_allowed": -0.159834,
-     "off_success_rate": 0.486726,
-     "def_success_rate_allowed": 0.391892
-    }
-   },
-   {
-    "team_id": "61",
-    "team": "Georgia",
-    "conference": "SEC",
-    "season": 2026,
-    "games": 6,
-    "plays": 305,
-    "adjusted": {
-     "off_epa_play": 0.355158,
-     "def_epa_play_allowed": -0.035235,
-     "net_epa_play": 0.390393,
-     "off_rank": 1,
-     "def_rank": 61,
-     "net_rank": 4
-    },
-    "raw": {
-     "off_epa_play": 0.242868,
-     "def_epa_play_allowed": -0.010677,
-     "off_success_rate": 0.504918,
-     "def_success_rate_allowed": 0.386503
-    }
-   },
-   {
-    "team_id": "84",
-    "team": "Indiana",
-    "conference": "Big Ten",
-    "season": 2026,
-    "games": 6,
-    "plays": 359,
-    "adjusted": {
-     "off_epa_play": 0.20223,
-     "def_epa_play_allowed": -0.152192,
-     "net_epa_play": 0.354421,
-     "off_rank": 7,
-     "def_rank": 20,
-     "net_rank": 5
-    },
-    "raw": {
-     "off_epa_play": 0.22399,
-     "def_epa_play_allowed": -0.006116,
-     "off_success_rate": 0.473538,
-     "def_success_rate_allowed": 0.387597
-    }
-   },
-   {
-    "team_id": "275",
-    "team": "Wisconsin",
-    "conference": "Big Ten",
-    "season": 2026,
-    "games": 4,
-    "plays": 252,
-    "adjusted": {
-     "off_epa_play": 0.109669,
-     "def_epa_play_allowed": -0.231322,
-     "net_epa_play": 0.34099,
-     "off_rank": 34,
-     "def_rank": 8,
-     "net_rank": 6
-    },
-    "raw": {
-     "off_epa_play": 0.077322,
-     "def_epa_play_allowed": -0.16714,
-     "off_success_rate": 0.416667,
-     "def_success_rate_allowed": 0.367424
-    }
-   },
-   {
-    "team_id": "194",
-    "team": "Ohio State",
-    "conference": "Big Ten",
-    "season": 2026,
-    "games": 7,
-    "plays": 476,
-    "adjusted": {
-     "off_epa_play": 0.125597,
-     "def_epa_play_allowed": -0.215171,
-     "net_epa_play": 0.340768,
-     "off_rank": 28,
-     "def_rank": 10,
-     "net_rank": 7
-    },
-    "raw": {
-     "off_epa_play": 0.197123,
-     "def_epa_play_allowed": -0.143106,
-     "off_success_rate": 0.497899,
-     "def_success_rate_allowed": 0.363844
-    }
-   },
-   {
-    "team_id": "153",
-    "team": "North Carolina",
-    "conference": "ACC",
-    "season": 2026,
-    "games": 5,
-    "plays": 239,
-    "adjusted": {
-     "off_epa_play": 0.125466,
-     "def_epa_play_allowed": -0.214137,
-     "net_epa_play": 0.339603,
-     "off_rank": 29,
-     "def_rank": 11,
-     "net_rank": 8
-    },
-    "raw": {
-     "off_epa_play": -0.01285,
-     "def_epa_play_allowed": -0.029733,
-     "off_success_rate": 0.439331,
-     "def_success_rate_allowed": 0.445183
-    }
-   },
-   {
-    "team_id": "2390",
-    "team": "Miami",
-    "conference": "ACC",
-    "season": 2026,
-    "games": 4,
-    "plays": 260,
-    "adjusted": {
-     "off_epa_play": 0.209122,
-     "def_epa_play_allowed": -0.127131,
-     "net_epa_play": 0.336253,
-     "off_rank": 6,
-     "def_rank": 28,
-     "net_rank": 9
-    },
-    "raw": {
-     "off_epa_play": 0.258906,
-     "def_epa_play_allowed": -0.09429,
-     "off_success_rate": 0.534615,
-     "def_success_rate_allowed": 0.391304
-    }
-   },
-   {
-    "team_id": "2633",
-    "team": "Tennessee",
-    "conference": "SEC",
-    "season": 2026,
-    "games": 6,
-    "plays": 349,
-    "adjusted": {
-     "off_epa_play": 0.066399,
-     "def_epa_play_allowed": -0.265005,
-     "net_epa_play": 0.331404,
-     "off_rank": 41,
-     "def_rank": 6,
-     "net_rank": 10
-    },
-    "raw": {
-     "off_epa_play": 0.070868,
-     "def_epa_play_allowed": -0.089066,
-     "off_success_rate": 0.444126,
-     "def_success_rate_allowed": 0.432602
-    }
-   },
-   {
-    "team_id": "201",
-    "team": "Oklahoma",
-    "conference": "SEC",
-    "season": 2026,
-    "games": 5,
-    "plays": 300,
-    "adjusted": {
-     "off_epa_play": -0.054619,
-     "def_epa_play_allowed": -0.333124,
-     "net_epa_play": 0.278505,
-     "off_rank": 86,
+     "off_epa_play": 0.306562,
+     "def_epa_play_allowed": -0.299009,
+     "net_epa_play": 0.605571,
+     "off_rank": 2,
      "def_rank": 2,
-     "net_rank": 11
+     "net_rank": 1
     },
     "raw": {
-     "off_epa_play": -0.061497,
-     "def_epa_play_allowed": -0.238441,
-     "off_success_rate": 0.4,
-     "def_success_rate_allowed": 0.321678
-    }
-   },
-   {
-    "team_id": "26",
-    "team": "UCLA",
-    "conference": "Big Ten",
-    "season": 2026,
-    "games": 5,
-    "plays": 328,
-    "adjusted": {
-     "off_epa_play": 0.079486,
-     "def_epa_play_allowed": -0.19705,
-     "net_epa_play": 0.276536,
-     "off_rank": 37,
-     "def_rank": 15,
-     "net_rank": 12
-    },
-    "raw": {
-     "off_epa_play": 0.130812,
-     "def_epa_play_allowed": -0.203001,
-     "off_success_rate": 0.463415,
-     "def_success_rate_allowed": 0.351515
-    }
-   },
-   {
-    "team_id": "254",
-    "team": "Utah",
-    "conference": "Big 12",
-    "season": 2026,
-    "games": 4,
-    "plays": 266,
-    "adjusted": {
-     "off_epa_play": 0.175998,
-     "def_epa_play_allowed": -0.099117,
-     "net_epa_play": 0.275115,
-     "off_rank": 15,
-     "def_rank": 35,
-     "net_rank": 13
-    },
-    "raw": {
-     "off_epa_play": 0.215246,
-     "def_epa_play_allowed": -0.103768,
-     "off_success_rate": 0.507519,
-     "def_success_rate_allowed": 0.365019
-    }
-   },
-   {
-    "team_id": "158",
-    "team": "Nebraska",
-    "conference": "Big Ten",
-    "season": 2026,
-    "games": 5,
-    "plays": 365,
-    "adjusted": {
-     "off_epa_play": 0.132068,
-     "def_epa_play_allowed": -0.132318,
-     "net_epa_play": 0.264386,
-     "off_rank": 24,
-     "def_rank": 26,
-     "net_rank": 14
-    },
-    "raw": {
-     "off_epa_play": 0.213306,
-     "def_epa_play_allowed": -0.111366,
-     "off_success_rate": 0.490411,
-     "def_success_rate_allowed": 0.367133
-    }
-   },
-   {
-    "team_id": "142",
-    "team": "Missouri",
-    "conference": "SEC",
-    "season": 2026,
-    "games": 6,
-    "plays": 336,
-    "adjusted": {
-     "off_epa_play": 0.059911,
-     "def_epa_play_allowed": -0.202869,
-     "net_epa_play": 0.26278,
-     "off_rank": 42,
-     "def_rank": 14,
-     "net_rank": 15
-    },
-    "raw": {
-     "off_epa_play": 0.086763,
-     "def_epa_play_allowed": -0.101651,
-     "off_success_rate": 0.434524,
-     "def_success_rate_allowed": 0.379213
+     "off_epa_play": 0.230456,
+     "def_epa_play_allowed": -0.108391,
+     "off_success_rate": 0.506953,
+     "def_success_rate_allowed": 0.390625
     }
    },
    {
@@ -368,43 +60,153 @@
     "team": "Wake Forest",
     "conference": "ACC",
     "season": 2026,
-    "games": 6,
-    "plays": 389,
+    "games": 12,
+    "plays": 777,
     "adjusted": {
-     "off_epa_play": 0.168241,
-     "def_epa_play_allowed": -0.086941,
-     "net_epa_play": 0.255182,
-     "off_rank": 16,
-     "def_rank": 38,
-     "net_rank": 16
+     "off_epa_play": 0.297077,
+     "def_epa_play_allowed": -0.234773,
+     "net_epa_play": 0.531849,
+     "off_rank": 3,
+     "def_rank": 6,
+     "net_rank": 2
     },
     "raw": {
-     "off_epa_play": 0.289712,
-     "def_epa_play_allowed": 0.046884,
-     "off_success_rate": 0.503856,
-     "def_success_rate_allowed": 0.477218
+     "off_epa_play": 0.292902,
+     "def_epa_play_allowed": -0.000704,
+     "off_success_rate": 0.499356,
+     "def_success_rate_allowed": 0.453518
     }
    },
    {
-    "team_id": "77",
-    "team": "Northwestern",
-    "conference": "Big Ten",
+    "team_id": "61",
+    "team": "Georgia",
+    "conference": "SEC",
     "season": 2026,
-    "games": 5,
-    "plays": 317,
+    "games": 12,
+    "plays": 752,
     "adjusted": {
-     "off_epa_play": 0.214228,
-     "def_epa_play_allowed": -0.037107,
-     "net_epa_play": 0.251336,
+     "off_epa_play": 0.246149,
+     "def_epa_play_allowed": -0.276073,
+     "net_epa_play": 0.522223,
      "off_rank": 5,
-     "def_rank": 57,
-     "net_rank": 17
+     "def_rank": 5,
+     "net_rank": 3
     },
     "raw": {
-     "off_epa_play": 0.1845,
-     "def_epa_play_allowed": 0.003421,
-     "off_success_rate": 0.485804,
-     "def_success_rate_allowed": 0.452888
+     "off_epa_play": 0.181965,
+     "def_epa_play_allowed": -0.053345,
+     "off_success_rate": 0.505319,
+     "def_success_rate_allowed": 0.396717
+    }
+   },
+   {
+    "team_id": "99",
+    "team": "LSU",
+    "conference": "SEC",
+    "season": 2026,
+    "games": 11,
+    "plays": 836,
+    "adjusted": {
+     "off_epa_play": 0.142635,
+     "def_epa_play_allowed": -0.314941,
+     "net_epa_play": 0.457576,
+     "off_rank": 20,
+     "def_rank": 1,
+     "net_rank": 4
+    },
+    "raw": {
+     "off_epa_play": 0.048767,
+     "def_epa_play_allowed": -0.142406,
+     "off_success_rate": 0.465311,
+     "def_success_rate_allowed": 0.387755
+    }
+   },
+   {
+    "team_id": "254",
+    "team": "Utah",
+    "conference": "Big 12",
+    "season": 2026,
+    "games": 12,
+    "plays": 810,
+    "adjusted": {
+     "off_epa_play": 0.270071,
+     "def_epa_play_allowed": -0.153812,
+     "net_epa_play": 0.423883,
+     "off_rank": 4,
+     "def_rank": 18,
+     "net_rank": 5
+    },
+    "raw": {
+     "off_epa_play": 0.152367,
+     "def_epa_play_allowed": -0.008481,
+     "off_success_rate": 0.483951,
+     "def_success_rate_allowed": 0.396684
+    }
+   },
+   {
+    "team_id": "2390",
+    "team": "Miami",
+    "conference": "ACC",
+    "season": 2026,
+    "games": 12,
+    "plays": 829,
+    "adjusted": {
+     "off_epa_play": 0.334236,
+     "def_epa_play_allowed": -0.071828,
+     "net_epa_play": 0.406064,
+     "off_rank": 1,
+     "def_rank": 43,
+     "net_rank": 6
+    },
+    "raw": {
+     "off_epa_play": 0.265328,
+     "def_epa_play_allowed": 0.058499,
+     "off_success_rate": 0.510253,
+     "def_success_rate_allowed": 0.408219
+    }
+   },
+   {
+    "team_id": "194",
+    "team": "Ohio State",
+    "conference": "Big Ten",
+    "season": 2026,
+    "games": 12,
+    "plays": 814,
+    "adjusted": {
+     "off_epa_play": 0.20962,
+     "def_epa_play_allowed": -0.152379,
+     "net_epa_play": 0.361999,
+     "off_rank": 8,
+     "def_rank": 20,
+     "net_rank": 7
+    },
+    "raw": {
+     "off_epa_play": 0.182954,
+     "def_epa_play_allowed": -0.04685,
+     "off_success_rate": 0.506143,
+     "def_success_rate_allowed": 0.372789
+    }
+   },
+   {
+    "team_id": "84",
+    "team": "Indiana",
+    "conference": "Big Ten",
+    "season": 2026,
+    "games": 12,
+    "plays": 718,
+    "adjusted": {
+     "off_epa_play": 0.136954,
+     "def_epa_play_allowed": -0.198516,
+     "net_epa_play": 0.335469,
+     "off_rank": 21,
+     "def_rank": 10,
+     "net_rank": 8
+    },
+    "raw": {
+     "off_epa_play": 0.13932,
+     "def_epa_play_allowed": -0.060649,
+     "off_success_rate": 0.435933,
+     "def_success_rate_allowed": 0.395466
     }
    },
    {
@@ -412,153 +214,43 @@
     "team": "Texas",
     "conference": "SEC",
     "season": 2026,
-    "games": 6,
-    "plays": 401,
+    "games": 13,
+    "plays": 846,
     "adjusted": {
-     "off_epa_play": -0.018228,
-     "def_epa_play_allowed": -0.265204,
-     "net_epa_play": 0.246976,
-     "off_rank": 72,
-     "def_rank": 5,
-     "net_rank": 18
+     "off_epa_play": 0.056011,
+     "def_epa_play_allowed": -0.278644,
+     "net_epa_play": 0.334654,
+     "off_rank": 44,
+     "def_rank": 4,
+     "net_rank": 9
     },
     "raw": {
-     "off_epa_play": -0.013345,
-     "def_epa_play_allowed": -0.107894,
-     "off_success_rate": 0.448878,
-     "def_success_rate_allowed": 0.383033
+     "off_epa_play": -0.018023,
+     "def_epa_play_allowed": -0.146624,
+     "off_success_rate": 0.429078,
+     "def_success_rate_allowed": 0.373425
     }
    },
    {
-    "team_id": "97",
-    "team": "Louisville",
-    "conference": "ACC",
-    "season": 2026,
-    "games": 5,
-    "plays": 310,
-    "adjusted": {
-     "off_epa_play": 0.148387,
-     "def_epa_play_allowed": -0.097965,
-     "net_epa_play": 0.246352,
-     "off_rank": 20,
-     "def_rank": 36,
-     "net_rank": 19
-    },
-    "raw": {
-     "off_epa_play": 0.219697,
-     "def_epa_play_allowed": 0.075279,
-     "off_success_rate": 0.477419,
-     "def_success_rate_allowed": 0.445623
-    }
-   },
-   {
-    "team_id": "252",
-    "team": "BYU",
-    "conference": "Big 12",
-    "season": 2026,
-    "games": 4,
-    "plays": 228,
-    "adjusted": {
-     "off_epa_play": 0.129622,
-     "def_epa_play_allowed": -0.110895,
-     "net_epa_play": 0.240516,
-     "off_rank": 25,
-     "def_rank": 30,
-     "net_rank": 20
-    },
-    "raw": {
-     "off_epa_play": 0.192711,
-     "def_epa_play_allowed": -0.025158,
-     "off_success_rate": 0.508772,
-     "def_success_rate_allowed": 0.403361
-    }
-   },
-   {
-    "team_id": "96",
-    "team": "Kentucky",
+    "team_id": "2633",
+    "team": "Tennessee",
     "conference": "SEC",
     "season": 2026,
-    "games": 5,
-    "plays": 330,
+    "games": 11,
+    "plays": 755,
     "adjusted": {
-     "off_epa_play": 0.108758,
-     "def_epa_play_allowed": -0.129208,
-     "net_epa_play": 0.237966,
-     "off_rank": 35,
-     "def_rank": 27,
-     "net_rank": 21
+     "off_epa_play": 0.046945,
+     "def_epa_play_allowed": -0.283114,
+     "net_epa_play": 0.330059,
+     "off_rank": 52,
+     "def_rank": 3,
+     "net_rank": 10
     },
     "raw": {
-     "off_epa_play": 0.098342,
-     "def_epa_play_allowed": 0.021965,
-     "off_success_rate": 0.49697,
-     "def_success_rate_allowed": 0.46049
-    }
-   },
-   {
-    "team_id": "248",
-    "team": "Houston",
-    "conference": "Big 12",
-    "season": 2026,
-    "games": 5,
-    "plays": 357,
-    "adjusted": {
-     "off_epa_play": 0.223133,
-     "def_epa_play_allowed": -0.007165,
-     "net_epa_play": 0.230298,
-     "off_rank": 4,
-     "def_rank": 74,
-     "net_rank": 22
-    },
-    "raw": {
-     "off_epa_play": 0.216971,
-     "def_epa_play_allowed": 0.118356,
-     "off_success_rate": 0.518207,
-     "def_success_rate_allowed": 0.431746
-    }
-   },
-   {
-    "team_id": "204",
-    "team": "Oregon State",
-    "conference": "Pac-12",
-    "season": 2026,
-    "games": 5,
-    "plays": 369,
-    "adjusted": {
-     "off_epa_play": 0.164602,
-     "def_epa_play_allowed": -0.037268,
-     "net_epa_play": 0.201871,
-     "off_rank": 17,
-     "def_rank": 56,
-     "net_rank": 23
-    },
-    "raw": {
-     "off_epa_play": 0.242862,
-     "def_epa_play_allowed": 0.006179,
-     "off_success_rate": 0.523035,
-     "def_success_rate_allowed": 0.438272
-    }
-   },
-   {
-    "team_id": "130",
-    "team": "Michigan",
-    "conference": "Big Ten",
-    "season": 2026,
-    "games": 6,
-    "plays": 292,
-    "adjusted": {
-     "off_epa_play": 0.053285,
-     "def_epa_play_allowed": -0.144452,
-     "net_epa_play": 0.197737,
-     "off_rank": 45,
-     "def_rank": 22,
-     "net_rank": 24
-    },
-    "raw": {
-     "off_epa_play": 0.052913,
-     "def_epa_play_allowed": -0.163475,
-     "off_success_rate": 0.452055,
-     "def_success_rate_allowed": 0.369775
+     "off_epa_play": 0.004681,
+     "def_epa_play_allowed": -0.177144,
+     "off_success_rate": 0.442384,
+     "def_success_rate_allowed": 0.398519
     }
    },
    {
@@ -566,109 +258,21 @@
     "team": "Alabama",
     "conference": "SEC",
     "season": 2026,
-    "games": 7,
-    "plays": 386,
+    "games": 11,
+    "plays": 681,
     "adjusted": {
-     "off_epa_play": 0.004112,
-     "def_epa_play_allowed": -0.191674,
-     "net_epa_play": 0.195785,
-     "off_rank": 63,
-     "def_rank": 16,
-     "net_rank": 25
-    },
-    "raw": {
-     "off_epa_play": 0.199006,
-     "def_epa_play_allowed": -0.044482,
-     "off_success_rate": 0.520725,
-     "def_success_rate_allowed": 0.396325
-    }
-   },
-   {
-    "team_id": "2579",
-    "team": "South Carolina",
-    "conference": "SEC",
-    "season": 2026,
-    "games": 5,
-    "plays": 367,
-    "adjusted": {
-     "off_epa_play": 0.180512,
-     "def_epa_play_allowed": -0.01314,
-     "net_epa_play": 0.193653,
+     "off_epa_play": 0.165621,
+     "def_epa_play_allowed": -0.160572,
+     "net_epa_play": 0.326193,
      "off_rank": 12,
-     "def_rank": 68,
-     "net_rank": 26
+     "def_rank": 16,
+     "net_rank": 11
     },
     "raw": {
-     "off_epa_play": 0.179832,
-     "def_epa_play_allowed": 0.157844,
-     "off_success_rate": 0.493188,
-     "def_success_rate_allowed": 0.482428
-    }
-   },
-   {
-    "team_id": "2483",
-    "team": "Oregon",
-    "conference": "Big Ten",
-    "season": 2026,
-    "games": 4,
-    "plays": 253,
-    "adjusted": {
-     "off_epa_play": -0.043037,
-     "def_epa_play_allowed": -0.222581,
-     "net_epa_play": 0.179544,
-     "off_rank": 79,
-     "def_rank": 9,
-     "net_rank": 27
-    },
-    "raw": {
-     "off_epa_play": 0.007321,
-     "def_epa_play_allowed": -0.028338,
-     "off_success_rate": 0.407115,
-     "def_success_rate_allowed": 0.424138
-    }
-   },
-   {
-    "team_id": "197",
-    "team": "Oklahoma State",
-    "conference": "Big 12",
-    "season": 2026,
-    "games": 4,
-    "plays": 292,
-    "adjusted": {
-     "off_epa_play": 0.073944,
-     "def_epa_play_allowed": -0.103511,
-     "net_epa_play": 0.177455,
-     "off_rank": 38,
-     "def_rank": 32,
-     "net_rank": 28
-    },
-    "raw": {
-     "off_epa_play": 0.094997,
-     "def_epa_play_allowed": 0.003792,
-     "off_success_rate": 0.493151,
-     "def_success_rate_allowed": 0.421603
-    }
-   },
-   {
-    "team_id": "145",
-    "team": "Ole Miss",
-    "conference": "SEC",
-    "season": 2026,
-    "games": 6,
-    "plays": 347,
-    "adjusted": {
-     "off_epa_play": 0.23536,
-     "def_epa_play_allowed": 0.069699,
-     "net_epa_play": 0.165661,
-     "off_rank": 2,
-     "def_rank": 97,
-     "net_rank": 29
-    },
-    "raw": {
-     "off_epa_play": 0.203162,
-     "def_epa_play_allowed": 0.145304,
-     "off_success_rate": 0.512968,
-     "def_success_rate_allowed": 0.456338
+     "off_epa_play": 0.093699,
+     "def_epa_play_allowed": -0.086567,
+     "off_success_rate": 0.474302,
+     "def_success_rate_allowed": 0.419308
     }
    },
    {
@@ -676,175 +280,109 @@
     "team": "Iowa",
     "conference": "Big Ten",
     "season": 2026,
-    "games": 5,
-    "plays": 305,
+    "games": 11,
+    "plays": 693,
     "adjusted": {
-     "off_epa_play": 0.023604,
-     "def_epa_play_allowed": -0.140921,
-     "net_epa_play": 0.164525,
-     "off_rank": 55,
-     "def_rank": 23,
-     "net_rank": 30
+     "off_epa_play": 0.064126,
+     "def_epa_play_allowed": -0.226316,
+     "net_epa_play": 0.290442,
+     "off_rank": 43,
+     "def_rank": 7,
+     "net_rank": 12
     },
     "raw": {
-     "off_epa_play": 0.046349,
-     "def_epa_play_allowed": -0.018645,
-     "off_success_rate": 0.436066,
-     "def_success_rate_allowed": 0.407407
+     "off_epa_play": 0.056626,
+     "def_epa_play_allowed": -0.083538,
+     "off_success_rate": 0.451659,
+     "def_success_rate_allowed": 0.401773
     }
    },
    {
-    "team_id": "344",
-    "team": "Mississippi State",
-    "conference": "SEC",
+    "team_id": "2483",
+    "team": "Oregon",
+    "conference": "Big Ten",
     "season": 2026,
-    "games": 6,
-    "plays": 419,
+    "games": 11,
+    "plays": 731,
     "adjusted": {
-     "off_epa_play": 0.177789,
-     "def_epa_play_allowed": 0.0208,
-     "net_epa_play": 0.156989,
-     "off_rank": 14,
-     "def_rank": 83,
-     "net_rank": 31
+     "off_epa_play": 0.068154,
+     "def_epa_play_allowed": -0.212717,
+     "net_epa_play": 0.280871,
+     "off_rank": 41,
+     "def_rank": 8,
+     "net_rank": 13
     },
     "raw": {
-     "off_epa_play": 0.14056,
-     "def_epa_play_allowed": 0.101734,
-     "off_success_rate": 0.494033,
-     "def_success_rate_allowed": 0.491484
+     "off_epa_play": 0.062176,
+     "def_epa_play_allowed": -0.056033,
+     "off_success_rate": 0.419973,
+     "def_success_rate_allowed": 0.403183
     }
    },
    {
-    "team_id": "68",
-    "team": "Boise State",
-    "conference": "Pac-12",
-    "season": 2026,
-    "games": 5,
-    "plays": 341,
-    "adjusted": {
-     "off_epa_play": 0.180519,
-     "def_epa_play_allowed": 0.023622,
-     "net_epa_play": 0.156897,
-     "off_rank": 11,
-     "def_rank": 86,
-     "net_rank": 32
-    },
-    "raw": {
-     "off_epa_play": 0.202379,
-     "def_epa_play_allowed": 0.070037,
-     "off_success_rate": 0.489736,
-     "def_success_rate_allowed": 0.407273
-    }
-   },
-   {
-    "team_id": "2306",
-    "team": "Kansas State",
+    "team_id": "252",
+    "team": "BYU",
     "conference": "Big 12",
     "season": 2026,
-    "games": 5,
-    "plays": 348,
+    "games": 11,
+    "plays": 682,
     "adjusted": {
-     "off_epa_play": 0.143602,
-     "def_epa_play_allowed": -0.011291,
-     "net_epa_play": 0.154893,
-     "off_rank": 21,
-     "def_rank": 72,
-     "net_rank": 33
+     "off_epa_play": 0.164112,
+     "def_epa_play_allowed": -0.116677,
+     "net_epa_play": 0.280789,
+     "off_rank": 14,
+     "def_rank": 30,
+     "net_rank": 14
     },
     "raw": {
-     "off_epa_play": 0.165136,
-     "def_epa_play_allowed": 0.05414,
-     "off_success_rate": 0.479885,
-     "def_success_rate_allowed": 0.4
+     "off_epa_play": 0.13304,
+     "def_epa_play_allowed": 0.016713,
+     "off_success_rate": 0.469208,
+     "def_success_rate_allowed": 0.429752
     }
    },
    {
-    "team_id": "57",
-    "team": "Florida",
-    "conference": "SEC",
+    "team_id": "97",
+    "team": "Louisville",
+    "conference": "ACC",
     "season": 2026,
-    "games": 6,
-    "plays": 433,
+    "games": 11,
+    "plays": 704,
     "adjusted": {
-     "off_epa_play": 0.191395,
-     "def_epa_play_allowed": 0.043309,
-     "net_epa_play": 0.148086,
-     "off_rank": 10,
-     "def_rank": 92,
-     "net_rank": 34
+     "off_epa_play": 0.152601,
+     "def_epa_play_allowed": -0.119912,
+     "net_epa_play": 0.272513,
+     "off_rank": 17,
+     "def_rank": 25,
+     "net_rank": 15
     },
     "raw": {
-     "off_epa_play": 0.197753,
-     "def_epa_play_allowed": 0.176863,
-     "off_success_rate": 0.475751,
-     "def_success_rate_allowed": 0.4925
+     "off_epa_play": 0.188404,
+     "def_epa_play_allowed": -0.015553,
+     "off_success_rate": 0.482955,
+     "def_success_rate_allowed": 0.407022
     }
    },
    {
-    "team_id": "2005",
-    "team": "Air Force",
-    "conference": "Mountain West",
+    "team_id": "158",
+    "team": "Nebraska",
+    "conference": "Big Ten",
     "season": 2026,
-    "games": 5,
-    "plays": 299,
+    "games": 11,
+    "plays": 780,
     "adjusted": {
-     "off_epa_play": 0.118082,
-     "def_epa_play_allowed": -0.029725,
-     "net_epa_play": 0.147807,
-     "off_rank": 32,
-     "def_rank": 63,
-     "net_rank": 35
+     "off_epa_play": 0.087761,
+     "def_epa_play_allowed": -0.1531,
+     "net_epa_play": 0.240861,
+     "off_rank": 35,
+     "def_rank": 19,
+     "net_rank": 16
     },
     "raw": {
-     "off_epa_play": 0.164401,
-     "def_epa_play_allowed": 0.013982,
-     "off_success_rate": 0.535117,
-     "def_success_rate_allowed": 0.433476
-    }
-   },
-   {
-    "team_id": "167",
-    "team": "New Mexico",
-    "conference": "Mountain West",
-    "season": 2026,
-    "games": 4,
-    "plays": 256,
-    "adjusted": {
-     "off_epa_play": 0.044544,
-     "def_epa_play_allowed": -0.083914,
-     "net_epa_play": 0.128458,
-     "off_rank": 48,
-     "def_rank": 40,
-     "net_rank": 36
-    },
-    "raw": {
-     "off_epa_play": 0.116016,
-     "def_epa_play_allowed": -0.124811,
-     "off_success_rate": 0.4375,
-     "def_success_rate_allowed": 0.345133
-    }
-   },
-   {
-    "team_id": "235",
-    "team": "Memphis",
-    "conference": "American Athletic",
-    "season": 2026,
-    "games": 6,
-    "plays": 405,
-    "adjusted": {
-     "off_epa_play": 0.072718,
-     "def_epa_play_allowed": -0.053895,
-     "net_epa_play": 0.126613,
-     "off_rank": 39,
-     "def_rank": 49,
-     "net_rank": 37
-    },
-    "raw": {
-     "off_epa_play": 0.1369,
-     "def_epa_play_allowed": -0.015691,
-     "off_success_rate": 0.479012,
-     "def_success_rate_allowed": 0.412698
+     "off_epa_play": 0.069256,
+     "def_epa_play_allowed": -0.059761,
+     "off_success_rate": 0.465385,
+     "def_success_rate_allowed": 0.390016
     }
    },
    {
@@ -852,351 +390,65 @@
     "team": "Arizona",
     "conference": "Big 12",
     "season": 2026,
-    "games": 5,
-    "plays": 322,
+    "games": 11,
+    "plays": 718,
     "adjusted": {
-     "off_epa_play": 0.091366,
-     "def_epa_play_allowed": -0.033744,
-     "net_epa_play": 0.12511,
-     "off_rank": 36,
-     "def_rank": 62,
-     "net_rank": 38
+     "off_epa_play": 0.15048,
+     "def_epa_play_allowed": -0.089016,
+     "net_epa_play": 0.239497,
+     "off_rank": 18,
+     "def_rank": 40,
+     "net_rank": 17
     },
     "raw": {
-     "off_epa_play": 0.209638,
-     "def_epa_play_allowed": 0.065672,
-     "off_success_rate": 0.481366,
-     "def_success_rate_allowed": 0.414286
+     "off_epa_play": 0.139297,
+     "def_epa_play_allowed": 0.021511,
+     "off_success_rate": 0.438719,
+     "def_success_rate_allowed": 0.421192
     }
    },
    {
-    "team_id": "2305",
-    "team": "Kansas",
+    "team_id": "197",
+    "team": "Oklahoma State",
     "conference": "Big 12",
     "season": 2026,
-    "games": 5,
-    "plays": 340,
+    "games": 11,
+    "plays": 795,
     "adjusted": {
-     "off_epa_play": 0.015659,
-     "def_epa_play_allowed": -0.103459,
-     "net_epa_play": 0.119118,
-     "off_rank": 60,
-     "def_rank": 33,
-     "net_rank": 39
+     "off_epa_play": 0.215592,
+     "def_epa_play_allowed": -0.017798,
+     "net_epa_play": 0.23339,
+     "off_rank": 6,
+     "def_rank": 58,
+     "net_rank": 18
     },
     "raw": {
-     "off_epa_play": 0.051432,
-     "def_epa_play_allowed": 0.041811,
-     "off_success_rate": 0.423529,
-     "def_success_rate_allowed": 0.430341
+     "off_epa_play": 0.199106,
+     "def_epa_play_allowed": 0.09778,
+     "off_success_rate": 0.500629,
+     "def_success_rate_allowed": 0.443734
     }
    },
    {
-    "team_id": "2628",
-    "team": "TCU",
-    "conference": "Big 12",
-    "season": 2026,
-    "games": 4,
-    "plays": 260,
-    "adjusted": {
-     "off_epa_play": -0.086998,
-     "def_epa_play_allowed": -0.203034,
-     "net_epa_play": 0.116036,
-     "off_rank": 98,
-     "def_rank": 13,
-     "net_rank": 40
-    },
-    "raw": {
-     "off_epa_play": -0.049049,
-     "def_epa_play_allowed": -0.090907,
-     "off_success_rate": 0.403846,
-     "def_success_rate_allowed": 0.417778
-    }
-   },
-   {
-    "team_id": "259",
-    "team": "Virginia Tech",
-    "conference": "ACC",
-    "season": 2026,
-    "games": 6,
-    "plays": 379,
-    "adjusted": {
-     "off_epa_play": 0.199167,
-     "def_epa_play_allowed": 0.091808,
-     "net_epa_play": 0.107359,
-     "off_rank": 8,
-     "def_rank": 104,
-     "net_rank": 41
-    },
-    "raw": {
-     "off_epa_play": 0.104958,
-     "def_epa_play_allowed": 0.054916,
-     "off_success_rate": 0.467018,
-     "def_success_rate_allowed": 0.419048
-    }
-   },
-   {
-    "team_id": "245",
-    "team": "Texas A&M",
+    "team_id": "145",
+    "team": "Ole Miss",
     "conference": "SEC",
     "season": 2026,
-    "games": 6,
-    "plays": 416,
+    "games": 11,
+    "plays": 767,
     "adjusted": {
-     "off_epa_play": -0.04919,
-     "def_epa_play_allowed": -0.148749,
-     "net_epa_play": 0.099559,
-     "off_rank": 83,
-     "def_rank": 21,
-     "net_rank": 42
+     "off_epa_play": 0.205714,
+     "def_epa_play_allowed": -0.025552,
+     "net_epa_play": 0.231266,
+     "off_rank": 9,
+     "def_rank": 55,
+     "net_rank": 19
     },
     "raw": {
-     "off_epa_play": -0.048799,
-     "def_epa_play_allowed": -0.072777,
-     "off_success_rate": 0.4375,
-     "def_success_rate_allowed": 0.394659
-    }
-   },
-   {
-    "team_id": "239",
-    "team": "Baylor",
-    "conference": "Big 12",
-    "season": 2026,
-    "games": 4,
-    "plays": 318,
-    "adjusted": {
-     "off_epa_play": 0.02633,
-     "def_epa_play_allowed": -0.072699,
-     "net_epa_play": 0.099029,
-     "off_rank": 54,
-     "def_rank": 43,
-     "net_rank": 43
-    },
-    "raw": {
-     "off_epa_play": -0.01276,
-     "def_epa_play_allowed": -0.095391,
-     "off_success_rate": 0.40566,
-     "def_success_rate_allowed": 0.407166
-    }
-   },
-   {
-    "team_id": "228",
-    "team": "Clemson",
-    "conference": "ACC",
-    "season": 2026,
-    "games": 5,
-    "plays": 326,
-    "adjusted": {
-     "off_epa_play": -0.104702,
-     "def_epa_play_allowed": -0.20326,
-     "net_epa_play": 0.098558,
-     "off_rank": 104,
-     "def_rank": 12,
-     "net_rank": 44
-    },
-    "raw": {
-     "off_epa_play": -0.132257,
-     "def_epa_play_allowed": -0.044141,
-     "off_success_rate": 0.398773,
-     "def_success_rate_allowed": 0.433908
-    }
-   },
-   {
-    "team_id": "309",
-    "team": "Louisiana",
-    "conference": "Sun Belt",
-    "season": 2026,
-    "games": 5,
-    "plays": 320,
-    "adjusted": {
-     "off_epa_play": 0.019466,
-     "def_epa_play_allowed": -0.077843,
-     "net_epa_play": 0.097309,
-     "off_rank": 57,
-     "def_rank": 41,
-     "net_rank": 45
-    },
-    "raw": {
-     "off_epa_play": 0.125919,
-     "def_epa_play_allowed": 0.020521,
-     "off_success_rate": 0.45625,
-     "def_success_rate_allowed": 0.444079
-    }
-   },
-   {
-    "team_id": "38",
-    "team": "Colorado",
-    "conference": "Big 12",
-    "season": 2026,
-    "games": 4,
-    "plays": 298,
-    "adjusted": {
-     "off_epa_play": -0.176007,
-     "def_epa_play_allowed": -0.273173,
-     "net_epa_play": 0.097166,
-     "off_rank": 123,
-     "def_rank": 4,
-     "net_rank": 46
-    },
-    "raw": {
-     "off_epa_play": -0.160569,
-     "def_epa_play_allowed": -0.150227,
-     "off_success_rate": 0.402685,
-     "def_success_rate_allowed": 0.403846
-    }
-   },
-   {
-    "team_id": "2335",
-    "team": "Liberty",
-    "conference": "Conference USA",
-    "season": 2026,
-    "games": 5,
-    "plays": 316,
-    "adjusted": {
-     "off_epa_play": 0.058324,
-     "def_epa_play_allowed": -0.035678,
-     "net_epa_play": 0.094002,
-     "off_rank": 43,
-     "def_rank": 60,
-     "net_rank": 47
-    },
-    "raw": {
-     "off_epa_play": 0.188574,
-     "def_epa_play_allowed": -0.058023,
-     "off_success_rate": 0.493671,
-     "def_success_rate_allowed": 0.381944
-    }
-   },
-   {
-    "team_id": "2649",
-    "team": "Toledo",
-    "conference": "Mid-American",
-    "season": 2026,
-    "games": 6,
-    "plays": 343,
-    "adjusted": {
-     "off_epa_play": 0.017018,
-     "def_epa_play_allowed": -0.076764,
-     "net_epa_play": 0.093781,
-     "off_rank": 58,
-     "def_rank": 42,
-     "net_rank": 48
-    },
-    "raw": {
-     "off_epa_play": 0.138183,
-     "def_epa_play_allowed": -0.003992,
-     "off_success_rate": 0.457726,
-     "def_success_rate_allowed": 0.389785
-    }
-   },
-   {
-    "team_id": "264",
-    "team": "Washington",
-    "conference": "Big Ten",
-    "season": 2026,
-    "games": 6,
-    "plays": 385,
-    "adjusted": {
-     "off_epa_play": -0.031192,
-     "def_epa_play_allowed": -0.121375,
-     "net_epa_play": 0.090183,
-     "off_rank": 75,
-     "def_rank": 29,
-     "net_rank": 49
-    },
-    "raw": {
-     "off_epa_play": 0.029723,
-     "def_epa_play_allowed": -0.085143,
-     "off_success_rate": 0.438961,
-     "def_success_rate_allowed": 0.403794
-    }
-   },
-   {
-    "team_id": "213",
-    "team": "Penn State",
-    "conference": "Big Ten",
-    "season": 2026,
-    "games": 7,
-    "plays": 409,
-    "adjusted": {
-     "off_epa_play": -0.045452,
-     "def_epa_play_allowed": -0.132847,
-     "net_epa_play": 0.087395,
-     "off_rank": 81,
-     "def_rank": 25,
-     "net_rank": 50
-    },
-    "raw": {
-     "off_epa_play": 0.057855,
-     "def_epa_play_allowed": -0.040341,
-     "off_success_rate": 0.437653,
-     "def_success_rate_allowed": 0.419178
-    }
-   },
-   {
-    "team_id": "221",
-    "team": "Pittsburgh",
-    "conference": "ACC",
-    "season": 2026,
-    "games": 6,
-    "plays": 412,
-    "adjusted": {
-     "off_epa_play": 0.002969,
-     "def_epa_play_allowed": -0.084383,
-     "net_epa_play": 0.087352,
-     "off_rank": 65,
-     "def_rank": 39,
-     "net_rank": 51
-    },
-    "raw": {
-     "off_epa_play": 0.042301,
-     "def_epa_play_allowed": -0.039892,
-     "off_success_rate": 0.432039,
-     "def_success_rate_allowed": 0.381471
-    }
-   },
-   {
-    "team_id": "249",
-    "team": "North Texas",
-    "conference": "American Athletic",
-    "season": 2026,
-    "games": 5,
-    "plays": 371,
-    "adjusted": {
-     "off_epa_play": 0.162225,
-     "def_epa_play_allowed": 0.076542,
-     "net_epa_play": 0.085683,
-     "off_rank": 19,
-     "def_rank": 99,
-     "net_rank": 52
-    },
-    "raw": {
-     "off_epa_play": 0.202767,
-     "def_epa_play_allowed": 0.112235,
-     "off_success_rate": 0.458221,
-     "def_success_rate_allowed": 0.442724
-    }
-   },
-   {
-    "team_id": "256",
-    "team": "James Madison",
-    "conference": "Sun Belt",
-    "season": 2026,
-    "games": 6,
-    "plays": 410,
-    "adjusted": {
-     "off_epa_play": 0.048715,
-     "def_epa_play_allowed": -0.012174,
-     "net_epa_play": 0.06089,
-     "off_rank": 47,
-     "def_rank": 71,
-     "net_rank": 53
-    },
-    "raw": {
-     "off_epa_play": 0.133188,
-     "def_epa_play_allowed": -0.022401,
-     "off_success_rate": 0.436585,
-     "def_success_rate_allowed": 0.404255
+     "off_epa_play": 0.135537,
+     "def_epa_play_allowed": 0.071644,
+     "off_success_rate": 0.488918,
+     "def_success_rate_allowed": 0.429341
     }
    },
    {
@@ -1204,417 +456,175 @@
     "team": "USC",
     "conference": "Big Ten",
     "season": 2026,
-    "games": 7,
-    "plays": 479,
+    "games": 12,
+    "plays": 815,
     "adjusted": {
-     "off_epa_play": 0.227899,
-     "def_epa_play_allowed": 0.174789,
-     "net_epa_play": 0.05311,
-     "off_rank": 3,
-     "def_rank": 128,
-     "net_rank": 54
+     "off_epa_play": 0.21413,
+     "def_epa_play_allowed": -0.01065,
+     "net_epa_play": 0.22478,
+     "off_rank": 7,
+     "def_rank": 62,
+     "net_rank": 20
     },
     "raw": {
-     "off_epa_play": 0.234941,
-     "def_epa_play_allowed": 0.20638,
-     "off_success_rate": 0.524008,
-     "def_success_rate_allowed": 0.463054
+     "off_epa_play": 0.165928,
+     "def_epa_play_allowed": 0.136541,
+     "off_success_rate": 0.505521,
+     "def_success_rate_allowed": 0.447802
     }
    },
    {
-    "team_id": "52",
-    "team": "Florida State",
-    "conference": "ACC",
-    "season": 2026,
-    "games": 5,
-    "plays": 335,
-    "adjusted": {
-     "off_epa_play": 0.164077,
-     "def_epa_play_allowed": 0.111498,
-     "net_epa_play": 0.052579,
-     "off_rank": 18,
-     "def_rank": 110,
-     "net_rank": 55
-    },
-    "raw": {
-     "off_epa_play": 0.146274,
-     "def_epa_play_allowed": 0.166119,
-     "off_success_rate": 0.459701,
-     "def_success_rate_allowed": 0.476636
-    }
-   },
-   {
-    "team_id": "238",
-    "team": "Vanderbilt",
-    "conference": "SEC",
-    "season": 2026,
-    "games": 5,
-    "plays": 319,
-    "adjusted": {
-     "off_epa_play": 0.003571,
-     "def_epa_play_allowed": -0.048042,
-     "net_epa_play": 0.051614,
-     "off_rank": 64,
-     "def_rank": 53,
-     "net_rank": 56
-    },
-    "raw": {
-     "off_epa_play": 0.075297,
-     "def_epa_play_allowed": 0.118234,
-     "off_success_rate": 0.438871,
-     "def_success_rate_allowed": 0.439024
-    }
-   },
-   {
-    "team_id": "2132",
-    "team": "Cincinnati",
-    "conference": "Big 12",
-    "season": 2026,
-    "games": 5,
-    "plays": 313,
-    "adjusted": {
-     "off_epa_play": 0.055811,
-     "def_epa_play_allowed": 0.01295,
-     "net_epa_play": 0.042861,
-     "off_rank": 44,
-     "def_rank": 79,
-     "net_rank": 57
-    },
-    "raw": {
-     "off_epa_play": 0.172392,
-     "def_epa_play_allowed": 0.13652,
-     "off_success_rate": 0.466454,
-     "def_success_rate_allowed": 0.46978
-    }
-   },
-   {
-    "team_id": "326",
-    "team": "Texas State",
-    "conference": "Pac-12",
-    "season": 2026,
-    "games": 5,
-    "plays": 392,
-    "adjusted": {
-     "off_epa_play": 0.116679,
-     "def_epa_play_allowed": 0.077724,
-     "net_epa_play": 0.038955,
-     "off_rank": 33,
-     "def_rank": 100,
-     "net_rank": 58
-    },
-    "raw": {
-     "off_epa_play": 0.176789,
-     "def_epa_play_allowed": 0.157552,
-     "off_success_rate": 0.507653,
-     "def_success_rate_allowed": 0.487106
-    }
-   },
-   {
-    "team_id": "2116",
-    "team": "UCF",
-    "conference": "Big 12",
-    "season": 2026,
-    "games": 5,
-    "plays": 305,
-    "adjusted": {
-     "off_epa_play": -0.031894,
-     "def_epa_play_allowed": -0.06844,
-     "net_epa_play": 0.036546,
-     "off_rank": 76,
-     "def_rank": 44,
-     "net_rank": 59
-    },
-    "raw": {
-     "off_epa_play": -0.024506,
-     "def_epa_play_allowed": 0.033335,
-     "off_success_rate": 0.409836,
-     "def_success_rate_allowed": 0.432203
-    }
-   },
-   {
-    "team_id": "127",
-    "team": "Michigan State",
+    "team_id": "275",
+    "team": "Wisconsin",
     "conference": "Big Ten",
     "season": 2026,
-    "games": 7,
-    "plays": 448,
+    "games": 11,
+    "plays": 655,
     "adjusted": {
-     "off_epa_play": -0.005253,
-     "def_epa_play_allowed": -0.04018,
-     "net_epa_play": 0.034927,
-     "off_rank": 70,
-     "def_rank": 55,
-     "net_rank": 60
+     "off_epa_play": 0.038747,
+     "def_epa_play_allowed": -0.182178,
+     "net_epa_play": 0.220925,
+     "off_rank": 55,
+     "def_rank": 12,
+     "net_rank": 21
     },
     "raw": {
-     "off_epa_play": -0.008091,
-     "def_epa_play_allowed": 0.09948,
-     "off_success_rate": 0.455357,
-     "def_success_rate_allowed": 0.428571
+     "off_epa_play": 0.043119,
+     "def_epa_play_allowed": -0.102265,
+     "off_success_rate": 0.430534,
+     "def_success_rate_allowed": 0.398268
     }
    },
    {
-    "team_id": "290",
-    "team": "Georgia Southern",
-    "conference": "Sun Belt",
-    "season": 2026,
-    "games": 6,
-    "plays": 397,
-    "adjusted": {
-     "off_epa_play": 0.040393,
-     "def_epa_play_allowed": 0.02131,
-     "net_epa_play": 0.019083,
-     "off_rank": 50,
-     "def_rank": 85,
-     "net_rank": 61
-    },
-    "raw": {
-     "off_epa_play": 0.079743,
-     "def_epa_play_allowed": 0.047516,
-     "off_success_rate": 0.445844,
-     "def_success_rate_allowed": 0.45953
-    }
-   },
-   {
-    "team_id": "135",
-    "team": "Minnesota",
-    "conference": "Big Ten",
-    "season": 2026,
-    "games": 5,
-    "plays": 303,
-    "adjusted": {
-     "off_epa_play": -0.152912,
-     "def_epa_play_allowed": -0.170369,
-     "net_epa_play": 0.017457,
-     "off_rank": 119,
-     "def_rank": 18,
-     "net_rank": 62
-    },
-    "raw": {
-     "off_epa_play": -0.075545,
-     "def_epa_play_allowed": -0.053008,
-     "off_success_rate": 0.39934,
-     "def_success_rate_allowed": 0.428571
-    }
-   },
-   {
-    "team_id": "2509",
-    "team": "Purdue",
-    "conference": "Big Ten",
-    "season": 2026,
-    "games": 6,
-    "plays": 405,
-    "adjusted": {
-     "off_epa_play": 0.121121,
-     "def_epa_play_allowed": 0.105741,
-     "net_epa_play": 0.01538,
-     "off_rank": 30,
-     "def_rank": 108,
-     "net_rank": 63
-    },
-    "raw": {
-     "off_epa_play": 0.095956,
-     "def_epa_play_allowed": 0.233679,
-     "off_success_rate": 0.479012,
-     "def_success_rate_allowed": 0.492105
-    }
-   },
-   {
-    "team_id": "2567",
-    "team": "SMU",
-    "conference": "ACC",
-    "season": 2026,
-    "games": 5,
-    "plays": 351,
-    "adjusted": {
-     "off_epa_play": 0.027682,
-     "def_epa_play_allowed": 0.017515,
-     "net_epa_play": 0.010167,
-     "off_rank": 53,
-     "def_rank": 82,
-     "net_rank": 64
-    },
-    "raw": {
-     "off_epa_play": 0.105506,
-     "def_epa_play_allowed": 0.049043,
-     "off_success_rate": 0.490028,
-     "def_success_rate_allowed": 0.409836
-    }
-   },
-   {
-    "team_id": "2439",
-    "team": "UNLV",
-    "conference": "Mountain West",
-    "season": 2026,
-    "games": 7,
-    "plays": 408,
-    "adjusted": {
-     "off_epa_play": -0.095487,
-     "def_epa_play_allowed": -0.102712,
-     "net_epa_play": 0.007225,
-     "off_rank": 101,
-     "def_rank": 34,
-     "net_rank": 65
-    },
-    "raw": {
-     "off_epa_play": -0.035524,
-     "def_epa_play_allowed": -0.064868,
-     "off_success_rate": 0.392157,
-     "def_success_rate_allowed": 0.388489
-    }
-   },
-   {
-    "team_id": "2348",
-    "team": "Louisiana Tech",
-    "conference": "Sun Belt",
-    "season": 2026,
-    "games": 4,
-    "plays": 264,
-    "adjusted": {
-     "off_epa_play": -0.033621,
-     "def_epa_play_allowed": -0.036771,
-     "net_epa_play": 0.00315,
-     "off_rank": 77,
-     "def_rank": 58,
-     "net_rank": 66
-    },
-    "raw": {
-     "off_epa_play": 0.008735,
-     "def_epa_play_allowed": 0.084095,
-     "off_success_rate": 0.405303,
-     "def_success_rate_allowed": 0.435714
-    }
-   },
-   {
-    "team_id": "2636",
-    "team": "UTSA",
-    "conference": "American Athletic",
-    "season": 2026,
-    "games": 5,
-    "plays": 332,
-    "adjusted": {
-     "off_epa_play": 0.035672,
-     "def_epa_play_allowed": 0.043049,
-     "net_epa_play": -0.007377,
-     "off_rank": 51,
-     "def_rank": 90,
-     "net_rank": 67
-    },
-    "raw": {
-     "off_epa_play": 0.142162,
-     "def_epa_play_allowed": 0.075168,
-     "off_success_rate": 0.466867,
-     "def_success_rate_allowed": 0.447514
-    }
-   },
-   {
-    "team_id": "66",
-    "team": "Iowa State",
-    "conference": "Big 12",
-    "season": 2026,
-    "games": 5,
-    "plays": 321,
-    "adjusted": {
-     "off_epa_play": -0.0612,
-     "def_epa_play_allowed": -0.053335,
-     "net_epa_play": -0.007865,
-     "off_rank": 89,
-     "def_rank": 50,
-     "net_rank": 68
-    },
-    "raw": {
-     "off_epa_play": 0.036037,
-     "def_epa_play_allowed": 0.101921,
-     "off_success_rate": 0.420561,
-     "def_success_rate_allowed": 0.444828
-    }
-   },
-   {
-    "team_id": "103",
-    "team": "Boston College",
-    "conference": "ACC",
-    "season": 2026,
-    "games": 5,
-    "plays": 320,
-    "adjusted": {
-     "off_epa_play": -0.095967,
-     "def_epa_play_allowed": -0.088043,
-     "net_epa_play": -0.007924,
-     "off_rank": 102,
-     "def_rank": 37,
-     "net_rank": 69
-    },
-    "raw": {
-     "off_epa_play": -0.022519,
-     "def_epa_play_allowed": -0.00502,
-     "off_success_rate": 0.403125,
-     "def_success_rate_allowed": 0.45092
-    }
-   },
-   {
-    "team_id": "2449",
-    "team": "North Dakota State",
-    "conference": "Mountain West",
-    "season": 2026,
-    "games": 5,
-    "plays": 313,
-    "adjusted": {
-     "off_epa_play": -0.165374,
-     "def_epa_play_allowed": -0.156517,
-     "net_epa_play": -0.008856,
-     "off_rank": 121,
-     "def_rank": 19,
-     "net_rank": 70
-    },
-    "raw": {
-     "off_epa_play": -0.037984,
-     "def_epa_play_allowed": -0.148402,
-     "off_success_rate": 0.41853,
-     "def_success_rate_allowed": 0.426621
-    }
-   },
-   {
-    "team_id": "278",
-    "team": "Fresno State",
-    "conference": "Pac-12",
-    "season": 2026,
-    "games": 6,
-    "plays": 353,
-    "adjusted": {
-     "off_epa_play": -0.016619,
-     "def_epa_play_allowed": -0.005213,
-     "net_epa_play": -0.011406,
-     "off_rank": 71,
-     "def_rank": 75,
-     "net_rank": 71
-    },
-    "raw": {
-     "off_epa_play": 0.105287,
-     "def_epa_play_allowed": 0.0078,
-     "off_success_rate": 0.436261,
-     "def_success_rate_allowed": 0.457711
-    }
-   },
-   {
-    "team_id": "2229",
-    "team": "Florida International",
+    "team_id": "2335",
+    "team": "Liberty",
     "conference": "Conference USA",
     "season": 2026,
-    "games": 5,
-    "plays": 373,
+    "games": 12,
+    "plays": 745,
     "adjusted": {
-     "off_epa_play": -0.150378,
-     "def_epa_play_allowed": -0.134311,
-     "net_epa_play": -0.016067,
-     "off_rank": 118,
-     "def_rank": 24,
-     "net_rank": 72
+     "off_epa_play": 0.117014,
+     "def_epa_play_allowed": -0.103618,
+     "net_epa_play": 0.220633,
+     "off_rank": 24,
+     "def_rank": 33,
+     "net_rank": 22
     },
     "raw": {
-     "off_epa_play": -0.039482,
-     "def_epa_play_allowed": -0.127519,
-     "off_success_rate": 0.418231,
-     "def_success_rate_allowed": 0.371711
+     "off_epa_play": 0.216356,
+     "def_epa_play_allowed": -0.036944,
+     "off_success_rate": 0.519463,
+     "def_success_rate_allowed": 0.400552
+    }
+   },
+   {
+    "team_id": "26",
+    "team": "UCLA",
+    "conference": "Big Ten",
+    "season": 2026,
+    "games": 13,
+    "plays": 842,
+    "adjusted": {
+     "off_epa_play": 0.0067,
+     "def_epa_play_allowed": -0.20665,
+     "net_epa_play": 0.21335,
+     "off_rank": 68,
+     "def_rank": 9,
+     "net_rank": 23
+    },
+    "raw": {
+     "off_epa_play": 0.012275,
+     "def_epa_play_allowed": -0.160817,
+     "off_success_rate": 0.42399,
+     "def_success_rate_allowed": 0.35201
+    }
+   },
+   {
+    "team_id": "2641",
+    "team": "Texas Tech",
+    "conference": "Big 12",
+    "season": 2026,
+    "games": 12,
+    "plays": 797,
+    "adjusted": {
+     "off_epa_play": 0.051834,
+     "def_epa_play_allowed": -0.155968,
+     "net_epa_play": 0.207802,
+     "off_rank": 49,
+     "def_rank": 17,
+     "net_rank": 24
+    },
+    "raw": {
+     "off_epa_play": 0.072528,
+     "def_epa_play_allowed": 0.000763,
+     "off_success_rate": 0.430364,
+     "def_success_rate_allowed": 0.409745
+    }
+   },
+   {
+    "team_id": "142",
+    "team": "Missouri",
+    "conference": "SEC",
+    "season": 2026,
+    "games": 11,
+    "plays": 684,
+    "adjusted": {
+     "off_epa_play": 0.081452,
+     "def_epa_play_allowed": -0.119132,
+     "net_epa_play": 0.200584,
+     "off_rank": 36,
+     "def_rank": 26,
+     "net_rank": 25
+    },
+    "raw": {
+     "off_epa_play": 0.068456,
+     "def_epa_play_allowed": -0.018746,
+     "off_success_rate": 0.407895,
+     "def_success_rate_allowed": 0.437173
+    }
+   },
+   {
+    "team_id": "201",
+    "team": "Oklahoma",
+    "conference": "SEC",
+    "season": 2026,
+    "games": 12,
+    "plays": 798,
+    "adjusted": {
+     "off_epa_play": 0.026559,
+     "def_epa_play_allowed": -0.17231,
+     "net_epa_play": 0.198869,
+     "off_rank": 59,
+     "def_rank": 14,
+     "net_rank": 26
+    },
+    "raw": {
+     "off_epa_play": 0.004987,
+     "def_epa_play_allowed": -0.122065,
+     "off_success_rate": 0.432331,
+     "def_success_rate_allowed": 0.366322
+    }
+   },
+   {
+    "team_id": "77",
+    "team": "Northwestern",
+    "conference": "Big Ten",
+    "season": 2026,
+    "games": 11,
+    "plays": 702,
+    "adjusted": {
+     "off_epa_play": 0.174604,
+     "def_epa_play_allowed": -0.023664,
+     "net_epa_play": 0.198268,
+     "off_rank": 11,
+     "def_rank": 56,
+     "net_rank": 27
+    },
+    "raw": {
+     "off_epa_play": 0.143244,
+     "def_epa_play_allowed": 0.045065,
+     "off_success_rate": 0.461538,
+     "def_success_rate_allowed": 0.466859
     }
    },
    {
@@ -1622,615 +632,87 @@
     "team": "Auburn",
     "conference": "SEC",
     "season": 2026,
-    "games": 6,
-    "plays": 357,
+    "games": 11,
+    "plays": 751,
     "adjusted": {
-     "off_epa_play": -0.004455,
-     "def_epa_play_allowed": 0.014218,
-     "net_epa_play": -0.018672,
-     "off_rank": 69,
-     "def_rank": 80,
-     "net_rank": 73
+     "off_epa_play": 0.094121,
+     "def_epa_play_allowed": -0.095985,
+     "net_epa_play": 0.190106,
+     "off_rank": 32,
+     "def_rank": 35,
+     "net_rank": 28
     },
     "raw": {
-     "off_epa_play": 0.047589,
-     "def_epa_play_allowed": 0.018736,
-     "off_success_rate": 0.442577,
-     "def_success_rate_allowed": 0.451697
+     "off_epa_play": 0.023787,
+     "def_epa_play_allowed": 0.013729,
+     "off_success_rate": 0.435419,
+     "def_success_rate_allowed": 0.436965
     }
    },
    {
-    "team_id": "2426",
-    "team": "Navy",
-    "conference": "American Athletic",
-    "season": 2026,
-    "games": 4,
-    "plays": 248,
-    "adjusted": {
-     "off_epa_play": -0.040037,
-     "def_epa_play_allowed": -0.012297,
-     "net_epa_play": -0.027741,
-     "off_rank": 78,
-     "def_rank": 69,
-     "net_rank": 74
-    },
-    "raw": {
-     "off_epa_play": 0.08216,
-     "def_epa_play_allowed": 0.06988,
-     "off_success_rate": 0.447581,
-     "def_success_rate_allowed": 0.407547
-    }
-   },
-   {
-    "team_id": "58",
-    "team": "South Florida",
-    "conference": "American Athletic",
-    "season": 2026,
-    "games": 5,
-    "plays": 285,
-    "adjusted": {
-     "off_epa_play": -0.086308,
-     "def_epa_play_allowed": -0.058115,
-     "net_epa_play": -0.028193,
-     "off_rank": 97,
-     "def_rank": 47,
-     "net_rank": 75
-    },
-    "raw": {
-     "off_epa_play": 0.061697,
-     "def_epa_play_allowed": 0.009967,
-     "off_success_rate": 0.459649,
-     "def_success_rate_allowed": 0.431677
-    }
-   },
-   {
-    "team_id": "349",
-    "team": "Army",
-    "conference": "American Athletic",
-    "season": 2026,
-    "games": 5,
-    "plays": 319,
-    "adjusted": {
-     "off_epa_play": 0.180185,
-     "def_epa_play_allowed": 0.224313,
-     "net_epa_play": -0.044128,
-     "off_rank": 13,
-     "def_rank": 133,
-     "net_rank": 76
-    },
-    "raw": {
-     "off_epa_play": 0.279347,
-     "def_epa_play_allowed": 0.268143,
-     "off_success_rate": 0.514107,
-     "def_success_rate_allowed": 0.461806
-    }
-   },
-   {
-    "team_id": "202",
-    "team": "Tulsa",
-    "conference": "American Athletic",
-    "season": 2026,
-    "games": 5,
-    "plays": 326,
-    "adjusted": {
-     "off_epa_play": -0.003651,
-     "def_epa_play_allowed": 0.040485,
-     "net_epa_play": -0.044137,
-     "off_rank": 67,
-     "def_rank": 89,
-     "net_rank": 77
-    },
-    "raw": {
-     "off_epa_play": 0.056778,
-     "def_epa_play_allowed": 0.064046,
-     "off_success_rate": 0.374233,
-     "def_success_rate_allowed": 0.436031
-    }
-   },
-   {
-    "team_id": "8",
-    "team": "Arkansas",
-    "conference": "SEC",
-    "season": 2026,
-    "games": 5,
-    "plays": 324,
-    "adjusted": {
-     "off_epa_play": -0.070492,
-     "def_epa_play_allowed": -0.02085,
-     "net_epa_play": -0.049641,
-     "off_rank": 92,
-     "def_rank": 65,
-     "net_rank": 78
-    },
-    "raw": {
-     "off_epa_play": -0.049345,
-     "def_epa_play_allowed": 0.140839,
-     "off_success_rate": 0.398148,
-     "def_success_rate_allowed": 0.486928
-    }
-   },
-   {
-    "team_id": "2247",
-    "team": "Georgia State",
-    "conference": "Sun Belt",
-    "season": 2026,
-    "games": 5,
-    "plays": 339,
-    "adjusted": {
-     "off_epa_play": -0.003721,
-     "def_epa_play_allowed": 0.051584,
-     "net_epa_play": -0.055305,
-     "off_rank": 68,
-     "def_rank": 94,
-     "net_rank": 79
-    },
-    "raw": {
-     "off_epa_play": 0.086793,
-     "def_epa_play_allowed": 0.053421,
-     "off_success_rate": 0.424779,
-     "def_success_rate_allowed": 0.417722
-    }
-   },
-   {
-    "team_id": "2117",
-    "team": "Central Michigan",
-    "conference": "Mid-American",
-    "season": 2026,
-    "games": 6,
-    "plays": 332,
-    "adjusted": {
-     "off_epa_play": -0.066681,
-     "def_epa_play_allowed": -0.002262,
-     "net_epa_play": -0.064419,
-     "off_rank": 90,
-     "def_rank": 76,
-     "net_rank": 80
-    },
-    "raw": {
-     "off_epa_play": 0.029945,
-     "def_epa_play_allowed": 0.072981,
-     "off_success_rate": 0.433735,
-     "def_success_rate_allowed": 0.501312
-    }
-   },
-   {
-    "team_id": "164",
-    "team": "Rutgers",
-    "conference": "Big Ten",
-    "season": 2026,
-    "games": 5,
-    "plays": 326,
-    "adjusted": {
-     "off_epa_play": 0.044478,
-     "def_epa_play_allowed": 0.116723,
-     "net_epa_play": -0.072245,
-     "off_rank": 49,
-     "def_rank": 112,
-     "net_rank": 81
-    },
-    "raw": {
-     "off_epa_play": 0.114031,
-     "def_epa_play_allowed": 0.218174,
-     "off_success_rate": 0.457055,
-     "def_success_rate_allowed": 0.468153
-    }
-   },
-   {
-    "team_id": "2711",
-    "team": "Western Michigan",
-    "conference": "Mid-American",
-    "season": 2026,
-    "games": 6,
-    "plays": 352,
-    "adjusted": {
-     "off_epa_play": -0.051134,
-     "def_epa_play_allowed": 0.021231,
-     "net_epa_play": -0.072365,
-     "off_rank": 85,
-     "def_rank": 84,
-     "net_rank": 82
-    },
-    "raw": {
-     "off_epa_play": 0.030511,
-     "def_epa_play_allowed": 0.027682,
-     "off_success_rate": 0.46875,
-     "def_success_rate_allowed": 0.45
-    }
-   },
-   {
-    "team_id": "25",
-    "team": "California",
-    "conference": "ACC",
-    "season": 2026,
-    "games": 5,
-    "plays": 352,
-    "adjusted": {
-     "off_epa_play": -0.091261,
-     "def_epa_play_allowed": -0.017762,
-     "net_epa_play": -0.073498,
-     "off_rank": 99,
-     "def_rank": 66,
-     "net_rank": 83
-    },
-    "raw": {
-     "off_epa_play": -0.101774,
-     "def_epa_play_allowed": 0.009818,
-     "off_success_rate": 0.383523,
-     "def_success_rate_allowed": 0.419753
-    }
-   },
-   {
-    "team_id": "258",
-    "team": "Virginia",
-    "conference": "ACC",
-    "season": 2026,
-    "games": 6,
-    "plays": 401,
-    "adjusted": {
-     "off_epa_play": -0.13133,
-     "def_epa_play_allowed": -0.047691,
-     "net_epa_play": -0.083639,
-     "off_rank": 111,
-     "def_rank": 54,
-     "net_rank": 84
-    },
-    "raw": {
-     "off_epa_play": 0.032156,
-     "def_epa_play_allowed": 0.069542,
-     "off_success_rate": 0.428928,
-     "def_success_rate_allowed": 0.440722
-    }
-   },
-   {
-    "team_id": "2006",
-    "team": "Akron",
-    "conference": "Mid-American",
-    "season": 2026,
-    "games": 6,
-    "plays": 323,
-    "adjusted": {
-     "off_epa_play": 0.02086,
-     "def_epa_play_allowed": 0.105865,
-     "net_epa_play": -0.085005,
-     "off_rank": 56,
-     "def_rank": 109,
-     "net_rank": 85
-    },
-    "raw": {
-     "off_epa_play": -0.052875,
-     "def_epa_play_allowed": 0.17557,
-     "off_success_rate": 0.430341,
-     "def_success_rate_allowed": 0.47181
-    }
-   },
-   {
-    "team_id": "55",
-    "team": "Jacksonville State",
-    "conference": "Conference USA",
-    "season": 2026,
-    "games": 6,
-    "plays": 363,
-    "adjusted": {
-     "off_epa_play": 0.016163,
-     "def_epa_play_allowed": 0.102089,
-     "net_epa_play": -0.085925,
-     "off_rank": 59,
-     "def_rank": 106,
-     "net_rank": 86
-    },
-    "raw": {
-     "off_epa_play": 0.055845,
-     "def_epa_play_allowed": 0.112522,
-     "off_success_rate": 0.484848,
-     "def_success_rate_allowed": 0.461153
-    }
-   },
-   {
-    "team_id": "5",
-    "team": "UAB",
-    "conference": "American Athletic",
-    "season": 2026,
-    "games": 6,
-    "plays": 394,
-    "adjusted": {
-     "off_epa_play": -0.070402,
-     "def_epa_play_allowed": 0.015806,
-     "net_epa_play": -0.086209,
-     "off_rank": 91,
-     "def_rank": 81,
-     "net_rank": 87
-    },
-    "raw": {
-     "off_epa_play": 0.046731,
-     "def_epa_play_allowed": 0.012173,
-     "off_success_rate": 0.459391,
-     "def_success_rate_allowed": 0.45641
-    }
-   },
-   {
-    "team_id": "183",
-    "team": "Syracuse",
-    "conference": "ACC",
-    "season": 2026,
-    "games": 4,
-    "plays": 323,
-    "adjusted": {
-     "off_epa_play": -0.049069,
-     "def_epa_play_allowed": 0.037854,
-     "net_epa_play": -0.086923,
-     "off_rank": 82,
-     "def_rank": 88,
-     "net_rank": 88
-    },
-    "raw": {
-     "off_epa_play": 0.018001,
-     "def_epa_play_allowed": 0.059799,
-     "off_success_rate": 0.430341,
-     "def_success_rate_allowed": 0.42915
-    }
-   },
-   {
-    "team_id": "356",
-    "team": "Illinois",
-    "conference": "Big Ten",
-    "season": 2026,
-    "games": 5,
-    "plays": 316,
-    "adjusted": {
-     "off_epa_play": 0.126394,
-     "def_epa_play_allowed": 0.217834,
-     "net_epa_play": -0.091441,
-     "off_rank": 26,
-     "def_rank": 131,
-     "net_rank": 89
-    },
-    "raw": {
-     "off_epa_play": 0.151174,
-     "def_epa_play_allowed": 0.337707,
-     "off_success_rate": 0.477848,
-     "def_success_rate_allowed": 0.532258
-    }
-   },
-   {
-    "team_id": "277",
-    "team": "West Virginia",
+    "team_id": "239",
+    "team": "Baylor",
     "conference": "Big 12",
     "season": 2026,
-    "games": 6,
-    "plays": 473,
+    "games": 11,
+    "plays": 794,
     "adjusted": {
-     "off_epa_play": 0.140825,
-     "def_epa_play_allowed": 0.232732,
-     "net_epa_play": -0.091907,
-     "off_rank": 22,
-     "def_rank": 136,
-     "net_rank": 90
+     "off_epa_play": 0.014327,
+     "def_epa_play_allowed": -0.175338,
+     "net_epa_play": 0.189665,
+     "off_rank": 64,
+     "def_rank": 13,
+     "net_rank": 29
     },
     "raw": {
-     "off_epa_play": 0.184972,
-     "def_epa_play_allowed": 0.294313,
-     "off_success_rate": 0.437632,
-     "def_success_rate_allowed": 0.51145
+     "off_epa_play": -0.029776,
+     "def_epa_play_allowed": -0.0686,
+     "off_success_rate": 0.389169,
+     "def_success_rate_allowed": 0.406553
     }
    },
    {
-    "team_id": "36",
-    "team": "Colorado State",
-    "conference": "Pac-12",
-    "season": 2026,
-    "games": 5,
-    "plays": 342,
-    "adjusted": {
-     "off_epa_play": 0.13241,
-     "def_epa_play_allowed": 0.224571,
-     "net_epa_play": -0.092162,
-     "off_rank": 23,
-     "def_rank": 134,
-     "net_rank": 91
-    },
-    "raw": {
-     "off_epa_play": 0.207998,
-     "def_epa_play_allowed": 0.388143,
-     "off_success_rate": 0.473684,
-     "def_success_rate_allowed": 0.596923
-    }
-   },
-   {
-    "team_id": "2655",
-    "team": "Tulane",
-    "conference": "American Athletic",
-    "season": 2026,
-    "games": 6,
-    "plays": 346,
-    "adjusted": {
-     "off_epa_play": -0.142307,
-     "def_epa_play_allowed": -0.04976,
-     "net_epa_play": -0.092547,
-     "off_rank": 116,
-     "def_rank": 52,
-     "net_rank": 92
-    },
-    "raw": {
-     "off_epa_play": 0.002932,
-     "def_epa_play_allowed": 0.067087,
-     "off_success_rate": 0.346821,
-     "def_success_rate_allowed": 0.435407
-    }
-   },
-   {
-    "team_id": "166",
-    "team": "New Mexico State",
-    "conference": "Conference USA",
-    "season": 2026,
-    "games": 5,
-    "plays": 317,
-    "adjusted": {
-     "off_epa_play": -0.107404,
-     "def_epa_play_allowed": -0.014756,
-     "net_epa_play": -0.092648,
-     "off_rank": 107,
-     "def_rank": 67,
-     "net_rank": 93
-    },
-    "raw": {
-     "off_epa_play": -0.055487,
-     "def_epa_play_allowed": -0.005611,
-     "off_success_rate": 0.403785,
-     "def_success_rate_allowed": 0.44868
-    }
-   },
-   {
-    "team_id": "328",
-    "team": "Utah State",
-    "conference": "Pac-12",
-    "season": 2026,
-    "games": 5,
-    "plays": 285,
-    "adjusted": {
-     "off_epa_play": -0.209243,
-     "def_epa_play_allowed": -0.108974,
-     "net_epa_play": -0.100269,
-     "off_rank": 127,
-     "def_rank": 31,
-     "net_rank": 94
-    },
-    "raw": {
-     "off_epa_play": -0.177633,
-     "def_epa_play_allowed": -0.0368,
-     "off_success_rate": 0.326316,
-     "def_success_rate_allowed": 0.412256
-    }
-   },
-   {
-    "team_id": "23",
-    "team": "San José State",
-    "conference": "Mountain West",
-    "season": 2026,
-    "games": 5,
-    "plays": 328,
-    "adjusted": {
-     "off_epa_play": -0.142593,
-     "def_epa_play_allowed": -0.036292,
-     "net_epa_play": -0.106301,
-     "off_rank": 117,
-     "def_rank": 59,
-     "net_rank": 95
-    },
-    "raw": {
-     "off_epa_play": -0.012107,
-     "def_epa_play_allowed": 0.012414,
-     "off_success_rate": 0.426829,
-     "def_success_rate_allowed": 0.449857
-    }
-   },
-   {
-    "team_id": "151",
-    "team": "East Carolina",
-    "conference": "American Athletic",
-    "season": 2026,
-    "games": 5,
-    "plays": 329,
-    "adjusted": {
-     "off_epa_play": -0.165619,
-     "def_epa_play_allowed": -0.058025,
-     "net_epa_play": -0.107594,
-     "off_rank": 122,
-     "def_rank": 48,
-     "net_rank": 96
-    },
-    "raw": {
-     "off_epa_play": -0.136467,
-     "def_epa_play_allowed": -0.069419,
-     "off_success_rate": 0.3769,
-     "def_success_rate_allowed": 0.394813
-    }
-   },
-   {
-    "team_id": "120",
-    "team": "Maryland",
-    "conference": "Big Ten",
-    "season": 2026,
-    "games": 6,
-    "plays": 396,
-    "adjusted": {
-     "off_epa_play": -0.11814,
-     "def_epa_play_allowed": -0.008179,
-     "net_epa_play": -0.109961,
-     "off_rank": 109,
-     "def_rank": 73,
-     "net_rank": 97
-    },
-    "raw": {
-     "off_epa_play": -0.071574,
-     "def_epa_play_allowed": 0.143061,
-     "off_success_rate": 0.383838,
-     "def_success_rate_allowed": 0.444444
-    }
-   },
-   {
-    "team_id": "295",
-    "team": "Old Dominion",
+    "team_id": "290",
+    "team": "Georgia Southern",
     "conference": "Sun Belt",
     "season": 2026,
-    "games": 6,
-    "plays": 378,
+    "games": 12,
+    "plays": 771,
     "adjusted": {
-     "off_epa_play": -0.298354,
-     "def_epa_play_allowed": -0.184853,
-     "net_epa_play": -0.113502,
-     "off_rank": 136,
-     "def_rank": 17,
-     "net_rank": 98
+     "off_epa_play": 0.102955,
+     "def_epa_play_allowed": -0.072436,
+     "net_epa_play": 0.175391,
+     "off_rank": 28,
+     "def_rank": 42,
+     "net_rank": 30
     },
     "raw": {
-     "off_epa_play": -0.222504,
-     "def_epa_play_allowed": -0.076604,
-     "off_success_rate": 0.325397,
-     "def_success_rate_allowed": 0.385882
+     "off_epa_play": 0.118522,
+     "def_epa_play_allowed": -0.075973,
+     "off_success_rate": 0.459144,
+     "def_success_rate_allowed": 0.422497
     }
    },
    {
-    "team_id": "113",
-    "team": "Massachusetts",
-    "conference": "Mid-American",
+    "team_id": "213",
+    "team": "Penn State",
+    "conference": "Big Ten",
     "season": 2026,
-    "games": 5,
-    "plays": 299,
+    "games": 12,
+    "plays": 783,
     "adjusted": {
-     "off_epa_play": -0.081848,
-     "def_epa_play_allowed": 0.036057,
-     "net_epa_play": -0.117905,
-     "off_rank": 96,
-     "def_rank": 87,
-     "net_rank": 99
+     "off_epa_play": 0.052483,
+     "def_epa_play_allowed": -0.116858,
+     "net_epa_play": 0.169341,
+     "off_rank": 46,
+     "def_rank": 29,
+     "net_rank": 31
     },
     "raw": {
-     "off_epa_play": 0.087876,
-     "def_epa_play_allowed": -0.046737,
-     "off_success_rate": 0.438127,
-     "def_success_rate_allowed": 0.425926
-    }
-   },
-   {
-    "team_id": "242",
-    "team": "Rice",
-    "conference": "American Athletic",
-    "season": 2026,
-    "games": 5,
-    "plays": 295,
-    "adjusted": {
-     "off_epa_play": -0.115204,
-     "def_epa_play_allowed": 0.009303,
-     "net_epa_play": -0.124507,
-     "off_rank": 108,
-     "def_rank": 78,
-     "net_rank": 100
-    },
-    "raw": {
-     "off_epa_play": -0.085553,
-     "def_epa_play_allowed": 0.089148,
-     "off_success_rate": 0.386441,
-     "def_success_rate_allowed": 0.440476
+     "off_epa_play": 0.088012,
+     "def_epa_play_allowed": -0.012134,
+     "off_success_rate": 0.436782,
+     "def_success_rate_allowed": 0.40483
     }
    },
    {
@@ -2238,791 +720,769 @@
     "team": "Duke",
     "conference": "ACC",
     "season": 2026,
-    "games": 5,
-    "plays": 281,
+    "games": 11,
+    "plays": 705,
     "adjusted": {
-     "off_epa_play": -0.136918,
-     "def_epa_play_allowed": -0.012185,
-     "net_epa_play": -0.124733,
-     "off_rank": 113,
-     "def_rank": 70,
-     "net_rank": 101
+     "off_epa_play": 0.036561,
+     "def_epa_play_allowed": -0.116956,
+     "net_epa_play": 0.153518,
+     "off_rank": 56,
+     "def_rank": 28,
+     "net_rank": 32
     },
     "raw": {
-     "off_epa_play": 0.150154,
-     "def_epa_play_allowed": -0.021002,
-     "off_success_rate": 0.430605,
-     "def_success_rate_allowed": 0.42
+     "off_epa_play": 0.037954,
+     "def_epa_play_allowed": -0.038533,
+     "off_success_rate": 0.407092,
+     "def_success_rate_allowed": 0.429587
     }
    },
    {
-    "team_id": "195",
-    "team": "Ohio",
-    "conference": "Mid-American",
+    "team_id": "264",
+    "team": "Washington",
+    "conference": "Big Ten",
     "season": 2026,
-    "games": 5,
-    "plays": 312,
+    "games": 11,
+    "plays": 707,
     "adjusted": {
-     "off_epa_play": -0.051001,
-     "def_epa_play_allowed": 0.080659,
-     "net_epa_play": -0.13166,
-     "off_rank": 84,
-     "def_rank": 101,
-     "net_rank": 102
+     "off_epa_play": 0.066052,
+     "def_epa_play_allowed": -0.08694,
+     "net_epa_play": 0.152992,
+     "off_rank": 42,
+     "def_rank": 41,
+     "net_rank": 33
     },
     "raw": {
-     "off_epa_play": 0.068424,
-     "def_epa_play_allowed": 0.158601,
-     "off_success_rate": 0.451923,
-     "def_success_rate_allowed": 0.459701
+     "off_epa_play": 0.045796,
+     "def_epa_play_allowed": -0.032336,
+     "off_success_rate": 0.437058,
+     "def_success_rate_allowed": 0.409348
     }
    },
    {
-    "team_id": "2440",
-    "team": "Nevada",
+    "team_id": "167",
+    "team": "New Mexico",
     "conference": "Mountain West",
     "season": 2026,
-    "games": 4,
-    "plays": 251,
+    "games": 12,
+    "plays": 761,
     "adjusted": {
-     "off_epa_play": -0.043986,
-     "def_epa_play_allowed": 0.093046,
-     "net_epa_play": -0.137031,
-     "off_rank": 80,
-     "def_rank": 105,
-     "net_rank": 103
+     "off_epa_play": -0.018389,
+     "def_epa_play_allowed": -0.169556,
+     "net_epa_play": 0.151168,
+     "off_rank": 75,
+     "def_rank": 15,
+     "net_rank": 34
     },
     "raw": {
-     "off_epa_play": 0.094315,
-     "def_epa_play_allowed": 0.066309,
-     "off_success_rate": 0.430279,
-     "def_success_rate_allowed": 0.43617
+     "off_epa_play": 0.023104,
+     "def_epa_play_allowed": -0.154281,
+     "off_success_rate": 0.423127,
+     "def_success_rate_allowed": 0.333805
     }
    },
    {
-    "team_id": "2653",
-    "team": "Troy",
-    "conference": "Sun Belt",
-    "season": 2026,
-    "games": 4,
-    "plays": 299,
-    "adjusted": {
-     "off_epa_play": 0.005769,
-     "def_epa_play_allowed": 0.147137,
-     "net_epa_play": -0.141368,
-     "off_rank": 62,
-     "def_rank": 121,
-     "net_rank": 104
-    },
-    "raw": {
-     "off_epa_play": 0.04432,
-     "def_epa_play_allowed": 0.093275,
-     "off_success_rate": 0.441472,
-     "def_success_rate_allowed": 0.441667
-    }
-   },
-   {
-    "team_id": "152",
-    "team": "NC State",
-    "conference": "ACC",
-    "season": 2026,
-    "games": 5,
-    "plays": 349,
-    "adjusted": {
-     "off_epa_play": -0.023903,
-     "def_epa_play_allowed": 0.119434,
-     "net_epa_play": -0.143337,
-     "off_rank": 74,
-     "def_rank": 114,
-     "net_rank": 105
-    },
-    "raw": {
-     "off_epa_play": 0.041683,
-     "def_epa_play_allowed": 0.206983,
-     "off_success_rate": 0.432665,
-     "def_success_rate_allowed": 0.487097
-    }
-   },
-   {
-    "team_id": "2032",
-    "team": "Arkansas State",
-    "conference": "Sun Belt",
-    "season": 2026,
-    "games": 5,
-    "plays": 296,
-    "adjusted": {
-     "off_epa_play": 0.007992,
-     "def_epa_play_allowed": 0.152521,
-     "net_epa_play": -0.144529,
-     "off_rank": 61,
-     "def_rank": 122,
-     "net_rank": 106
-    },
-    "raw": {
-     "off_epa_play": 0.093274,
-     "def_epa_play_allowed": 0.215502,
-     "off_success_rate": 0.503378,
-     "def_success_rate_allowed": 0.509615
-    }
-   },
-   {
-    "team_id": "218",
-    "team": "Temple",
+    "team_id": "249",
+    "team": "North Texas",
     "conference": "American Athletic",
     "season": 2026,
-    "games": 6,
-    "plays": 342,
+    "games": 12,
+    "plays": 846,
     "adjusted": {
-     "off_epa_play": 0.072692,
-     "def_epa_play_allowed": 0.218894,
-     "net_epa_play": -0.146202,
-     "off_rank": 40,
-     "def_rank": 132,
-     "net_rank": 107
+     "off_epa_play": 0.165242,
+     "def_epa_play_allowed": 0.016006,
+     "net_epa_play": 0.149236,
+     "off_rank": 13,
+     "def_rank": 73,
+     "net_rank": 35
     },
     "raw": {
-     "off_epa_play": 0.191414,
-     "def_epa_play_allowed": 0.246012,
-     "off_success_rate": 0.45614,
-     "def_success_rate_allowed": 0.505155
+     "off_epa_play": 0.168809,
+     "def_epa_play_allowed": 0.090079,
+     "off_success_rate": 0.475177,
+     "def_success_rate_allowed": 0.435897
     }
    },
    {
-    "team_id": "2226",
-    "team": "Florida Atlantic",
+    "team_id": "202",
+    "team": "Tulsa",
     "conference": "American Athletic",
     "season": 2026,
-    "games": 5,
-    "plays": 397,
+    "games": 11,
+    "plays": 708,
     "adjusted": {
-     "off_epa_play": 0.030679,
-     "def_epa_play_allowed": 0.19855,
-     "net_epa_play": -0.167871,
-     "off_rank": 52,
-     "def_rank": 130,
-     "net_rank": 108
+     "off_epa_play": 0.047269,
+     "def_epa_play_allowed": -0.089613,
+     "net_epa_play": 0.136883,
+     "off_rank": 51,
+     "def_rank": 38,
+     "net_rank": 36
     },
     "raw": {
-     "off_epa_play": 0.14966,
-     "def_epa_play_allowed": 0.262958,
-     "off_success_rate": 0.450882,
-     "def_success_rate_allowed": 0.45768
+     "off_epa_play": 0.151603,
+     "def_epa_play_allowed": -0.002438,
+     "off_success_rate": 0.435028,
+     "def_success_rate_allowed": 0.402228
     }
    },
    {
-    "team_id": "62",
-    "team": "Hawai'i",
-    "conference": "Mountain West",
+    "team_id": "248",
+    "team": "Houston",
+    "conference": "Big 12",
     "season": 2026,
-    "games": 6,
-    "plays": 426,
+    "games": 11,
+    "plays": 783,
     "adjusted": {
-     "off_epa_play": -0.058572,
-     "def_epa_play_allowed": 0.114738,
-     "net_epa_play": -0.17331,
-     "off_rank": 88,
-     "def_rank": 111,
-     "net_rank": 109
+     "off_epa_play": 0.194787,
+     "def_epa_play_allowed": 0.064562,
+     "net_epa_play": 0.130225,
+     "off_rank": 10,
+     "def_rank": 94,
+     "net_rank": 37
     },
     "raw": {
-     "off_epa_play": -0.006221,
-     "def_epa_play_allowed": 0.076372,
-     "off_success_rate": 0.42723,
-     "def_success_rate_allowed": 0.465789
+     "off_epa_play": 0.205273,
+     "def_epa_play_allowed": 0.192798,
+     "off_success_rate": 0.508301,
+     "def_success_rate_allowed": 0.466387
     }
    },
    {
-    "team_id": "98",
-    "team": "Western Kentucky",
-    "conference": "Conference USA",
+    "team_id": "2305",
+    "team": "Kansas",
+    "conference": "Big 12",
     "season": 2026,
-    "games": 6,
-    "plays": 438,
+    "games": 11,
+    "plays": 803,
     "adjusted": {
-     "off_epa_play": -0.176375,
-     "def_epa_play_allowed": -0.001677,
-     "net_epa_play": -0.174698,
-     "off_rank": 124,
-     "def_rank": 77,
-     "net_rank": 110
+     "off_epa_play": 0.02827,
+     "def_epa_play_allowed": -0.094117,
+     "net_epa_play": 0.122387,
+     "off_rank": 58,
+     "def_rank": 36,
+     "net_rank": 38
     },
     "raw": {
-     "off_epa_play": -0.126449,
-     "def_epa_play_allowed": 0.054546,
-     "off_success_rate": 0.385845,
-     "def_success_rate_allowed": 0.428177
+     "off_epa_play": 0.046523,
+     "def_epa_play_allowed": 0.057193,
+     "off_success_rate": 0.437111,
+     "def_success_rate_allowed": 0.429549
     }
    },
    {
-    "team_id": "2751",
-    "team": "Wyoming",
-    "conference": "Mountain West",
+    "team_id": "57",
+    "team": "Florida",
+    "conference": "SEC",
     "season": 2026,
-    "games": 6,
-    "plays": 310,
+    "games": 11,
+    "plays": 734,
     "adjusted": {
-     "off_epa_play": -0.10146,
-     "def_epa_play_allowed": 0.074973,
-     "net_epa_play": -0.176433,
-     "off_rank": 103,
-     "def_rank": 98,
-     "net_rank": 111
-    },
-    "raw": {
-     "off_epa_play": -0.04769,
-     "def_epa_play_allowed": 0.105388,
-     "off_success_rate": 0.432258,
-     "def_success_rate_allowed": 0.495522
-    }
-   },
-   {
-    "team_id": "21",
-    "team": "San Diego State",
-    "conference": "Pac-12",
-    "season": 2026,
-    "games": 5,
-    "plays": 300,
-    "adjusted": {
-     "off_epa_play": -0.242631,
-     "def_epa_play_allowed": -0.065864,
-     "net_epa_play": -0.176766,
-     "off_rank": 133,
-     "def_rank": 45,
-     "net_rank": 112
-    },
-    "raw": {
-     "off_epa_play": -0.205504,
-     "def_epa_play_allowed": 0.085822,
-     "off_success_rate": 0.343333,
-     "def_success_rate_allowed": 0.4925
-    }
-   },
-   {
-    "team_id": "6",
-    "team": "South Alabama",
-    "conference": "Sun Belt",
-    "season": 2026,
-    "games": 5,
-    "plays": 339,
-    "adjusted": {
-     "off_epa_play": 0.118142,
-     "def_epa_play_allowed": 0.3102,
-     "net_epa_play": -0.192059,
-     "off_rank": 31,
-     "def_rank": 137,
-     "net_rank": 113
-    },
-    "raw": {
-     "off_epa_play": 0.211954,
-     "def_epa_play_allowed": 0.346787,
-     "off_success_rate": 0.466077,
-     "def_success_rate_allowed": 0.520635
-    }
-   },
-   {
-    "team_id": "2534",
-    "team": "Sam Houston",
-    "conference": "Conference USA",
-    "season": 2026,
-    "games": 5,
-    "plays": 315,
-    "adjusted": {
-     "off_epa_play": -0.216503,
-     "def_epa_play_allowed": -0.02279,
-     "net_epa_play": -0.193713,
-     "off_rank": 129,
-     "def_rank": 64,
-     "net_rank": 114
-    },
-    "raw": {
-     "off_epa_play": -0.182137,
-     "def_epa_play_allowed": 0.011666,
-     "off_success_rate": 0.387302,
-     "def_success_rate_allowed": 0.411043
-    }
-   },
-   {
-    "team_id": "2433",
-    "team": "UL Monroe",
-    "conference": "Sun Belt",
-    "season": 2026,
-    "games": 4,
-    "plays": 255,
-    "adjusted": {
-     "off_epa_play": -0.056677,
-     "def_epa_play_allowed": 0.14047,
-     "net_epa_play": -0.197147,
-     "off_rank": 87,
-     "def_rank": 119,
-     "net_rank": 115
-    },
-    "raw": {
-     "off_epa_play": 0.08292,
-     "def_epa_play_allowed": 0.314917,
-     "off_success_rate": 0.439216,
-     "def_success_rate_allowed": 0.518519
-    }
-   },
-   {
-    "team_id": "338",
-    "team": "Kennesaw State",
-    "conference": "Conference USA",
-    "season": 2026,
-    "games": 5,
-    "plays": 312,
-    "adjusted": {
-     "off_epa_play": -0.106927,
-     "def_epa_play_allowed": 0.091174,
-     "net_epa_play": -0.198101,
-     "off_rank": 106,
-     "def_rank": 103,
-     "net_rank": 116
-    },
-    "raw": {
-     "off_epa_play": 0.025794,
-     "def_epa_play_allowed": 0.131651,
-     "off_success_rate": 0.442308,
-     "def_success_rate_allowed": 0.489614
-    }
-   },
-   {
-    "team_id": "2084",
-    "team": "Buffalo",
-    "conference": "Mid-American",
-    "season": 2026,
-    "games": 5,
-    "plays": 335,
-    "adjusted": {
-     "off_epa_play": -0.134221,
-     "def_epa_play_allowed": 0.06457,
-     "net_epa_play": -0.198792,
-     "off_rank": 112,
-     "def_rank": 96,
-     "net_rank": 117
-    },
-    "raw": {
-     "off_epa_play": -0.125319,
-     "def_epa_play_allowed": 0.100398,
-     "off_success_rate": 0.331343,
-     "def_success_rate_allowed": 0.455357
-    }
-   },
-   {
-    "team_id": "2572",
-    "team": "Southern Miss",
-    "conference": "Sun Belt",
-    "season": 2026,
-    "games": 4,
-    "plays": 265,
-    "adjusted": {
-     "off_epa_play": -0.023652,
-     "def_epa_play_allowed": 0.175434,
-     "net_epa_play": -0.199085,
-     "off_rank": 73,
-     "def_rank": 129,
-     "net_rank": 118
-    },
-    "raw": {
-     "off_epa_play": 0.062983,
-     "def_epa_play_allowed": 0.196024,
-     "off_success_rate": 0.430189,
-     "def_success_rate_allowed": 0.488746
-    }
-   },
-   {
-    "team_id": "24",
-    "team": "Stanford",
-    "conference": "ACC",
-    "season": 2026,
-    "games": 6,
-    "plays": 376,
-    "adjusted": {
-     "off_epa_play": -0.070543,
-     "def_epa_play_allowed": 0.140128,
-     "net_epa_play": -0.210671,
-     "off_rank": 93,
-     "def_rank": 118,
-     "net_rank": 119
-    },
-    "raw": {
-     "off_epa_play": -0.027705,
-     "def_epa_play_allowed": 0.289103,
-     "off_success_rate": 0.393617,
-     "def_success_rate_allowed": 0.501199
-    }
-   },
-   {
-    "team_id": "2026",
-    "team": "App State",
-    "conference": "Sun Belt",
-    "season": 2026,
-    "games": 5,
-    "plays": 335,
-    "adjusted": {
-     "off_epa_play": -0.106131,
-     "def_epa_play_allowed": 0.105446,
-     "net_epa_play": -0.211576,
-     "off_rank": 105,
-     "def_rank": 107,
-     "net_rank": 120
-    },
-    "raw": {
-     "off_epa_play": 0.034808,
-     "def_epa_play_allowed": 0.008258,
-     "off_success_rate": 0.435821,
-     "def_success_rate_allowed": 0.462644
-    }
-   },
-   {
-    "team_id": "41",
-    "team": "UConn",
-    "conference": "FBS Independents",
-    "season": 2026,
-    "games": 5,
-    "plays": 322,
-    "adjusted": {
-     "off_epa_play": -0.072562,
-     "def_epa_play_allowed": 0.141754,
-     "net_epa_play": -0.214316,
-     "off_rank": 94,
-     "def_rank": 120,
-     "net_rank": 121
-    },
-    "raw": {
-     "off_epa_play": 0.122286,
-     "def_epa_play_allowed": 0.137025,
-     "off_success_rate": 0.419255,
-     "def_success_rate_allowed": 0.491667
-    }
-   },
-   {
-    "team_id": "48",
-    "team": "Delaware",
-    "conference": "Conference USA",
-    "season": 2026,
-    "games": 5,
-    "plays": 313,
-    "adjusted": {
-     "off_epa_play": -0.13049,
-     "def_epa_play_allowed": 0.089946,
-     "net_epa_play": -0.220436,
-     "off_rank": 110,
-     "def_rank": 102,
-     "net_rank": 122
-    },
-    "raw": {
-     "off_epa_play": -0.019919,
-     "def_epa_play_allowed": 0.112445,
-     "off_success_rate": 0.389776,
-     "def_success_rate_allowed": 0.45
-    }
-   },
-   {
-    "team_id": "2050",
-    "team": "Ball State",
-    "conference": "Mid-American",
-    "season": 2026,
-    "games": 6,
-    "plays": 373,
-    "adjusted": {
-     "off_epa_play": -0.092708,
-     "def_epa_play_allowed": 0.13645,
-     "net_epa_play": -0.229158,
-     "off_rank": 100,
-     "def_rank": 116,
-     "net_rank": 123
-    },
-    "raw": {
-     "off_epa_play": -0.035017,
-     "def_epa_play_allowed": 0.236979,
-     "off_success_rate": 0.394102,
-     "def_success_rate_allowed": 0.471033
-    }
-   },
-   {
-    "team_id": "276",
-    "team": "Marshall",
-    "conference": "Sun Belt",
-    "season": 2026,
-    "games": 5,
-    "plays": 337,
-    "adjusted": {
-     "off_epa_play": -0.07382,
-     "def_epa_play_allowed": 0.160705,
-     "net_epa_play": -0.234525,
-     "off_rank": 95,
-     "def_rank": 126,
-     "net_rank": 124
-    },
-    "raw": {
-     "off_epa_play": 0.040047,
-     "def_epa_play_allowed": 0.174171,
-     "off_success_rate": 0.468843,
-     "def_success_rate_allowed": 0.477477
-    }
-   },
-   {
-    "team_id": "265",
-    "team": "Washington State",
-    "conference": "Pac-12",
-    "season": 2026,
-    "games": 5,
-    "plays": 302,
-    "adjusted": {
-     "off_epa_play": -0.307373,
-     "def_epa_play_allowed": -0.061279,
-     "net_epa_play": -0.246095,
-     "off_rank": 137,
+     "off_epa_play": 0.051611,
+     "def_epa_play_allowed": -0.070047,
+     "net_epa_play": 0.121657,
+     "off_rank": 50,
      "def_rank": 46,
-     "net_rank": 125
+     "net_rank": 39
     },
     "raw": {
-     "off_epa_play": -0.262337,
-     "def_epa_play_allowed": 0.007934,
-     "off_success_rate": 0.337748,
-     "def_success_rate_allowed": 0.423881
+     "off_epa_play": 0.070958,
+     "def_epa_play_allowed": 0.054307,
+     "off_success_rate": 0.457766,
+     "def_success_rate_allowed": 0.451034
     }
    },
    {
-    "team_id": "324",
-    "team": "Coastal Carolina",
-    "conference": "Sun Belt",
-    "season": 2026,
-    "games": 6,
-    "plays": 380,
-    "adjusted": {
-     "off_epa_play": -0.141081,
-     "def_epa_play_allowed": 0.118192,
-     "net_epa_play": -0.259273,
-     "off_rank": 115,
-     "def_rank": 113,
-     "net_rank": 126
-    },
-    "raw": {
-     "off_epa_play": 0.0275,
-     "def_epa_play_allowed": 0.19336,
-     "off_success_rate": 0.407895,
-     "def_success_rate_allowed": 0.480198
-    }
-   },
-   {
-    "team_id": "16",
-    "team": "Sacramento State",
-    "conference": "Mid-American",
-    "season": 2026,
-    "games": 5,
-    "plays": 332,
-    "adjusted": {
-     "off_epa_play": -0.21255,
-     "def_epa_play_allowed": 0.047385,
-     "net_epa_play": -0.259935,
-     "off_rank": 128,
-     "def_rank": 93,
-     "net_rank": 127
-    },
-    "raw": {
-     "off_epa_play": -0.154492,
-     "def_epa_play_allowed": 0.040267,
-     "off_success_rate": 0.427711,
-     "def_success_rate_allowed": 0.426174
-    }
-   },
-   {
-    "team_id": "2309",
-    "team": "Kent State",
-    "conference": "Mid-American",
-    "season": 2026,
-    "games": 5,
-    "plays": 303,
-    "adjusted": {
-     "off_epa_play": -0.221168,
-     "def_epa_play_allowed": 0.043078,
-     "net_epa_play": -0.264245,
-     "off_rank": 131,
-     "def_rank": 91,
-     "net_rank": 128
-    },
-    "raw": {
-     "off_epa_play": -0.140688,
-     "def_epa_play_allowed": 0.186582,
-     "off_success_rate": 0.330033,
-     "def_success_rate_allowed": 0.506536
-    }
-   },
-   {
-    "team_id": "2459",
-    "team": "Northern Illinois",
-    "conference": "Mountain West",
-    "season": 2026,
-    "games": 5,
-    "plays": 240,
-    "adjusted": {
-     "off_epa_play": -0.137865,
-     "def_epa_play_allowed": 0.157956,
-     "net_epa_play": -0.295821,
-     "off_rank": 114,
-     "def_rank": 124,
-     "net_rank": 129
-    },
-    "raw": {
-     "off_epa_play": -0.031295,
-     "def_epa_play_allowed": 0.202255,
-     "off_success_rate": 0.433333,
-     "def_success_rate_allowed": 0.51087
-    }
-   },
-   {
-    "team_id": "2429",
-    "team": "Charlotte",
-    "conference": "American Athletic",
-    "season": 2026,
-    "games": 6,
-    "plays": 320,
-    "adjusted": {
-     "off_epa_play": -0.244159,
-     "def_epa_play_allowed": 0.051667,
-     "net_epa_play": -0.295826,
-     "off_rank": 134,
-     "def_rank": 95,
-     "net_rank": 130
-    },
-    "raw": {
-     "off_epa_play": -0.114104,
-     "def_epa_play_allowed": 0.181333,
-     "off_success_rate": 0.378125,
-     "def_success_rate_allowed": 0.503597
-    }
-   },
-   {
-    "team_id": "2393",
-    "team": "Middle Tennessee",
-    "conference": "Conference USA",
-    "season": 2026,
-    "games": 5,
-    "plays": 290,
-    "adjusted": {
-     "off_epa_play": -0.17738,
-     "def_epa_play_allowed": 0.160129,
-     "net_epa_play": -0.337509,
-     "off_rank": 125,
-     "def_rank": 125,
-     "net_rank": 131
-    },
-    "raw": {
-     "off_epa_play": 0.023102,
-     "def_epa_play_allowed": 0.190616,
-     "off_success_rate": 0.42069,
-     "def_success_rate_allowed": 0.507553
-    }
-   },
-   {
-    "team_id": "59",
-    "team": "Georgia Tech",
+    "team_id": "153",
+    "team": "North Carolina",
     "conference": "ACC",
     "season": 2026,
-    "games": 5,
-    "plays": 263,
+    "games": 11,
+    "plays": 700,
     "adjusted": {
-     "off_epa_play": 0.00143,
-     "def_epa_play_allowed": 0.34907,
-     "net_epa_play": -0.34764,
+     "off_epa_play": 0.101784,
+     "def_epa_play_allowed": -0.013281,
+     "net_epa_play": 0.115066,
+     "off_rank": 29,
+     "def_rank": 61,
+     "net_rank": 40
+    },
+    "raw": {
+     "off_epa_play": 0.099263,
+     "def_epa_play_allowed": 0.05621,
+     "off_success_rate": 0.481429,
+     "def_success_rate_allowed": 0.462451
+    }
+   },
+   {
+    "team_id": "96",
+    "team": "Kentucky",
+    "conference": "SEC",
+    "season": 2026,
+    "games": 11,
+    "plays": 705,
+    "adjusted": {
+     "off_epa_play": 0.093408,
+     "def_epa_play_allowed": -0.01738,
+     "net_epa_play": 0.110788,
+     "off_rank": 33,
+     "def_rank": 59,
+     "net_rank": 41
+    },
+    "raw": {
+     "off_epa_play": 0.039599,
+     "def_epa_play_allowed": 0.061413,
+     "off_success_rate": 0.473759,
+     "def_success_rate_allowed": 0.467213
+    }
+   },
+   {
+    "team_id": "258",
+    "team": "Virginia",
+    "conference": "ACC",
+    "season": 2026,
+    "games": 11,
+    "plays": 733,
+    "adjusted": {
+     "off_epa_play": -0.014231,
+     "def_epa_play_allowed": -0.118861,
+     "net_epa_play": 0.10463,
+     "off_rank": 73,
+     "def_rank": 27,
+     "net_rank": 42
+    },
+    "raw": {
+     "off_epa_play": 0.03846,
+     "def_epa_play_allowed": 0.011174,
+     "off_success_rate": 0.431105,
+     "def_success_rate_allowed": 0.430727
+    }
+   },
+   {
+    "team_id": "2579",
+    "team": "South Carolina",
+    "conference": "SEC",
+    "season": 2026,
+    "games": 11,
+    "plays": 746,
+    "adjusted": {
+     "off_epa_play": 0.126912,
+     "def_epa_play_allowed": 0.023761,
+     "net_epa_play": 0.103151,
+     "off_rank": 23,
+     "def_rank": 77,
+     "net_rank": 43
+    },
+    "raw": {
+     "off_epa_play": 0.054048,
+     "def_epa_play_allowed": 0.091521,
+     "off_success_rate": 0.432976,
+     "def_success_rate_allowed": 0.460614
+    }
+   },
+   {
+    "team_id": "130",
+    "team": "Michigan",
+    "conference": "Big Ten",
+    "season": 2026,
+    "games": 12,
+    "plays": 709,
+    "adjusted": {
+     "off_epa_play": -0.04359,
+     "def_epa_play_allowed": -0.144653,
+     "net_epa_play": 0.101063,
+     "off_rank": 87,
+     "def_rank": 21,
+     "net_rank": 44
+    },
+    "raw": {
+     "off_epa_play": -0.054787,
+     "def_epa_play_allowed": -0.082724,
+     "off_success_rate": 0.404795,
+     "def_success_rate_allowed": 0.38814
+    }
+   },
+   {
+    "team_id": "38",
+    "team": "Colorado",
+    "conference": "Big 12",
+    "season": 2026,
+    "games": 11,
+    "plays": 741,
+    "adjusted": {
+     "off_epa_play": 0.008843,
+     "def_epa_play_allowed": -0.089253,
+     "net_epa_play": 0.098096,
+     "off_rank": 67,
+     "def_rank": 39,
+     "net_rank": 45
+    },
+    "raw": {
+     "off_epa_play": 0.001882,
+     "def_epa_play_allowed": 0.05012,
+     "off_success_rate": 0.421053,
+     "def_success_rate_allowed": 0.44504
+    }
+   },
+   {
+    "team_id": "68",
+    "team": "Boise State",
+    "conference": "Pac-12",
+    "season": 2026,
+    "games": 12,
+    "plays": 809,
+    "adjusted": {
+     "off_epa_play": 0.147449,
+     "def_epa_play_allowed": 0.053383,
+     "net_epa_play": 0.094066,
+     "off_rank": 19,
+     "def_rank": 89,
+     "net_rank": 46
+    },
+    "raw": {
+     "off_epa_play": 0.245255,
+     "def_epa_play_allowed": 0.131558,
+     "off_success_rate": 0.500618,
+     "def_success_rate_allowed": 0.436412
+    }
+   },
+   {
+    "team_id": "326",
+    "team": "Texas State",
+    "conference": "Pac-12",
+    "season": 2026,
+    "games": 11,
+    "plays": 818,
+    "adjusted": {
+     "off_epa_play": 0.156771,
+     "def_epa_play_allowed": 0.066019,
+     "net_epa_play": 0.090752,
+     "off_rank": 16,
+     "def_rank": 95,
+     "net_rank": 47
+    },
+    "raw": {
+     "off_epa_play": 0.182734,
+     "def_epa_play_allowed": 0.119385,
+     "off_success_rate": 0.498778,
+     "def_success_rate_allowed": 0.450723
+    }
+   },
+   {
+    "team_id": "204",
+    "team": "Oregon State",
+    "conference": "Pac-12",
+    "season": 2026,
+    "games": 11,
+    "plays": 770,
+    "adjusted": {
+     "off_epa_play": 0.134846,
+     "def_epa_play_allowed": 0.046625,
+     "net_epa_play": 0.088221,
+     "off_rank": 22,
+     "def_rank": 85,
+     "net_rank": 48
+    },
+    "raw": {
+     "off_epa_play": 0.220286,
+     "def_epa_play_allowed": 0.09175,
+     "off_success_rate": 0.506494,
+     "def_success_rate_allowed": 0.443559
+    }
+   },
+   {
+    "team_id": "2348",
+    "team": "Louisiana Tech",
+    "conference": "Sun Belt",
+    "season": 2026,
+    "games": 12,
+    "plays": 784,
+    "adjusted": {
+     "off_epa_play": -0.02375,
+     "def_epa_play_allowed": -0.099317,
+     "net_epa_play": 0.075566,
+     "off_rank": 78,
+     "def_rank": 34,
+     "net_rank": 49
+    },
+    "raw": {
+     "off_epa_play": 0.027091,
+     "def_epa_play_allowed": -0.066419,
+     "off_success_rate": 0.429847,
+     "def_success_rate_allowed": 0.400256
+    }
+   },
+   {
+    "team_id": "66",
+    "team": "Iowa State",
+    "conference": "Big 12",
+    "season": 2026,
+    "games": 11,
+    "plays": 713,
+    "adjusted": {
+     "off_epa_play": 0.089191,
+     "def_epa_play_allowed": 0.014221,
+     "net_epa_play": 0.07497,
+     "off_rank": 34,
+     "def_rank": 71,
+     "net_rank": 50
+    },
+    "raw": {
+     "off_epa_play": 0.091081,
+     "def_epa_play_allowed": 0.153864,
+     "off_success_rate": 0.42777,
+     "def_success_rate_allowed": 0.473761
+    }
+   },
+   {
+    "team_id": "2628",
+    "team": "TCU",
+    "conference": "Big 12",
+    "season": 2026,
+    "games": 11,
+    "plays": 737,
+    "adjusted": {
+     "off_epa_play": -0.070632,
+     "def_epa_play_allowed": -0.129759,
+     "net_epa_play": 0.059127,
+     "off_rank": 95,
+     "def_rank": 24,
+     "net_rank": 51
+    },
+    "raw": {
+     "off_epa_play": -0.022485,
+     "def_epa_play_allowed": -0.032776,
+     "off_success_rate": 0.405699,
+     "def_success_rate_allowed": 0.396825
+    }
+   },
+   {
+    "team_id": "344",
+    "team": "Mississippi State",
+    "conference": "SEC",
+    "season": 2026,
+    "games": 11,
+    "plays": 738,
+    "adjusted": {
+     "off_epa_play": 0.011668,
+     "def_epa_play_allowed": -0.033282,
+     "net_epa_play": 0.04495,
      "off_rank": 66,
-     "def_rank": 138,
-     "net_rank": 132
+     "def_rank": 53,
+     "net_rank": 52
     },
     "raw": {
-     "off_epa_play": 0.030719,
-     "def_epa_play_allowed": 0.218543,
-     "off_success_rate": 0.471483,
-     "def_success_rate_allowed": 0.432886
+     "off_epa_play": -0.023994,
+     "def_epa_play_allowed": 0.051652,
+     "off_success_rate": 0.439024,
+     "def_success_rate_allowed": 0.451872
     }
    },
    {
-    "team_id": "189",
-    "team": "Bowling Green",
+    "team_id": "2636",
+    "team": "UTSA",
+    "conference": "American Athletic",
+    "season": 2026,
+    "games": 12,
+    "plays": 810,
+    "adjusted": {
+     "off_epa_play": 0.021062,
+     "def_epa_play_allowed": -0.020026,
+     "net_epa_play": 0.041088,
+     "off_rank": 62,
+     "def_rank": 57,
+     "net_rank": 53
+    },
+    "raw": {
+     "off_epa_play": 0.10257,
+     "def_epa_play_allowed": 0.060469,
+     "off_success_rate": 0.445679,
+     "def_success_rate_allowed": 0.427681
+    }
+   },
+   {
+    "team_id": "2005",
+    "team": "Air Force",
+    "conference": "Mountain West",
+    "season": 2026,
+    "games": 11,
+    "plays": 781,
+    "adjusted": {
+     "off_epa_play": 0.098515,
+     "def_epa_play_allowed": 0.057865,
+     "net_epa_play": 0.04065,
+     "off_rank": 31,
+     "def_rank": 92,
+     "net_rank": 54
+    },
+    "raw": {
+     "off_epa_play": 0.185448,
+     "def_epa_play_allowed": 0.064594,
+     "off_success_rate": 0.516005,
+     "def_success_rate_allowed": 0.442308
+    }
+   },
+   {
+    "team_id": "256",
+    "team": "James Madison",
+    "conference": "Sun Belt",
+    "season": 2026,
+    "games": 11,
+    "plays": 774,
+    "adjusted": {
+     "off_epa_play": 0.052047,
+     "def_epa_play_allowed": 0.014969,
+     "net_epa_play": 0.037078,
+     "off_rank": 47,
+     "def_rank": 72,
+     "net_rank": 55
+    },
+    "raw": {
+     "off_epa_play": 0.11423,
+     "def_epa_play_allowed": -0.007335,
+     "off_success_rate": 0.457364,
+     "def_success_rate_allowed": 0.399738
+    }
+   },
+   {
+    "team_id": "356",
+    "team": "Illinois",
+    "conference": "Big Ten",
+    "season": 2026,
+    "games": 11,
+    "plays": 683,
+    "adjusted": {
+     "off_epa_play": 0.111624,
+     "def_epa_play_allowed": 0.074673,
+     "net_epa_play": 0.036951,
+     "off_rank": 27,
+     "def_rank": 99,
+     "net_rank": 56
+    },
+    "raw": {
+     "off_epa_play": 0.069443,
+     "def_epa_play_allowed": 0.161617,
+     "off_success_rate": 0.446559,
+     "def_success_rate_allowed": 0.483051
+    }
+   },
+   {
+    "team_id": "245",
+    "team": "Texas A&M",
+    "conference": "SEC",
+    "season": 2026,
+    "games": 11,
+    "plays": 717,
+    "adjusted": {
+     "off_epa_play": -0.096239,
+     "def_epa_play_allowed": -0.130067,
+     "net_epa_play": 0.033828,
+     "off_rank": 101,
+     "def_rank": 23,
+     "net_rank": 57
+    },
+    "raw": {
+     "off_epa_play": -0.136072,
+     "def_epa_play_allowed": -0.046558,
+     "off_success_rate": 0.412831,
+     "def_success_rate_allowed": 0.402421
+    }
+   },
+   {
+    "team_id": "2649",
+    "team": "Toledo",
     "conference": "Mid-American",
     "season": 2026,
-    "games": 6,
-    "plays": 335,
+    "games": 12,
+    "plays": 831,
     "adjusted": {
-     "off_epa_play": -0.217724,
-     "def_epa_play_allowed": 0.1332,
-     "net_epa_play": -0.350924,
-     "off_rank": 130,
-     "def_rank": 115,
-     "net_rank": 133
+     "off_epa_play": -0.046719,
+     "def_epa_play_allowed": -0.070132,
+     "net_epa_play": 0.023413,
+     "off_rank": 91,
+     "def_rank": 45,
+     "net_rank": 58
     },
     "raw": {
-     "off_epa_play": -0.11377,
-     "def_epa_play_allowed": 0.116447,
-     "off_success_rate": 0.41791,
-     "def_success_rate_allowed": 0.509589
+     "off_epa_play": 0.062933,
+     "def_epa_play_allowed": -0.082548,
+     "off_success_rate": 0.44284,
+     "def_success_rate_allowed": 0.369153
     }
    },
    {
-    "team_id": "2623",
-    "team": "Missouri State",
-    "conference": "Conference USA",
+    "team_id": "228",
+    "team": "Clemson",
+    "conference": "ACC",
     "season": 2026,
-    "games": 5,
-    "plays": 305,
+    "games": 11,
+    "plays": 737,
     "adjusted": {
-     "off_epa_play": -0.18761,
-     "def_epa_play_allowed": 0.164884,
-     "net_epa_play": -0.352494,
-     "off_rank": 126,
-     "def_rank": 127,
-     "net_rank": 134
+     "off_epa_play": -0.175827,
+     "def_epa_play_allowed": -0.195872,
+     "net_epa_play": 0.020045,
+     "off_rank": 129,
+     "def_rank": 11,
+     "net_rank": 59
     },
     "raw": {
-     "off_epa_play": -0.024739,
-     "def_epa_play_allowed": 0.145363,
-     "off_success_rate": 0.409836,
-     "def_success_rate_allowed": 0.523035
+     "off_epa_play": -0.100971,
+     "def_epa_play_allowed": -0.088958,
+     "off_success_rate": 0.390773,
+     "def_success_rate_allowed": 0.394309
     }
    },
    {
-    "team_id": "2199",
-    "team": "Eastern Michigan",
-    "conference": "Mid-American",
+    "team_id": "235",
+    "team": "Memphis",
+    "conference": "American Athletic",
     "season": 2026,
-    "games": 7,
-    "plays": 402,
+    "games": 11,
+    "plays": 763,
     "adjusted": {
-     "off_epa_play": -0.226427,
-     "def_epa_play_allowed": 0.139773,
-     "net_epa_play": -0.3662,
-     "off_rank": 132,
-     "def_rank": 117,
-     "net_rank": 135
+     "off_epa_play": 0.078668,
+     "def_epa_play_allowed": 0.058729,
+     "net_epa_play": 0.01994,
+     "off_rank": 38,
+     "def_rank": 93,
+     "net_rank": 60
     },
     "raw": {
-     "off_epa_play": -0.063468,
-     "def_epa_play_allowed": 0.101636,
-     "off_success_rate": 0.405473,
-     "def_success_rate_allowed": 0.473146
+     "off_epa_play": 0.162792,
+     "def_epa_play_allowed": 0.068501,
+     "off_success_rate": 0.471822,
+     "def_success_rate_allowed": 0.424528
     }
    },
    {
-    "team_id": "193",
-    "team": "Miami (OH)",
-    "conference": "Mid-American",
+    "team_id": "309",
+    "team": "Louisiana",
+    "conference": "Sun Belt",
     "season": 2026,
-    "games": 6,
-    "plays": 298,
+    "games": 11,
+    "plays": 681,
     "adjusted": {
-     "off_epa_play": -0.159389,
-     "def_epa_play_allowed": 0.227105,
-     "net_epa_play": -0.386494,
-     "off_rank": 120,
-     "def_rank": 135,
-     "net_rank": 136
+     "off_epa_play": 0.013768,
+     "def_epa_play_allowed": -0.000686,
+     "net_epa_play": 0.014454,
+     "off_rank": 65,
+     "def_rank": 65,
+     "net_rank": 61
     },
     "raw": {
-     "off_epa_play": 0.019016,
-     "def_epa_play_allowed": 0.170217,
-     "off_success_rate": 0.389262,
-     "def_success_rate_allowed": 0.450867
+     "off_epa_play": 0.113603,
+     "def_epa_play_allowed": 0.027293,
+     "off_success_rate": 0.468429,
+     "def_success_rate_allowed": 0.449235
+    }
+   },
+   {
+    "team_id": "2449",
+    "team": "North Dakota State",
+    "conference": "Mountain West",
+    "season": 2026,
+    "games": 12,
+    "plays": 759,
+    "adjusted": {
+     "off_epa_play": -0.125022,
+     "def_epa_play_allowed": -0.131239,
+     "net_epa_play": 0.006217,
+     "off_rank": 109,
+     "def_rank": 22,
+     "net_rank": 62
+    },
+    "raw": {
+     "off_epa_play": -0.050036,
+     "def_epa_play_allowed": -0.11984,
+     "off_success_rate": 0.399209,
+     "def_success_rate_allowed": 0.402145
+    }
+   },
+   {
+    "team_id": "238",
+    "team": "Vanderbilt",
+    "conference": "SEC",
+    "season": 2026,
+    "games": 11,
+    "plays": 686,
+    "adjusted": {
+     "off_epa_play": -0.041087,
+     "def_epa_play_allowed": -0.043508,
+     "net_epa_play": 0.002422,
+     "off_rank": 84,
+     "def_rank": 51,
+     "net_rank": 63
+    },
+    "raw": {
+     "off_epa_play": -0.047871,
+     "def_epa_play_allowed": 0.058149,
+     "off_success_rate": 0.408163,
+     "def_success_rate_allowed": 0.450475
+    }
+   },
+   {
+    "team_id": "2567",
+    "team": "SMU",
+    "conference": "ACC",
+    "season": 2026,
+    "games": 11,
+    "plays": 758,
+    "adjusted": {
+     "off_epa_play": 0.05455,
+     "def_epa_play_allowed": 0.052271,
+     "net_epa_play": 0.002279,
+     "off_rank": 45,
+     "def_rank": 88,
+     "net_rank": 64
+    },
+    "raw": {
+     "off_epa_play": 0.123596,
+     "def_epa_play_allowed": 0.107603,
+     "off_success_rate": 0.477573,
+     "def_success_rate_allowed": 0.456189
+    }
+   },
+   {
+    "team_id": "127",
+    "team": "Michigan State",
+    "conference": "Big Ten",
+    "season": 2026,
+    "games": 12,
+    "plays": 777,
+    "adjusted": {
+     "off_epa_play": -0.026212,
+     "def_epa_play_allowed": -0.02682,
+     "net_epa_play": 0.000608,
+     "off_rank": 80,
+     "def_rank": 54,
+     "net_rank": 65
+    },
+    "raw": {
+     "off_epa_play": -0.056173,
+     "def_epa_play_allowed": 0.059638,
+     "off_success_rate": 0.435006,
+     "def_success_rate_allowed": 0.421125
+    }
+   },
+   {
+    "team_id": "120",
+    "team": "Maryland",
+    "conference": "Big Ten",
+    "season": 2026,
+    "games": 11,
+    "plays": 682,
+    "adjusted": {
+     "off_epa_play": -0.042633,
+     "def_epa_play_allowed": -0.036079,
+     "net_epa_play": -0.006554,
+     "off_rank": 85,
+     "def_rank": 52,
+     "net_rank": 66
+    },
+    "raw": {
+     "off_epa_play": -0.024186,
+     "def_epa_play_allowed": 0.089383,
+     "off_success_rate": 0.403226,
+     "def_success_rate_allowed": 0.442799
     }
    },
    {
@@ -3030,21 +1490,1561 @@
     "team": "Arizona State",
     "conference": "Big 12",
     "season": 2026,
-    "games": 5,
-    "plays": 262,
+    "games": 11,
+    "plays": 774,
     "adjusted": {
-     "off_epa_play": -0.48226,
-     "def_epa_play_allowed": -0.050266,
-     "net_epa_play": -0.431994,
+     "off_epa_play": -0.054753,
+     "def_epa_play_allowed": -0.046948,
+     "net_epa_play": -0.007805,
+     "off_rank": 93,
+     "def_rank": 50,
+     "net_rank": 67
+    },
+    "raw": {
+     "off_epa_play": -0.025081,
+     "def_epa_play_allowed": -0.023247,
+     "off_success_rate": 0.428941,
+     "def_success_rate_allowed": 0.426346
+    }
+   },
+   {
+    "team_id": "2116",
+    "team": "UCF",
+    "conference": "Big 12",
+    "season": 2026,
+    "games": 11,
+    "plays": 696,
+    "adjusted": {
+     "off_epa_play": -0.016223,
+     "def_epa_play_allowed": -0.000434,
+     "net_epa_play": -0.015789,
+     "off_rank": 74,
+     "def_rank": 66,
+     "net_rank": 68
+    },
+    "raw": {
+     "off_epa_play": 0.040866,
+     "def_epa_play_allowed": 0.062948,
+     "off_success_rate": 0.438218,
+     "def_success_rate_allowed": 0.445736
+    }
+   },
+   {
+    "team_id": "278",
+    "team": "Fresno State",
+    "conference": "Pac-12",
+    "season": 2026,
+    "games": 12,
+    "plays": 730,
+    "adjusted": {
+     "off_epa_play": 0.015165,
+     "def_epa_play_allowed": 0.033121,
+     "net_epa_play": -0.017955,
+     "off_rank": 63,
+     "def_rank": 79,
+     "net_rank": 69
+    },
+    "raw": {
+     "off_epa_play": 0.090069,
+     "def_epa_play_allowed": 0.101906,
+     "off_success_rate": 0.415068,
+     "def_success_rate_allowed": 0.466501
+    }
+   },
+   {
+    "team_id": "52",
+    "team": "Florida State",
+    "conference": "ACC",
+    "season": 2026,
+    "games": 11,
+    "plays": 721,
+    "adjusted": {
+     "off_epa_play": 0.046352,
+     "def_epa_play_allowed": 0.067422,
+     "net_epa_play": -0.02107,
+     "off_rank": 53,
+     "def_rank": 97,
+     "net_rank": 70
+    },
+    "raw": {
+     "off_epa_play": 0.03482,
+     "def_epa_play_allowed": 0.114134,
+     "off_success_rate": 0.425798,
+     "def_success_rate_allowed": 0.433424
+    }
+   },
+   {
+    "team_id": "2226",
+    "team": "Florida Atlantic",
+    "conference": "American Athletic",
+    "season": 2026,
+    "games": 11,
+    "plays": 861,
+    "adjusted": {
+     "off_epa_play": 0.101089,
+     "def_epa_play_allowed": 0.123654,
+     "net_epa_play": -0.022565,
+     "off_rank": 30,
+     "def_rank": 113,
+     "net_rank": 71
+    },
+    "raw": {
+     "off_epa_play": 0.140024,
+     "def_epa_play_allowed": 0.198239,
+     "off_success_rate": 0.458769,
+     "def_success_rate_allowed": 0.444591
+    }
+   },
+   {
+    "team_id": "8",
+    "team": "Arkansas",
+    "conference": "SEC",
+    "season": 2026,
+    "games": 11,
+    "plays": 746,
+    "adjusted": {
+     "off_epa_play": -0.012522,
+     "def_epa_play_allowed": 0.010136,
+     "net_epa_play": -0.022658,
+     "off_rank": 72,
+     "def_rank": 69,
+     "net_rank": 72
+    },
+    "raw": {
+     "off_epa_play": -0.058891,
+     "def_epa_play_allowed": 0.067747,
+     "off_success_rate": 0.410188,
+     "def_success_rate_allowed": 0.460362
+    }
+   },
+   {
+    "team_id": "41",
+    "team": "UConn",
+    "conference": "FBS Independents",
+    "season": 2026,
+    "games": 11,
+    "plays": 708,
+    "adjusted": {
+     "off_epa_play": 0.04244,
+     "def_epa_play_allowed": 0.08007,
+     "net_epa_play": -0.03763,
+     "off_rank": 54,
+     "def_rank": 101,
+     "net_rank": 73
+    },
+    "raw": {
+     "off_epa_play": 0.114614,
+     "def_epa_play_allowed": 0.107014,
+     "off_success_rate": 0.450565,
+     "def_success_rate_allowed": 0.472656
+    }
+   },
+   {
+    "team_id": "277",
+    "team": "West Virginia",
+    "conference": "Big 12",
+    "season": 2026,
+    "games": 11,
+    "plays": 833,
+    "adjusted": {
+     "off_epa_play": 0.112149,
+     "def_epa_play_allowed": 0.1607,
+     "net_epa_play": -0.048551,
+     "off_rank": 26,
+     "def_rank": 128,
+     "net_rank": 74
+    },
+    "raw": {
+     "off_epa_play": 0.166534,
+     "def_epa_play_allowed": 0.234626,
+     "off_success_rate": 0.428571,
+     "def_success_rate_allowed": 0.48226
+    }
+   },
+   {
+    "team_id": "221",
+    "team": "Pittsburgh",
+    "conference": "ACC",
+    "season": 2026,
+    "games": 11,
+    "plays": 743,
+    "adjusted": {
+     "off_epa_play": -0.165751,
+     "def_epa_play_allowed": -0.108916,
+     "net_epa_play": -0.056835,
+     "off_rank": 125,
+     "def_rank": 32,
+     "net_rank": 75
+    },
+    "raw": {
+     "off_epa_play": -0.069786,
+     "def_epa_play_allowed": -0.040146,
+     "off_success_rate": 0.393001,
+     "def_success_rate_allowed": 0.379781
+    }
+   },
+   {
+    "team_id": "5",
+    "team": "UAB",
+    "conference": "American Athletic",
+    "season": 2026,
+    "games": 11,
+    "plays": 712,
+    "adjusted": {
+     "off_epa_play": -0.171606,
+     "def_epa_play_allowed": -0.113876,
+     "net_epa_play": -0.05773,
+     "off_rank": 128,
+     "def_rank": 31,
+     "net_rank": 76
+    },
+    "raw": {
+     "off_epa_play": -0.038113,
+     "def_epa_play_allowed": -0.090814,
+     "off_success_rate": 0.421348,
+     "def_success_rate_allowed": 0.413105
+    }
+   },
+   {
+    "team_id": "2132",
+    "team": "Cincinnati",
+    "conference": "Big 12",
+    "season": 2026,
+    "games": 11,
+    "plays": 716,
+    "adjusted": {
+     "off_epa_play": 0.07891,
+     "def_epa_play_allowed": 0.137626,
+     "net_epa_play": -0.058716,
+     "off_rank": 37,
+     "def_rank": 121,
+     "net_rank": 77
+    },
+    "raw": {
+     "off_epa_play": 0.117778,
+     "def_epa_play_allowed": 0.174064,
+     "off_success_rate": 0.47486,
+     "def_success_rate_allowed": 0.487968
+    }
+   },
+   {
+    "team_id": "2439",
+    "team": "UNLV",
+    "conference": "Mountain West",
+    "season": 2026,
+    "games": 12,
+    "plays": 762,
+    "adjusted": {
+     "off_epa_play": -0.022851,
+     "def_epa_play_allowed": 0.040503,
+     "net_epa_play": -0.063354,
+     "off_rank": 77,
+     "def_rank": 82,
+     "net_rank": 78
+    },
+    "raw": {
+     "off_epa_play": 0.053968,
+     "def_epa_play_allowed": 0.013279,
+     "off_success_rate": 0.419948,
+     "def_success_rate_allowed": 0.420786
+    }
+   },
+   {
+    "team_id": "2426",
+    "team": "Navy",
+    "conference": "American Athletic",
+    "season": 2026,
+    "games": 10,
+    "plays": 647,
+    "adjusted": {
+     "off_epa_play": 0.06997,
+     "def_epa_play_allowed": 0.137615,
+     "net_epa_play": -0.067645,
+     "off_rank": 39,
+     "def_rank": 120,
+     "net_rank": 79
+    },
+    "raw": {
+     "off_epa_play": 0.144437,
+     "def_epa_play_allowed": 0.179469,
+     "off_success_rate": 0.479134,
+     "def_success_rate_allowed": 0.449511
+    }
+   },
+   {
+    "team_id": "152",
+    "team": "NC State",
+    "conference": "ACC",
+    "season": 2026,
+    "games": 11,
+    "plays": 735,
+    "adjusted": {
+     "off_epa_play": 0.023988,
+     "def_epa_play_allowed": 0.093897,
+     "net_epa_play": -0.069909,
+     "off_rank": 61,
+     "def_rank": 106,
+     "net_rank": 80
+    },
+    "raw": {
+     "off_epa_play": 0.048073,
+     "def_epa_play_allowed": 0.124626,
+     "off_success_rate": 0.42449,
+     "def_success_rate_allowed": 0.461111
+    }
+   },
+   {
+    "team_id": "349",
+    "team": "Army",
+    "conference": "American Athletic",
+    "season": 2026,
+    "games": 10,
+    "plays": 618,
+    "adjusted": {
+     "off_epa_play": 0.114541,
+     "def_epa_play_allowed": 0.185495,
+     "net_epa_play": -0.070953,
+     "off_rank": 25,
+     "def_rank": 132,
+     "net_rank": 81
+    },
+    "raw": {
+     "off_epa_play": 0.188536,
+     "def_epa_play_allowed": 0.221801,
+     "off_success_rate": 0.472492,
+     "def_success_rate_allowed": 0.477387
+    }
+   },
+   {
+    "team_id": "2306",
+    "team": "Kansas State",
+    "conference": "Big 12",
+    "season": 2026,
+    "games": 11,
+    "plays": 738,
+    "adjusted": {
+     "off_epa_play": -0.036672,
+     "def_epa_play_allowed": 0.036417,
+     "net_epa_play": -0.073089,
+     "off_rank": 82,
+     "def_rank": 81,
+     "net_rank": 82
+    },
+    "raw": {
+     "off_epa_play": 0.032871,
+     "def_epa_play_allowed": 0.09706,
+     "off_success_rate": 0.439024,
+     "def_success_rate_allowed": 0.414599
+    }
+   },
+   {
+    "team_id": "328",
+    "team": "Utah State",
+    "conference": "Pac-12",
+    "season": 2026,
+    "games": 11,
+    "plays": 671,
+    "adjusted": {
+     "off_epa_play": -0.166105,
+     "def_epa_play_allowed": -0.092175,
+     "net_epa_play": -0.07393,
+     "off_rank": 126,
+     "def_rank": 37,
+     "net_rank": 83
+    },
+    "raw": {
+     "off_epa_play": -0.070205,
+     "def_epa_play_allowed": 0.006939,
+     "off_success_rate": 0.393443,
+     "def_success_rate_allowed": 0.423885
+    }
+   },
+   {
+    "team_id": "195",
+    "team": "Ohio",
+    "conference": "Mid-American",
+    "season": 2026,
+    "games": 11,
+    "plays": 684,
+    "adjusted": {
+     "off_epa_play": -0.025344,
+     "def_epa_play_allowed": 0.050131,
+     "net_epa_play": -0.075475,
+     "off_rank": 79,
+     "def_rank": 86,
+     "net_rank": 84
+    },
+    "raw": {
+     "off_epa_play": 0.062127,
+     "def_epa_play_allowed": 0.074937,
+     "off_success_rate": 0.450292,
+     "def_success_rate_allowed": 0.450413
+    }
+   },
+   {
+    "team_id": "259",
+    "team": "Virginia Tech",
+    "conference": "ACC",
+    "season": 2026,
+    "games": 11,
+    "plays": 763,
+    "adjusted": {
+     "off_epa_play": -0.043183,
+     "def_epa_play_allowed": 0.033344,
+     "net_epa_play": -0.076527,
+     "off_rank": 86,
+     "def_rank": 80,
+     "net_rank": 85
+    },
+    "raw": {
+     "off_epa_play": 0.007591,
+     "def_epa_play_allowed": 0.071006,
+     "off_success_rate": 0.432503,
+     "def_success_rate_allowed": 0.460882
+    }
+   },
+   {
+    "team_id": "183",
+    "team": "Syracuse",
+    "conference": "ACC",
+    "season": 2026,
+    "games": 11,
+    "plays": 859,
+    "adjusted": {
+     "off_epa_play": 0.024425,
+     "def_epa_play_allowed": 0.102543,
+     "net_epa_play": -0.078118,
+     "off_rank": 60,
+     "def_rank": 107,
+     "net_rank": 86
+    },
+    "raw": {
+     "off_epa_play": 0.036786,
+     "def_epa_play_allowed": 0.111384,
+     "off_success_rate": 0.433062,
+     "def_success_rate_allowed": 0.435484
+    }
+   },
+   {
+    "team_id": "135",
+    "team": "Minnesota",
+    "conference": "Big Ten",
+    "season": 2026,
+    "games": 11,
+    "plays": 654,
+    "adjusted": {
+     "off_epa_play": -0.14598,
+     "def_epa_play_allowed": -0.066155,
+     "net_epa_play": -0.079825,
+     "off_rank": 116,
+     "def_rank": 47,
+     "net_rank": 87
+    },
+    "raw": {
+     "off_epa_play": -0.111702,
+     "def_epa_play_allowed": 0.011534,
+     "off_success_rate": 0.365443,
+     "def_success_rate_allowed": 0.419259
+    }
+   },
+   {
+    "team_id": "151",
+    "team": "East Carolina",
+    "conference": "American Athletic",
+    "season": 2026,
+    "games": 11,
+    "plays": 771,
+    "adjusted": {
+     "off_epa_play": -0.153797,
+     "def_epa_play_allowed": -0.071464,
+     "net_epa_play": -0.082333,
+     "off_rank": 120,
+     "def_rank": 44,
+     "net_rank": 88
+    },
+    "raw": {
+     "off_epa_play": -0.066362,
+     "def_epa_play_allowed": -0.075296,
+     "off_success_rate": 0.391699,
+     "def_success_rate_allowed": 0.400279
+    }
+   },
+   {
+    "team_id": "55",
+    "team": "Jacksonville State",
+    "conference": "Conference USA",
+    "season": 2026,
+    "games": 12,
+    "plays": 732,
+    "adjusted": {
+     "off_epa_play": -0.032026,
+     "def_epa_play_allowed": 0.057014,
+     "net_epa_play": -0.08904,
+     "off_rank": 81,
+     "def_rank": 91,
+     "net_rank": 89
+    },
+    "raw": {
+     "off_epa_play": 0.07092,
+     "def_epa_play_allowed": 0.04412,
+     "off_success_rate": 0.465847,
+     "def_success_rate_allowed": 0.447334
+    }
+   },
+   {
+    "team_id": "2440",
+    "team": "Nevada",
+    "conference": "Mountain West",
+    "season": 2026,
+    "games": 11,
+    "plays": 661,
+    "adjusted": {
+     "off_epa_play": -0.141659,
+     "def_epa_play_allowed": -0.049254,
+     "net_epa_play": -0.092405,
+     "off_rank": 113,
+     "def_rank": 49,
+     "net_rank": 90
+    },
+    "raw": {
+     "off_epa_play": -0.067269,
+     "def_epa_play_allowed": -0.029546,
+     "off_success_rate": 0.382753,
+     "def_success_rate_allowed": 0.420979
+    }
+   },
+   {
+    "team_id": "2509",
+    "team": "Purdue",
+    "conference": "Big Ten",
+    "season": 2026,
+    "games": 11,
+    "plays": 708,
+    "adjusted": {
+     "off_epa_play": 0.069252,
+     "def_epa_play_allowed": 0.16602,
+     "net_epa_play": -0.096769,
+     "off_rank": 40,
+     "def_rank": 131,
+     "net_rank": 91
+    },
+    "raw": {
+     "off_epa_play": 0.030809,
+     "def_epa_play_allowed": 0.264377,
+     "off_success_rate": 0.444915,
+     "def_success_rate_allowed": 0.498559
+    }
+   },
+   {
+    "team_id": "58",
+    "team": "South Florida",
+    "conference": "American Athletic",
+    "season": 2026,
+    "games": 11,
+    "plays": 692,
+    "adjusted": {
+     "off_epa_play": -0.104412,
+     "def_epa_play_allowed": -0.004966,
+     "net_epa_play": -0.099446,
+     "off_rank": 103,
+     "def_rank": 63,
+     "net_rank": 92
+    },
+    "raw": {
+     "off_epa_play": 0.006138,
+     "def_epa_play_allowed": -0.029278,
+     "off_success_rate": 0.440751,
+     "def_success_rate_allowed": 0.403047
+    }
+   },
+   {
+    "team_id": "265",
+    "team": "Washington State",
+    "conference": "Pac-12",
+    "season": 2026,
+    "games": 11,
+    "plays": 730,
+    "adjusted": {
+     "off_epa_play": -0.108286,
+     "def_epa_play_allowed": -0.002848,
+     "net_epa_play": -0.105438,
+     "off_rank": 104,
+     "def_rank": 64,
+     "net_rank": 93
+    },
+    "raw": {
+     "off_epa_play": -0.021804,
+     "def_epa_play_allowed": 0.067622,
+     "off_success_rate": 0.427397,
+     "def_success_rate_allowed": 0.421439
+    }
+   },
+   {
+    "team_id": "193",
+    "team": "Miami (OH)",
+    "conference": "Mid-American",
+    "season": 2026,
+    "games": 11,
+    "plays": 663,
+    "adjusted": {
+     "off_epa_play": -0.040089,
+     "def_epa_play_allowed": 0.067111,
+     "net_epa_play": -0.107201,
+     "off_rank": 83,
+     "def_rank": 96,
+     "net_rank": 94
+    },
+    "raw": {
+     "off_epa_play": 0.068597,
+     "def_epa_play_allowed": 0.026381,
+     "off_success_rate": 0.425339,
+     "def_success_rate_allowed": 0.422554
+    }
+   },
+   {
+    "team_id": "2247",
+    "team": "Georgia State",
+    "conference": "Sun Belt",
+    "season": 2026,
+    "games": 11,
+    "plays": 747,
+    "adjusted": {
+     "off_epa_play": 0.028991,
+     "def_epa_play_allowed": 0.153243,
+     "net_epa_play": -0.124252,
+     "off_rank": 57,
+     "def_rank": 126,
+     "net_rank": 95
+    },
+    "raw": {
+     "off_epa_play": 0.097369,
+     "def_epa_play_allowed": 0.116702,
+     "off_success_rate": 0.427041,
+     "def_success_rate_allowed": 0.447563
+    }
+   },
+   {
+    "team_id": "338",
+    "team": "Kennesaw State",
+    "conference": "Conference USA",
+    "season": 2026,
+    "games": 11,
+    "plays": 694,
+    "adjusted": {
+     "off_epa_play": -0.074467,
+     "def_epa_play_allowed": 0.050795,
+     "net_epa_play": -0.125263,
+     "off_rank": 96,
+     "def_rank": 87,
+     "net_rank": 96
+    },
+    "raw": {
+     "off_epa_play": 0.038629,
+     "def_epa_play_allowed": 0.05387,
+     "off_success_rate": 0.440922,
+     "def_success_rate_allowed": 0.46056
+    }
+   },
+   {
+    "team_id": "21",
+    "team": "San Diego State",
+    "conference": "Pac-12",
+    "season": 2026,
+    "games": 12,
+    "plays": 744,
+    "adjusted": {
+     "off_epa_play": -0.14347,
+     "def_epa_play_allowed": -0.015309,
+     "net_epa_play": -0.128161,
+     "off_rank": 114,
+     "def_rank": 60,
+     "net_rank": 97
+    },
+    "raw": {
+     "off_epa_play": -0.032806,
+     "def_epa_play_allowed": 0.059561,
+     "off_success_rate": 0.387097,
+     "def_success_rate_allowed": 0.486333
+    }
+   },
+   {
+    "team_id": "24",
+    "team": "Stanford",
+    "conference": "ACC",
+    "season": 2026,
+    "games": 11,
+    "plays": 717,
+    "adjusted": {
+     "off_epa_play": 0.005559,
+     "def_epa_play_allowed": 0.141118,
+     "net_epa_play": -0.135558,
+     "off_rank": 69,
+     "def_rank": 123,
+     "net_rank": 98
+    },
+    "raw": {
+     "off_epa_play": 0.060745,
+     "def_epa_play_allowed": 0.239531,
+     "off_success_rate": 0.41841,
+     "def_success_rate_allowed": 0.501323
+    }
+   },
+   {
+    "team_id": "48",
+    "team": "Delaware",
+    "conference": "Conference USA",
+    "season": 2026,
+    "games": 11,
+    "plays": 723,
+    "adjusted": {
+     "off_epa_play": -0.003471,
+     "def_epa_play_allowed": 0.147647,
+     "net_epa_play": -0.151118,
+     "off_rank": 71,
+     "def_rank": 125,
+     "net_rank": 99
+    },
+    "raw": {
+     "off_epa_play": 0.093529,
+     "def_epa_play_allowed": 0.111006,
+     "off_success_rate": 0.453665,
+     "def_success_rate_allowed": 0.469717
+    }
+   },
+   {
+    "team_id": "2229",
+    "team": "Florida International",
+    "conference": "Conference USA",
+    "season": 2026,
+    "games": 11,
+    "plays": 753,
+    "adjusted": {
+     "off_epa_play": -0.149051,
+     "def_epa_play_allowed": 0.004933,
+     "net_epa_play": -0.153984,
+     "off_rank": 117,
+     "def_rank": 68,
+     "net_rank": 100
+    },
+    "raw": {
+     "off_epa_play": -0.014141,
+     "def_epa_play_allowed": -0.013542,
+     "off_success_rate": 0.436919,
+     "def_success_rate_allowed": 0.432229
+    }
+   },
+   {
+    "team_id": "2711",
+    "team": "Western Michigan",
+    "conference": "Mid-American",
+    "season": 2026,
+    "games": 11,
+    "plays": 686,
+    "adjusted": {
+     "off_epa_play": -0.044355,
+     "def_epa_play_allowed": 0.112443,
+     "net_epa_play": -0.156799,
+     "off_rank": 88,
+     "def_rank": 109,
+     "net_rank": 101
+    },
+    "raw": {
+     "off_epa_play": 0.06397,
+     "def_epa_play_allowed": 0.065478,
+     "off_success_rate": 0.451895,
+     "def_success_rate_allowed": 0.448625
+    }
+   },
+   {
+    "team_id": "2393",
+    "team": "Middle Tennessee",
+    "conference": "Conference USA",
+    "season": 2026,
+    "games": 11,
+    "plays": 691,
+    "adjusted": {
+     "off_epa_play": -0.020243,
+     "def_epa_play_allowed": 0.138677,
+     "net_epa_play": -0.15892,
+     "off_rank": 76,
+     "def_rank": 122,
+     "net_rank": 102
+    },
+    "raw": {
+     "off_epa_play": 0.056883,
+     "def_epa_play_allowed": 0.144819,
+     "off_success_rate": 0.442836,
+     "def_success_rate_allowed": 0.493036
+    }
+   },
+   {
+    "team_id": "2655",
+    "team": "Tulane",
+    "conference": "American Athletic",
+    "season": 2026,
+    "games": 12,
+    "plays": 736,
+    "adjusted": {
+     "off_epa_play": -0.11371,
+     "def_epa_play_allowed": 0.046002,
+     "net_epa_play": -0.159712,
+     "off_rank": 106,
+     "def_rank": 84,
+     "net_rank": 103
+    },
+    "raw": {
+     "off_epa_play": 0.015601,
+     "def_epa_play_allowed": 0.083588,
+     "off_success_rate": 0.399457,
+     "def_success_rate_allowed": 0.466744
+    }
+   },
+   {
+    "team_id": "324",
+    "team": "Coastal Carolina",
+    "conference": "Sun Belt",
+    "season": 2026,
+    "games": 11,
+    "plays": 699,
+    "adjusted": {
+     "off_epa_play": -0.092061,
+     "def_epa_play_allowed": 0.068295,
+     "net_epa_play": -0.160356,
+     "off_rank": 99,
+     "def_rank": 98,
+     "net_rank": 104
+    },
+    "raw": {
+     "off_epa_play": -0.01665,
+     "def_epa_play_allowed": 0.105106,
+     "off_success_rate": 0.407725,
+     "def_success_rate_allowed": 0.481732
+    }
+   },
+   {
+    "team_id": "218",
+    "team": "Temple",
+    "conference": "American Athletic",
+    "season": 2026,
+    "games": 11,
+    "plays": 631,
+    "adjusted": {
+     "off_epa_play": 0.000287,
+     "def_epa_play_allowed": 0.165261,
+     "net_epa_play": -0.164974,
+     "off_rank": 70,
+     "def_rank": 130,
+     "net_rank": 105
+    },
+    "raw": {
+     "off_epa_play": 0.098528,
+     "def_epa_play_allowed": 0.185064,
+     "off_success_rate": 0.442155,
+     "def_success_rate_allowed": 0.498013
+    }
+   },
+   {
+    "team_id": "2117",
+    "team": "Central Michigan",
+    "conference": "Mid-American",
+    "season": 2026,
+    "games": 11,
+    "plays": 694,
+    "adjusted": {
+     "off_epa_play": -0.124983,
+     "def_epa_play_allowed": 0.041358,
+     "net_epa_play": -0.16634,
+     "off_rank": 108,
+     "def_rank": 83,
+     "net_rank": 106
+    },
+    "raw": {
+     "off_epa_play": 0.068164,
+     "def_epa_play_allowed": 0.040025,
+     "off_success_rate": 0.430836,
+     "def_success_rate_allowed": 0.468413
+    }
+   },
+   {
+    "team_id": "242",
+    "team": "Rice",
+    "conference": "American Athletic",
+    "season": 2026,
+    "games": 11,
+    "plays": 682,
+    "adjusted": {
+     "off_epa_play": -0.050786,
+     "def_epa_play_allowed": 0.124167,
+     "net_epa_play": -0.174953,
+     "off_rank": 92,
+     "def_rank": 114,
+     "net_rank": 107
+    },
+    "raw": {
+     "off_epa_play": 0.037832,
+     "def_epa_play_allowed": 0.17615,
+     "off_success_rate": 0.429619,
+     "def_success_rate_allowed": 0.46473
+    }
+   },
+   {
+    "team_id": "164",
+    "team": "Rutgers",
+    "conference": "Big Ten",
+    "season": 2026,
+    "games": 11,
+    "plays": 662,
+    "adjusted": {
+     "off_epa_play": -0.045047,
+     "def_epa_play_allowed": 0.130721,
+     "net_epa_play": -0.175768,
+     "off_rank": 89,
+     "def_rank": 118,
+     "net_rank": 108
+    },
+    "raw": {
+     "off_epa_play": 0.01415,
+     "def_epa_play_allowed": 0.179768,
+     "off_success_rate": 0.401813,
+     "def_success_rate_allowed": 0.48927
+    }
+   },
+   {
+    "team_id": "2751",
+    "team": "Wyoming",
+    "conference": "Mountain West",
+    "season": 2026,
+    "games": 11,
+    "plays": 629,
+    "adjusted": {
+     "off_epa_play": -0.094261,
+     "def_epa_play_allowed": 0.083123,
+     "net_epa_play": -0.177383,
+     "off_rank": 100,
+     "def_rank": 103,
+     "net_rank": 109
+    },
+    "raw": {
+     "off_epa_play": 0.035101,
+     "def_epa_play_allowed": 0.090501,
+     "off_success_rate": 0.459459,
+     "def_success_rate_allowed": 0.469799
+    }
+   },
+   {
+    "team_id": "2026",
+    "team": "App State",
+    "conference": "Sun Belt",
+    "season": 2026,
+    "games": 11,
+    "plays": 723,
+    "adjusted": {
+     "off_epa_play": -0.150452,
+     "def_epa_play_allowed": 0.027637,
+     "net_epa_play": -0.17809,
+     "off_rank": 119,
+     "def_rank": 78,
+     "net_rank": 110
+    },
+    "raw": {
+     "off_epa_play": -0.026088,
+     "def_epa_play_allowed": 0.016282,
+     "off_success_rate": 0.426003,
+     "def_success_rate_allowed": 0.435526
+    }
+   },
+   {
+    "team_id": "2032",
+    "team": "Arkansas State",
+    "conference": "Sun Belt",
+    "season": 2026,
+    "games": 11,
+    "plays": 673,
+    "adjusted": {
+     "off_epa_play": -0.060336,
+     "def_epa_play_allowed": 0.125193,
+     "net_epa_play": -0.185529,
+     "off_rank": 94,
+     "def_rank": 116,
+     "net_rank": 111
+    },
+    "raw": {
+     "off_epa_play": 0.036478,
+     "def_epa_play_allowed": 0.134853,
+     "off_success_rate": 0.456166,
+     "def_success_rate_allowed": 0.45938
+    }
+   },
+   {
+    "team_id": "6",
+    "team": "South Alabama",
+    "conference": "Sun Belt",
+    "season": 2026,
+    "games": 11,
+    "plays": 742,
+    "adjusted": {
+     "off_epa_play": 0.051978,
+     "def_epa_play_allowed": 0.237555,
+     "net_epa_play": -0.185577,
+     "off_rank": 48,
+     "def_rank": 136,
+     "net_rank": 112
+    },
+    "raw": {
+     "off_epa_play": 0.129401,
+     "def_epa_play_allowed": 0.211907,
+     "off_success_rate": 0.440701,
+     "def_success_rate_allowed": 0.480576
+    }
+   },
+   {
+    "team_id": "113",
+    "team": "Massachusetts",
+    "conference": "Mid-American",
+    "season": 2026,
+    "games": 10,
+    "plays": 631,
+    "adjusted": {
+     "off_epa_play": -0.165518,
+     "def_epa_play_allowed": 0.020809,
+     "net_epa_play": -0.186327,
+     "off_rank": 124,
+     "def_rank": 75,
+     "net_rank": 113
+    },
+    "raw": {
+     "off_epa_play": -0.012342,
+     "def_epa_play_allowed": -0.015984,
+     "off_success_rate": 0.399366,
+     "def_success_rate_allowed": 0.410658
+    }
+   },
+   {
+    "team_id": "62",
+    "team": "Hawai'i",
+    "conference": "Mountain West",
+    "season": 2026,
+    "games": 12,
+    "plays": 843,
+    "adjusted": {
+     "off_epa_play": -0.098976,
+     "def_epa_play_allowed": 0.088001,
+     "net_epa_play": -0.186978,
+     "off_rank": 102,
+     "def_rank": 104,
+     "net_rank": 114
+    },
+    "raw": {
+     "off_epa_play": -0.026526,
+     "def_epa_play_allowed": 0.036774,
+     "off_success_rate": 0.424674,
+     "def_success_rate_allowed": 0.428981
+    }
+   },
+   {
+    "team_id": "2084",
+    "team": "Buffalo",
+    "conference": "Mid-American",
+    "season": 2026,
+    "games": 11,
+    "plays": 721,
+    "adjusted": {
+     "off_epa_play": -0.109152,
+     "def_epa_play_allowed": 0.077933,
+     "net_epa_play": -0.187085,
+     "off_rank": 105,
+     "def_rank": 100,
+     "net_rank": 115
+    },
+    "raw": {
+     "off_epa_play": -0.002102,
+     "def_epa_play_allowed": 0.031014,
+     "off_success_rate": 0.39251,
+     "def_success_rate_allowed": 0.448138
+    }
+   },
+   {
+    "team_id": "103",
+    "team": "Boston College",
+    "conference": "ACC",
+    "season": 2026,
+    "games": 11,
+    "plays": 674,
+    "adjusted": {
+     "off_epa_play": -0.16454,
+     "def_epa_play_allowed": 0.023355,
+     "net_epa_play": -0.187896,
+     "off_rank": 123,
+     "def_rank": 76,
+     "net_rank": 116
+    },
+    "raw": {
+     "off_epa_play": -0.045988,
+     "def_epa_play_allowed": 0.073583,
+     "off_success_rate": 0.390208,
+     "def_success_rate_allowed": 0.459569
+    }
+   },
+   {
+    "team_id": "2653",
+    "team": "Troy",
+    "conference": "Sun Belt",
+    "season": 2026,
+    "games": 11,
+    "plays": 733,
+    "adjusted": {
+     "off_epa_play": -0.200454,
+     "def_epa_play_allowed": 0.00032,
+     "net_epa_play": -0.200773,
+     "off_rank": 131,
+     "def_rank": 67,
+     "net_rank": 117
+    },
+    "raw": {
+     "off_epa_play": -0.108553,
+     "def_epa_play_allowed": 0.011238,
+     "off_success_rate": 0.376535,
+     "def_success_rate_allowed": 0.416427
+    }
+   },
+   {
+    "team_id": "59",
+    "team": "Georgia Tech",
+    "conference": "ACC",
+    "season": 2026,
+    "games": 11,
+    "plays": 688,
+    "adjusted": {
+     "off_epa_play": -0.045327,
+     "def_epa_play_allowed": 0.159139,
+     "net_epa_play": -0.204467,
+     "off_rank": 90,
+     "def_rank": 127,
+     "net_rank": 118
+    },
+    "raw": {
+     "off_epa_play": -0.026715,
+     "def_epa_play_allowed": 0.169563,
+     "off_success_rate": 0.440407,
+     "def_success_rate_allowed": 0.468223
+    }
+   },
+   {
+    "team_id": "23",
+    "team": "San José State",
+    "conference": "Mountain West",
+    "season": 2026,
+    "games": 12,
+    "plays": 748,
+    "adjusted": {
+     "off_epa_play": -0.196445,
+     "def_epa_play_allowed": 0.011102,
+     "net_epa_play": -0.207546,
+     "off_rank": 130,
+     "def_rank": 70,
+     "net_rank": 119
+    },
+    "raw": {
+     "off_epa_play": -0.067008,
+     "def_epa_play_allowed": -0.00251,
+     "off_success_rate": 0.389037,
+     "def_success_rate_allowed": 0.456599
+    }
+   },
+   {
+    "team_id": "25",
+    "team": "California",
+    "conference": "ACC",
+    "season": 2026,
+    "games": 11,
+    "plays": 768,
+    "adjusted": {
+     "off_epa_play": -0.170308,
+     "def_epa_play_allowed": 0.054987,
+     "net_epa_play": -0.225295,
+     "off_rank": 127,
+     "def_rank": 90,
+     "net_rank": 120
+    },
+    "raw": {
+     "off_epa_play": -0.124519,
+     "def_epa_play_allowed": 0.061414,
+     "off_success_rate": 0.378906,
+     "def_success_rate_allowed": 0.421499
+    }
+   },
+   {
+    "team_id": "276",
+    "team": "Marshall",
+    "conference": "Sun Belt",
+    "season": 2026,
+    "games": 11,
+    "plays": 740,
+    "adjusted": {
+     "off_epa_play": -0.122295,
+     "def_epa_play_allowed": 0.104144,
+     "net_epa_play": -0.226439,
+     "off_rank": 107,
+     "def_rank": 108,
+     "net_rank": 121
+    },
+    "raw": {
+     "off_epa_play": -0.025331,
+     "def_epa_play_allowed": 0.083425,
+     "off_success_rate": 0.448649,
+     "def_success_rate_allowed": 0.44898
+    }
+   },
+   {
+    "team_id": "166",
+    "team": "New Mexico State",
+    "conference": "Conference USA",
+    "season": 2026,
+    "games": 11,
+    "plays": 706,
+    "adjusted": {
+     "off_epa_play": -0.150349,
+     "def_epa_play_allowed": 0.080409,
+     "net_epa_play": -0.230758,
+     "off_rank": 118,
+     "def_rank": 102,
+     "net_rank": 122
+    },
+    "raw": {
+     "off_epa_play": -0.029176,
+     "def_epa_play_allowed": 0.046305,
+     "off_success_rate": 0.415014,
+     "def_success_rate_allowed": 0.452778
+    }
+   },
+   {
+    "team_id": "295",
+    "team": "Old Dominion",
+    "conference": "Sun Belt",
+    "season": 2026,
+    "games": 11,
+    "plays": 731,
+    "adjusted": {
+     "off_epa_play": -0.308197,
+     "def_epa_play_allowed": -0.06359,
+     "net_epa_play": -0.244607,
      "off_rank": 138,
-     "def_rank": 51,
+     "def_rank": 48,
+     "net_rank": 123
+    },
+    "raw": {
+     "off_epa_play": -0.199768,
+     "def_epa_play_allowed": -0.098378,
+     "off_success_rate": 0.361149,
+     "def_success_rate_allowed": 0.385013
+    }
+   },
+   {
+    "team_id": "2433",
+    "team": "UL Monroe",
+    "conference": "Sun Belt",
+    "season": 2026,
+    "games": 11,
+    "plays": 705,
+    "adjusted": {
+     "off_epa_play": -0.090527,
+     "def_epa_play_allowed": 0.164318,
+     "net_epa_play": -0.254845,
+     "off_rank": 98,
+     "def_rank": 129,
+     "net_rank": 124
+    },
+    "raw": {
+     "off_epa_play": 0.023973,
+     "def_epa_play_allowed": 0.144511,
+     "off_success_rate": 0.42695,
+     "def_success_rate_allowed": 0.459569
+    }
+   },
+   {
+    "team_id": "36",
+    "team": "Colorado State",
+    "conference": "Pac-12",
+    "season": 2026,
+    "games": 11,
+    "plays": 734,
+    "adjusted": {
+     "off_epa_play": 0.158219,
+     "def_epa_play_allowed": 0.415425,
+     "net_epa_play": -0.257206,
+     "off_rank": 15,
+     "def_rank": 138,
+     "net_rank": 125
+    },
+    "raw": {
+     "off_epa_play": 0.237033,
+     "def_epa_play_allowed": 0.432492,
+     "off_success_rate": 0.476839,
+     "def_success_rate_allowed": 0.594595
+    }
+   },
+   {
+    "team_id": "2572",
+    "team": "Southern Miss",
+    "conference": "Sun Belt",
+    "season": 2026,
+    "games": 11,
+    "plays": 750,
+    "adjusted": {
+     "off_epa_play": -0.136746,
+     "def_epa_play_allowed": 0.12149,
+     "net_epa_play": -0.258236,
+     "off_rank": 111,
+     "def_rank": 112,
+     "net_rank": 126
+    },
+    "raw": {
+     "off_epa_play": -0.003706,
+     "def_epa_play_allowed": 0.076517,
+     "off_success_rate": 0.402667,
+     "def_success_rate_allowed": 0.458531
+    }
+   },
+   {
+    "team_id": "2534",
+    "team": "Sam Houston",
+    "conference": "Conference USA",
+    "season": 2026,
+    "games": 11,
+    "plays": 674,
+    "adjusted": {
+     "off_epa_play": -0.252029,
+     "def_epa_play_allowed": 0.018291,
+     "net_epa_play": -0.27032,
+     "off_rank": 134,
+     "def_rank": 74,
+     "net_rank": 127
+    },
+    "raw": {
+     "off_epa_play": -0.174956,
+     "def_epa_play_allowed": 0.018217,
+     "off_success_rate": 0.364985,
+     "def_success_rate_allowed": 0.430168
+    }
+   },
+   {
+    "team_id": "2623",
+    "team": "Missouri State",
+    "conference": "Conference USA",
+    "season": 2026,
+    "games": 11,
+    "plays": 683,
+    "adjusted": {
+     "off_epa_play": -0.136529,
+     "def_epa_play_allowed": 0.135204,
+     "net_epa_play": -0.271733,
+     "off_rank": 110,
+     "def_rank": 119,
+     "net_rank": 128
+    },
+    "raw": {
+     "off_epa_play": -0.030865,
+     "def_epa_play_allowed": 0.108165,
+     "off_success_rate": 0.412884,
+     "def_success_rate_allowed": 0.477243
+    }
+   },
+   {
+    "team_id": "98",
+    "team": "Western Kentucky",
+    "conference": "Conference USA",
+    "season": 2026,
+    "games": 11,
+    "plays": 824,
+    "adjusted": {
+     "off_epa_play": -0.138051,
+     "def_epa_play_allowed": 0.142514,
+     "net_epa_play": -0.280565,
+     "off_rank": 112,
+     "def_rank": 124,
+     "net_rank": 129
+    },
+    "raw": {
+     "off_epa_play": -0.01946,
+     "def_epa_play_allowed": 0.107275,
+     "off_success_rate": 0.433252,
+     "def_success_rate_allowed": 0.451565
+    }
+   },
+   {
+    "team_id": "2050",
+    "team": "Ball State",
+    "conference": "Mid-American",
+    "season": 2026,
+    "games": 11,
+    "plays": 699,
+    "adjusted": {
+     "off_epa_play": -0.078047,
+     "def_epa_play_allowed": 0.205617,
+     "net_epa_play": -0.283664,
+     "off_rank": 97,
+     "def_rank": 135,
+     "net_rank": 130
+    },
+    "raw": {
+     "off_epa_play": -0.007867,
+     "def_epa_play_allowed": 0.174099,
+     "off_success_rate": 0.412017,
+     "def_success_rate_allowed": 0.461103
+    }
+   },
+   {
+    "team_id": "2429",
+    "team": "Charlotte",
+    "conference": "American Athletic",
+    "season": 2026,
+    "games": 11,
+    "plays": 637,
+    "adjusted": {
+     "off_epa_play": -0.160266,
+     "def_epa_play_allowed": 0.124617,
+     "net_epa_play": -0.284882,
+     "off_rank": 121,
+     "def_rank": 115,
+     "net_rank": 131
+    },
+    "raw": {
+     "off_epa_play": -0.100113,
+     "def_epa_play_allowed": 0.121134,
+     "off_success_rate": 0.372057,
+     "def_success_rate_allowed": 0.512164
+    }
+   },
+   {
+    "team_id": "189",
+    "team": "Bowling Green",
+    "conference": "Mid-American",
+    "season": 2026,
+    "games": 11,
+    "plays": 620,
+    "adjusted": {
+     "off_epa_play": -0.24328,
+     "def_epa_play_allowed": 0.093374,
+     "net_epa_play": -0.336655,
+     "off_rank": 133,
+     "def_rank": 105,
+     "net_rank": 132
+    },
+    "raw": {
+     "off_epa_play": -0.126895,
+     "def_epa_play_allowed": 0.023427,
+     "off_success_rate": 0.38871,
+     "def_success_rate_allowed": 0.430029
+    }
+   },
+   {
+    "team_id": "2199",
+    "team": "Eastern Michigan",
+    "conference": "Mid-American",
+    "season": 2026,
+    "games": 11,
+    "plays": 701,
+    "adjusted": {
+     "off_epa_play": -0.219985,
+     "def_epa_play_allowed": 0.117754,
+     "net_epa_play": -0.337739,
+     "off_rank": 132,
+     "def_rank": 110,
+     "net_rank": 133
+    },
+    "raw": {
+     "off_epa_play": -0.07921,
+     "def_epa_play_allowed": 0.050208,
+     "off_success_rate": 0.398003,
+     "def_success_rate_allowed": 0.459654
+    }
+   },
+   {
+    "team_id": "2006",
+    "team": "Akron",
+    "conference": "Mid-American",
+    "season": 2026,
+    "games": 11,
+    "plays": 677,
+    "adjusted": {
+     "off_epa_play": -0.161751,
+     "def_epa_play_allowed": 0.19693,
+     "net_epa_play": -0.358681,
+     "off_rank": 122,
+     "def_rank": 134,
+     "net_rank": 134
+    },
+    "raw": {
+     "off_epa_play": -0.040134,
+     "def_epa_play_allowed": 0.170187,
+     "off_success_rate": 0.437223,
+     "def_success_rate_allowed": 0.456934
+    }
+   },
+   {
+    "team_id": "2459",
+    "team": "Northern Illinois",
+    "conference": "Mountain West",
+    "season": 2026,
+    "games": 11,
+    "plays": 698,
+    "adjusted": {
+     "off_epa_play": -0.14446,
+     "def_epa_play_allowed": 0.239322,
+     "net_epa_play": -0.383782,
+     "off_rank": 115,
+     "def_rank": 137,
+     "net_rank": 135
+    },
+    "raw": {
+     "off_epa_play": -0.001626,
+     "def_epa_play_allowed": 0.150701,
+     "off_success_rate": 0.431232,
+     "def_success_rate_allowed": 0.478261
+    }
+   },
+   {
+    "team_id": "2309",
+    "team": "Kent State",
+    "conference": "Mid-American",
+    "season": 2026,
+    "games": 11,
+    "plays": 658,
+    "adjusted": {
+     "off_epa_play": -0.268209,
+     "def_epa_play_allowed": 0.119126,
+     "net_epa_play": -0.387335,
+     "off_rank": 136,
+     "def_rank": 111,
+     "net_rank": 136
+    },
+    "raw": {
+     "off_epa_play": -0.171867,
+     "def_epa_play_allowed": 0.062655,
+     "off_success_rate": 0.337386,
+     "def_success_rate_allowed": 0.46087
+    }
+   },
+   {
+    "team_id": "16",
+    "team": "Sacramento State",
+    "conference": "Mid-American",
+    "season": 2026,
+    "games": 11,
+    "plays": 662,
+    "adjusted": {
+     "off_epa_play": -0.300562,
+     "def_epa_play_allowed": 0.127603,
+     "net_epa_play": -0.428166,
+     "off_rank": 137,
+     "def_rank": 117,
      "net_rank": 137
     },
     "raw": {
-     "off_epa_play": -0.104902,
-     "def_epa_play_allowed": -0.021455,
-     "off_success_rate": 0.427481,
-     "def_success_rate_allowed": 0.402027
+     "off_epa_play": -0.157315,
+     "def_epa_play_allowed": 0.033252,
+     "off_success_rate": 0.388218,
+     "def_success_rate_allowed": 0.417021
     }
    },
    {
@@ -3052,21 +3052,21 @@
     "team": "UTEP",
     "conference": "Mountain West",
     "season": 2026,
-    "games": 5,
-    "plays": 272,
+    "games": 11,
+    "plays": 627,
     "adjusted": {
-     "off_epa_play": -0.279672,
-     "def_epa_play_allowed": 0.15308,
-     "net_epa_play": -0.432753,
+     "off_epa_play": -0.253746,
+     "def_epa_play_allowed": 0.190575,
+     "net_epa_play": -0.444321,
      "off_rank": 135,
-     "def_rank": 123,
+     "def_rank": 133,
      "net_rank": 138
     },
     "raw": {
-     "off_epa_play": -0.29327,
-     "def_epa_play_allowed": 0.233984,
-     "off_success_rate": 0.338235,
-     "def_success_rate_allowed": 0.495298
+     "off_epa_play": -0.184016,
+     "def_epa_play_allowed": 0.150235,
+     "off_success_rate": 0.363636,
+     "def_success_rate_allowed": 0.476662
     }
    }
   ]
