@@ -3,6 +3,7 @@ from datetime import datetime, timezone
 import json
 from pathlib import Path
 import sys
+import tempfile
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -50,6 +51,32 @@ class ResultsRuleTests(unittest.TestCase):
         self.assertEqual(len(ids), 1)
         self.assertEqual(out["data"]["games"][1], self.base["data"]["games"][1])
         self.assertTrue(review)
+
+    def test_bengals_flex_final_is_visible_without_regrading(self):
+        gid = "2026_14_KC_CIN"
+        games = self.base["data"]["games"]
+        i = next(i for i, g in enumerate(games) if g["game_id"] == gid)
+        games[i]["kickoff_at"] = "2026-12-13T21:25:00Z"
+        self.base["integrity"]["snapshot_id"] = a.b.sha256_id(games)
+        self.up["data"]["games"][i]["kickoff_at"] = "2026-12-13T18:00:00Z"
+        self.final(i, 30, 20)
+        # The first game can settle; a future changed kickoff alone isn't a held final.
+        self.up["data"]["games"][1]["kickoff_at"] = "2029-01-01T00:00:00Z"
+        out, ids, review = self.candidate()
+        self.assertEqual(ids, [games[0]["game_id"]])
+        self.assertEqual(out["data"]["games"][i], games[i])
+        held = a.held_final_reviews(self.base, self.up, review + review)
+        self.assertEqual(held, [(gid, "structure changed")])
+        with tempfile.TemporaryDirectory() as tmp:
+            summary = Path(tmp) / "summary.md"
+            a.write_held_final_summary(summary, held)
+            a.write_held_final_summary(summary, held)
+            self.assertEqual(summary.read_text().count(gid), 1)
+            # Once the approved schedule is published, the exception clears.
+            out["data"]["games"][i] = self.up["data"]["games"][i]
+            self.assertEqual(a.held_final_reviews(out, self.up, review), [])
+            a.write_held_final_summary(summary, [])
+            self.assertNotIn(gid, summary.read_text())
 
     def test_every_nonresult_field_is_protected(self):
         original = copy.deepcopy(self.up)
