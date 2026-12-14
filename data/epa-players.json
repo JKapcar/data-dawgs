@@ -2,9 +2,9 @@
  "source_page": "/stats.html",
  "tier": "dawg",
  "graded": false,
- "as_of": "2026-12-13",
+ "as_of": "2026-12-14",
  "source": "nflverse play-by-play; current-season completed games refreshed daily, with corrections; historical seasons retain their dated snapshots. See data.coverage for exact games, source hash and timestamps.",
- "note": "Aggregated by the PRIMARY BALL HANDLER: the passer on a dropback, the ball carrier on a rush. There is no receiving EPA here and there cannot be — the play-by-play snapshot carries one name per play, so the whole value of a completed pass is credited to the quarterback and a receiver appears only for his own carries. Regular season only, plays with a down. Descriptive aggregates, not projections: do not read 2025 as 2026. 2026 is Weeks 1-14 ONLY (194 games): incomplete-season coverage, with the season minimums prorated to 107 dropbacks / 54 rushes. The pooled table spans every season in the snapshot, including the partial one.",
+ "note": "Aggregated by the PRIMARY BALL HANDLER: the passer on a dropback, the ball carrier on a rush. There is no receiving EPA here and there cannot be — the play-by-play snapshot carries one name per play, so the whole value of a completed pass is credited to the quarterback and a receiver appears only for his own carries. Regular season only, plays with a down. Descriptive aggregates, not projections: do not read 2025 as 2026. 2026 is Weeks 1-14 ONLY (206 games): incomplete-season coverage, with the season minimums prorated to 114 dropbacks / 57 rushes. The pooled table spans every season in the snapshot, including the partial one.",
  "field_notes": {
   "epa_per_play": "EPA per play over everything he handled the ball on",
   "epa_per_dropback": "EPA per dropback as the passer; null if he never dropped back",
@@ -32,8 +32,8 @@
    },
    "partial_season": {
     "2026": {
-     "dropbacks": 107,
-     "rushes": 54,
+     "dropbacks": 114,
+     "rushes": 57,
      "weeks": [
       1,
       2,
@@ -86,8 +86,8 @@
     "captured": "2026-07-29"
    },
    "2026": {
-    "plays": 24904,
-    "reg_plays_with_down": 24815,
+    "plays": 26466,
+    "reg_plays_with_down": 26373,
     "season_types": [
      "REG"
     ],
@@ -108,8 +108,8 @@
      14
     ],
     "postseason_weeks": [],
-    "games": 194,
-    "regular_games": 194,
+    "games": 206,
+    "regular_games": 206,
     "games_per_week": {
      "1": 16,
      "2": 16,
@@ -124,7 +124,7 @@
      "11": 13,
      "12": 16,
      "13": 14,
-     "14": 1
+     "14": 13
     },
     "game_ids": [
      "2026_01_ARI_LAC",
@@ -320,49 +320,61 @@
      "2026_13_PHI_ARI",
      "2026_13_SF_NYG",
      "2026_13_WAS_TEN",
-     "2026_14_MIN_NE"
+     "2026_14_ATL_CLE",
+     "2026_14_CHI_MIA",
+     "2026_14_DEN_NYJ",
+     "2026_14_HOU_WAS",
+     "2026_14_IND_PHI",
+     "2026_14_KC_CIN",
+     "2026_14_LAC_LV",
+     "2026_14_LA_SF",
+     "2026_14_MIN_NE",
+     "2026_14_NO_CAR",
+     "2026_14_NYG_SEA",
+     "2026_14_TB_BAL",
+     "2026_14_TEN_DET"
     ],
     "games_by_team": {
      "ARI": 13,
-     "ATL": 12,
-     "BAL": 12,
+     "ATL": 13,
+     "BAL": 13,
      "BUF": 12,
-     "CAR": 12,
-     "CHI": 12,
-     "CIN": 12,
-     "CLE": 12,
+     "CAR": 13,
+     "CHI": 13,
+     "CIN": 13,
+     "CLE": 13,
      "DAL": 13,
-     "DEN": 12,
-     "DET": 12,
+     "DEN": 13,
+     "DET": 13,
      "GB": 12,
-     "HOU": 12,
-     "IND": 12,
+     "HOU": 13,
+     "IND": 13,
      "JAX": 12,
-     "KC": 12,
-     "LA": 12,
-     "LAC": 12,
-     "LV": 12,
-     "MIA": 12,
+     "KC": 13,
+     "LA": 13,
+     "LAC": 13,
+     "LV": 13,
+     "MIA": 13,
      "MIN": 13,
      "NE": 13,
-     "NO": 12,
-     "NYG": 12,
-     "NYJ": 12,
-     "PHI": 12,
+     "NO": 13,
+     "NYG": 13,
+     "NYJ": 13,
+     "PHI": 13,
      "PIT": 12,
-     "SEA": 12,
-     "SF": 12,
-     "TB": 12,
-     "TEN": 12,
-     "WAS": 12
+     "SEA": 13,
+     "SF": 13,
+     "TB": 13,
+     "TEN": 13,
+     "WAS": 13
     },
-    "through": "2026-12-10",
-    "captured": "2026-12-13",
-    "refreshed_at": "2026-12-13T03:17:54.194019Z",
+    "through": "2026-12-13",
+    "captured": "2026-12-14",
+    "refreshed_at": "2026-12-14T02:39:29.254315Z",
     "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz",
-    "source_updated": "Sat, 12 Dec 2026 10:01:16 GMT",
-    "source_sha256": "81786e445108fac356eb19ceeed3834080219911998e9bf8d2be640e9416444b",
-    "schedule_sha256": "76cead75391c21ade61a132a00f4c6e0b5bf719fe81ebe0f49993c3572184c1c",
+    "source_updated": "Mon, 14 Dec 2026 01:01:14 GMT",
+    "source_sha256": "25f9285b3b5ff588e0e700a7e7beb8f121031d334fc49606a0ff73351f0c884b",
+    "schedule_sha256": "d1959dc8a2947e81c1a7d4f1fe56d366b3db462a26652ab51accae88d5f30abf",
     "pending_games": [],
     "refresh_frequency": "daily at 11:43 UTC",
     "note": "Completed games only, including incomplete weeks. Daily published nflverse EPA; not live. Historical seasons retained; current-season corrections incorporated."
@@ -5124,17 +5136,17 @@
     {
      "player": "B.Purdy",
      "team": "SF",
-     "plays": 397,
-     "dropbacks": 380,
-     "rushes": 17,
-     "epa_per_play": 0.3256,
-     "success": 0.5919,
-     "epa_per_dropback": 0.3439,
-     "dropback_success": 0.5868,
-     "cpoe": 7.0354,
-     "epa_per_rush": -0.0841,
-     "rush_success": 0.7059,
-     "total_epa": 129.26
+     "plays": 434,
+     "dropbacks": 414,
+     "rushes": 20,
+     "epa_per_play": 0.3148,
+     "success": 0.5876,
+     "epa_per_dropback": 0.3321,
+     "dropback_success": 0.5797,
+     "cpoe": 6.8871,
+     "epa_per_rush": -0.0445,
+     "rush_success": 0.75,
+     "total_epa": 136.62
     },
     {
      "player": "D.Prescott",
@@ -5154,62 +5166,62 @@
     {
      "player": "J.Burrow",
      "team": "CIN",
-     "plays": 522,
-     "dropbacks": 511,
-     "rushes": 11,
-     "epa_per_play": 0.2062,
-     "success": 0.5479,
-     "epa_per_dropback": 0.2109,
-     "dropback_success": 0.544,
-     "cpoe": 7.8459,
-     "epa_per_rush": -0.0082,
-     "rush_success": 0.7273,
-     "total_epa": 107.66
+     "plays": 569,
+     "dropbacks": 556,
+     "rushes": 13,
+     "epa_per_play": 0.1971,
+     "success": 0.5501,
+     "epa_per_dropback": 0.2008,
+     "dropback_success": 0.5468,
+     "cpoe": 7.5972,
+     "epa_per_rush": 0.0362,
+     "rush_success": 0.6923,
+     "total_epa": 112.13
     },
     {
      "player": "J.Goff",
      "team": "DET",
-     "plays": 460,
-     "dropbacks": 447,
-     "rushes": 13,
-     "epa_per_play": 0.1827,
-     "success": 0.5217,
-     "epa_per_dropback": 0.194,
-     "dropback_success": 0.519,
-     "cpoe": 0.8777,
-     "epa_per_rush": -0.2069,
-     "rush_success": 0.6154,
-     "total_epa": 84.02
-    },
-    {
-     "player": "P.Mahomes",
-     "team": "KC",
-     "plays": 468,
-     "dropbacks": 463,
-     "rushes": 5,
-     "epa_per_play": 0.1715,
-     "success": 0.5107,
-     "epa_per_dropback": 0.1724,
-     "dropback_success": 0.5119,
-     "cpoe": 1.2776,
-     "epa_per_rush": 0.096,
-     "rush_success": 0.4,
-     "total_epa": 80.28
+     "plays": 500,
+     "dropbacks": 484,
+     "rushes": 16,
+     "epa_per_play": 0.1872,
+     "success": 0.526,
+     "epa_per_dropback": 0.1971,
+     "dropback_success": 0.5207,
+     "cpoe": 1.1536,
+     "epa_per_rush": -0.1137,
+     "rush_success": 0.6875,
+     "total_epa": 93.58
     },
     {
      "player": "C.Stroud",
      "team": "HOU",
-     "plays": 518,
-     "dropbacks": 505,
+     "plays": 575,
+     "dropbacks": 562,
      "rushes": 13,
-     "epa_per_play": 0.1531,
-     "success": 0.4884,
-     "epa_per_dropback": 0.1592,
-     "dropback_success": 0.4871,
-     "cpoe": 1.1309,
+     "epa_per_play": 0.1416,
+     "success": 0.4783,
+     "epa_per_dropback": 0.1468,
+     "dropback_success": 0.4769,
+     "cpoe": 1.0772,
      "epa_per_rush": -0.0815,
      "rush_success": 0.5385,
-     "total_epa": 79.33
+     "total_epa": 81.42
+    },
+    {
+     "player": "P.Mahomes",
+     "team": "KC",
+     "plays": 510,
+     "dropbacks": 503,
+     "rushes": 7,
+     "epa_per_play": 0.1562,
+     "success": 0.5078,
+     "epa_per_dropback": 0.1559,
+     "dropback_success": 0.5089,
+     "cpoe": 1.1831,
+     "epa_per_rush": 0.1714,
+     "rush_success": 0.4286,
+     "total_epa": 79.64
     },
     {
      "player": "J.Allen",
@@ -5307,34 +5319,34 @@
      "total_epa": 47.07
     },
     {
-     "player": "M.Stafford",
-     "team": "LA",
-     "plays": 467,
-     "dropbacks": 464,
-     "rushes": 3,
-     "epa_per_play": 0.092,
-     "success": 0.4968,
-     "epa_per_dropback": 0.1004,
-     "dropback_success": 0.4978,
-     "cpoe": 0.3878,
-     "epa_per_rush": -1.2,
-     "rush_success": 0.3333,
-     "total_epa": 42.98
+     "player": "B.Young",
+     "team": "CAR",
+     "plays": 538,
+     "dropbacks": 538,
+     "rushes": 0,
+     "epa_per_play": 0.0872,
+     "success": 0.4628,
+     "epa_per_dropback": 0.0872,
+     "dropback_success": 0.4628,
+     "cpoe": 2,
+     "epa_per_rush": null,
+     "rush_success": null,
+     "total_epa": 46.94
     },
     {
      "player": "C.Williams",
      "team": "CHI",
-     "plays": 365,
-     "dropbacks": 356,
-     "rushes": 9,
-     "epa_per_play": 0.116,
-     "success": 0.4849,
-     "epa_per_dropback": 0.1292,
-     "dropback_success": 0.4888,
-     "cpoe": 3.4615,
-     "epa_per_rush": -0.4067,
-     "rush_success": 0.3333,
-     "total_epa": 42.34
+     "plays": 397,
+     "dropbacks": 387,
+     "rushes": 10,
+     "epa_per_play": 0.1162,
+     "success": 0.4836,
+     "epa_per_dropback": 0.1276,
+     "dropback_success": 0.4858,
+     "cpoe": 2.5181,
+     "epa_per_rush": -0.324,
+     "rush_success": 0.4,
+     "total_epa": 46.14
     },
     {
      "player": "L.Jackson",
@@ -5352,94 +5364,94 @@
      "total_epa": 39.07
     },
     {
-     "player": "B.Young",
-     "team": "CAR",
-     "plays": 505,
+     "player": "M.Stafford",
+     "team": "LA",
+     "plays": 509,
      "dropbacks": 505,
-     "rushes": 0,
-     "epa_per_play": 0.0675,
-     "success": 0.4594,
-     "epa_per_dropback": 0.0675,
-     "dropback_success": 0.4594,
-     "cpoe": 1.2531,
-     "epa_per_rush": null,
-     "rush_success": null,
-     "total_epa": 34.11
-    },
-    {
-     "player": "D.Lock",
-     "team": "SEA",
-     "plays": 112,
-     "dropbacks": 110,
-     "rushes": 2,
-     "epa_per_play": 0.304,
-     "success": 0.5446,
-     "epa_per_dropback": 0.3113,
-     "dropback_success": 0.5455,
-     "cpoe": 5.3086,
-     "epa_per_rush": -0.095,
-     "rush_success": 0.5,
-     "total_epa": 34.05
-    },
-    {
-     "player": "B.Nix",
-     "team": "DEN",
-     "plays": 477,
-     "dropbacks": 453,
-     "rushes": 24,
-     "epa_per_play": 0.0508,
-     "success": 0.4256,
-     "epa_per_dropback": 0.0623,
-     "dropback_success": 0.426,
-     "cpoe": -1.4311,
-     "epa_per_rush": -0.1663,
-     "rush_success": 0.4167,
-     "total_epa": 24.24
-    },
-    {
-     "player": "G.Smith",
-     "team": "NYJ",
-     "plays": 403,
-     "dropbacks": 398,
-     "rushes": 5,
-     "epa_per_play": 0.0582,
-     "success": 0.4615,
-     "epa_per_dropback": 0.073,
-     "dropback_success": 0.4623,
-     "cpoe": 4.316,
-     "epa_per_rush": -1.124,
-     "rush_success": 0.4,
-     "total_epa": 23.45
-    },
-    {
-     "player": "J.McCarthy",
-     "team": "NYG",
-     "plays": 243,
-     "dropbacks": 235,
-     "rushes": 8,
-     "epa_per_play": 0.0835,
-     "success": 0.4239,
-     "epa_per_dropback": 0.1098,
-     "dropback_success": 0.434,
-     "cpoe": -2.3132,
-     "epa_per_rush": -0.69,
-     "rush_success": 0.125,
-     "total_epa": 20.29
+     "rushes": 4,
+     "epa_per_play": 0.0709,
+     "success": 0.4931,
+     "epa_per_dropback": 0.0807,
+     "dropback_success": 0.495,
+     "cpoe": -0.0823,
+     "epa_per_rush": -1.1625,
+     "rush_success": 0.25,
+     "total_epa": 36.09
     },
     {
      "player": "C.Hubbard",
      "team": "CAR",
-     "plays": 235,
+     "plays": 267,
      "dropbacks": 0,
-     "rushes": 235,
-     "epa_per_play": 0.0831,
-     "success": 0.4468,
+     "rushes": 267,
+     "epa_per_play": 0.1172,
+     "success": 0.4682,
      "epa_per_dropback": null,
      "dropback_success": null,
      "cpoe": null,
-     "epa_per_rush": 0.0831,
-     "rush_success": 0.4468,
-     "total_epa": 19.53
+     "epa_per_rush": 0.1172,
+     "rush_success": 0.4682,
+     "total_epa": 31.29
+    },
+    {
+     "player": "B.Nix",
+     "team": "DEN",
+     "plays": 521,
+     "dropbacks": 495,
+     "rushes": 26,
+     "epa_per_play": 0.0505,
+     "success": 0.4299,
+     "epa_per_dropback": 0.0584,
+     "dropback_success": 0.4283,
+     "cpoe": -0.7249,
+     "epa_per_rush": -0.1,
+     "rush_success": 0.4615,
+     "total_epa": 26.32
+    },
+    {
+     "player": "J.McCarthy",
+     "team": "NYG",
+     "plays": 285,
+     "dropbacks": 277,
+     "rushes": 8,
+     "epa_per_play": 0.0905,
+     "success": 0.4246,
+     "epa_per_dropback": 0.1131,
+     "dropback_success": 0.4332,
+     "cpoe": -2.3813,
+     "epa_per_rush": -0.69,
+     "rush_success": 0.125,
+     "total_epa": 25.8
+    },
+    {
+     "player": "G.Smith",
+     "team": "NYJ",
+     "plays": 448,
+     "dropbacks": 442,
+     "rushes": 6,
+     "epa_per_play": 0.0452,
+     "success": 0.4531,
+     "epa_per_dropback": 0.0578,
+     "dropback_success": 0.4525,
+     "cpoe": 2.6551,
+     "epa_per_rush": -0.885,
+     "rush_success": 0.5,
+     "total_epa": 20.24
+    },
+    {
+     "player": "S.Darnold",
+     "team": "SEA",
+     "plays": 327,
+     "dropbacks": 326,
+     "rushes": 1,
+     "epa_per_play": 0.0556,
+     "success": 0.4709,
+     "epa_per_dropback": 0.0548,
+     "dropback_success": 0.4693,
+     "cpoe": 0.522,
+     "epa_per_rush": 0.3,
+     "rush_success": 1,
+     "total_epa": 18.18
     },
     {
      "player": "J.Cook",
@@ -5457,6 +5469,21 @@
      "total_epa": 17.95
     },
     {
+     "player": "B.Corum",
+     "team": "LA",
+     "plays": 170,
+     "dropbacks": 0,
+     "rushes": 170,
+     "epa_per_play": 0.1011,
+     "success": 0.5176,
+     "epa_per_dropback": null,
+     "dropback_success": null,
+     "cpoe": null,
+     "epa_per_rush": 0.1011,
+     "rush_success": 0.5176,
+     "total_epa": 17.19
+    },
+    {
      "player": "J.Gibbs",
      "team": "DET",
      "plays": 269,
@@ -5472,64 +5499,104 @@
      "total_epa": 16.22
     },
     {
-     "player": "B.Corum",
-     "team": "LA",
-     "plays": 159,
-     "dropbacks": 0,
-     "rushes": 159,
-     "epa_per_play": 0.0947,
-     "success": 0.522,
-     "epa_per_dropback": null,
-     "dropback_success": null,
-     "cpoe": null,
-     "epa_per_rush": 0.0947,
-     "rush_success": 0.522,
-     "total_epa": 15.06
-    },
-    {
-     "player": "J.Winston",
-     "team": "NYG",
-     "plays": 218,
-     "dropbacks": 200,
-     "rushes": 18,
-     "epa_per_play": 0.0543,
-     "success": 0.4495,
-     "epa_per_dropback": 0,
-     "dropback_success": 0.42,
-     "cpoe": -6.4238,
-     "epa_per_rush": 0.6578,
-     "rush_success": 0.7778,
-     "total_epa": 11.83
-    },
-    {
      "player": "C.McCaffrey",
      "team": "SF",
-     "plays": 158,
+     "plays": 174,
      "dropbacks": 0,
-     "rushes": 158,
-     "epa_per_play": 0.0678,
-     "success": 0.462,
+     "rushes": 174,
+     "epa_per_play": 0.0598,
+     "success": 0.477,
      "epa_per_dropback": null,
      "dropback_success": null,
      "cpoe": null,
-     "epa_per_rush": 0.0678,
-     "rush_success": 0.462,
-     "total_epa": 10.72
+     "epa_per_rush": 0.0598,
+     "rush_success": 0.477,
+     "total_epa": 10.4
+    },
+    {
+     "player": "S.Sanders",
+     "team": "CLE",
+     "plays": 124,
+     "dropbacks": 116,
+     "rushes": 8,
+     "epa_per_play": 0.0835,
+     "success": 0.4597,
+     "epa_per_dropback": 0.121,
+     "dropback_success": 0.4483,
+     "cpoe": 6.2576,
+     "epa_per_rush": -0.4612,
+     "rush_success": 0.625,
+     "total_epa": 10.35
+    },
+    {
+     "player": "J.Hill",
+     "team": "BAL",
+     "plays": 57,
+     "dropbacks": 0,
+     "rushes": 57,
+     "epa_per_play": 0.1654,
+     "success": 0.4035,
+     "epa_per_dropback": null,
+     "dropback_success": null,
+     "cpoe": null,
+     "epa_per_rush": 0.1654,
+     "rush_success": 0.4035,
+     "total_epa": 9.43
     },
     {
      "player": "K.Walker",
      "team": "KC",
-     "plays": 182,
+     "plays": 201,
      "dropbacks": 0,
-     "rushes": 182,
-     "epa_per_play": 0.0499,
-     "success": 0.456,
+     "rushes": 201,
+     "epa_per_play": 0.0434,
+     "success": 0.4577,
      "epa_per_dropback": null,
      "dropback_success": null,
      "cpoe": null,
-     "epa_per_rush": 0.0499,
-     "rush_success": 0.456,
-     "total_epa": 9.09
+     "epa_per_rush": 0.0434,
+     "rush_success": 0.4577,
+     "total_epa": 8.72
+    },
+    {
+     "player": "C.Ward",
+     "team": "TEN",
+     "plays": 513,
+     "dropbacks": 498,
+     "rushes": 15,
+     "epa_per_play": 0.0169,
+     "success": 0.4678,
+     "epa_per_dropback": 0.016,
+     "dropback_success": 0.4639,
+     "cpoe": 1.949,
+     "epa_per_rush": 0.046,
+     "rush_success": 0.6,
+     "total_epa": 8.68
+    },
+    {
+     "player": "J.Brissett",
+     "team": "ARI",
+     "teams": [
+      {
+       "team": "ARI",
+       "plays": 370
+      },
+      {
+       "team": "BAL",
+       "plays": 162
+      }
+     ],
+     "plays": 532,
+     "dropbacks": 506,
+     "rushes": 26,
+     "epa_per_play": 0.0156,
+     "success": 0.4718,
+     "epa_per_dropback": -0.0003,
+     "dropback_success": 0.4565,
+     "cpoe": -0.4514,
+     "epa_per_rush": 0.325,
+     "rush_success": 0.7692,
+     "total_epa": 8.32
     },
     {
      "player": "D.Watson",
@@ -5547,31 +5614,6 @@
      "total_epa": 8.04
     },
     {
-     "player": "J.Brissett",
-     "team": "ARI",
-     "teams": [
-      {
-       "team": "ARI",
-       "plays": 370
-      },
-      {
-       "team": "BAL",
-       "plays": 129
-      }
-     ],
-     "plays": 499,
-     "dropbacks": 474,
-     "rushes": 25,
-     "epa_per_play": 0.0161,
-     "success": 0.4689,
-     "epa_per_dropback": -0.0028,
-     "dropback_success": 0.4515,
-     "cpoe": -0.7333,
-     "epa_per_rush": 0.3736,
-     "rush_success": 0.8,
-     "total_epa": 8.02
-    },
-    {
      "player": "T.Shough",
      "team": "NO",
      "plays": 520,
@@ -5587,34 +5629,49 @@
      "total_epa": 7.87
     },
     {
-     "player": "B.Irving",
-     "team": "TB",
-     "plays": 237,
-     "dropbacks": 0,
-     "rushes": 237,
-     "epa_per_play": 0.0189,
-     "success": 0.4008,
-     "epa_per_dropback": null,
-     "dropback_success": null,
-     "cpoe": null,
-     "epa_per_rush": 0.0189,
-     "rush_success": 0.4008,
-     "total_epa": 4.47
+     "player": "J.Winston",
+     "team": "NYG",
+     "plays": 220,
+     "dropbacks": 201,
+     "rushes": 19,
+     "epa_per_play": 0.0274,
+     "success": 0.45,
+     "epa_per_dropback": -0.0303,
+     "dropback_success": 0.4179,
+     "cpoe": -6.4238,
+     "epa_per_rush": 0.6384,
+     "rush_success": 0.7895,
+     "total_epa": 6.03
     },
     {
      "player": "K.Monangai",
      "team": "CHI",
-     "plays": 89,
+     "plays": 110,
      "dropbacks": 0,
-     "rushes": 89,
-     "epa_per_play": 0.0487,
-     "success": 0.4382,
+     "rushes": 110,
+     "epa_per_play": 0.0425,
+     "success": 0.4636,
      "epa_per_dropback": null,
      "dropback_success": null,
      "cpoe": null,
-     "epa_per_rush": 0.0487,
-     "rush_success": 0.4382,
-     "total_epa": 4.33
+     "epa_per_rush": 0.0425,
+     "rush_success": 0.4636,
+     "total_epa": 4.67
+    },
+    {
+     "player": "J.Croskey-Merritt",
+     "team": "WAS",
+     "plays": 124,
+     "dropbacks": 0,
+     "rushes": 124,
+     "epa_per_play": 0.0285,
+     "success": 0.4274,
+     "epa_per_dropback": null,
+     "dropback_success": null,
+     "cpoe": null,
+     "epa_per_rush": 0.0285,
+     "rush_success": 0.4274,
+     "total_epa": 3.54
     },
     {
      "player": "C.Rodriguez",
@@ -5632,6 +5689,21 @@
      "total_epa": 3.46
     },
     {
+     "player": "B.Irving",
+     "team": "TB",
+     "plays": 254,
+     "dropbacks": 0,
+     "rushes": 254,
+     "epa_per_play": 0.0103,
+     "success": 0.3976,
+     "epa_per_dropback": null,
+     "dropback_success": null,
+     "cpoe": null,
+     "epa_per_rush": 0.0103,
+     "rush_success": 0.3976,
+     "total_epa": 2.61
+    },
+    {
      "player": "S.McGowan",
      "team": "IND",
      "plays": 61,
@@ -5645,21 +5717,6 @@
      "epa_per_rush": 0.039,
      "rush_success": 0.459,
      "total_epa": 2.38
-    },
-    {
-     "player": "J.Coleman",
-     "team": "DEN",
-     "plays": 106,
-     "dropbacks": 0,
-     "rushes": 106,
-     "epa_per_play": 0.0219,
-     "success": 0.4528,
-     "epa_per_dropback": null,
-     "dropback_success": null,
-     "cpoe": null,
-     "epa_per_rush": 0.0219,
-     "rush_success": 0.4528,
-     "total_epa": 2.32
     },
     {
      "player": "J.Hurts",
@@ -5677,74 +5734,19 @@
      "total_epa": 2.23
     },
     {
-     "player": "S.Darnold",
-     "team": "SEA",
-     "plays": 307,
-     "dropbacks": 306,
-     "rushes": 1,
-     "epa_per_play": 0.0071,
-     "success": 0.4593,
-     "epa_per_dropback": 0.0061,
-     "dropback_success": 0.4575,
-     "cpoe": -0.7072,
-     "epa_per_rush": 0.3,
-     "rush_success": 1,
-     "total_epa": 2.18
-    },
-    {
-     "player": "J.Daniels",
-     "team": "WAS",
-     "teams": [
-      {
-       "team": "WAS",
-       "plays": 363
-      },
-      {
-       "team": "TB",
-       "plays": 131
-      }
-     ],
-     "plays": 494,
-     "dropbacks": 483,
-     "rushes": 11,
-     "epa_per_play": 0.0032,
-     "success": 0.4453,
-     "epa_per_dropback": 0.0119,
-     "dropback_success": 0.4493,
-     "cpoe": -0.1078,
-     "epa_per_rush": -0.38,
-     "rush_success": 0.2727,
-     "total_epa": 1.56
-    },
-    {
-     "player": "C.Ward",
-     "team": "TEN",
-     "plays": 464,
-     "dropbacks": 451,
-     "rushes": 13,
-     "epa_per_play": 0.0028,
-     "success": 0.4591,
-     "epa_per_dropback": 0.0031,
-     "dropback_success": 0.4568,
-     "cpoe": 1.7014,
-     "epa_per_rush": -0.0085,
-     "rush_success": 0.5385,
-     "total_epa": 1.28
-    },
-    {
      "player": "R.White",
      "team": "WAS",
-     "plays": 72,
+     "plays": 77,
      "dropbacks": 0,
-     "rushes": 72,
-     "epa_per_play": -0.0061,
-     "success": 0.4306,
+     "rushes": 77,
+     "epa_per_play": 0,
+     "success": 0.4416,
      "epa_per_dropback": null,
      "dropback_success": null,
      "cpoe": null,
-     "epa_per_rush": -0.0061,
-     "rush_success": 0.4306,
-     "total_epa": -0.44
+     "epa_per_rush": 0,
+     "rush_success": 0.4416,
+     "total_epa": 0
     },
     {
      "player": "K.Gainwell",
@@ -5764,72 +5766,72 @@
     {
      "player": "E.Johnson",
      "team": "KC",
-     "plays": 92,
+     "plays": 93,
      "dropbacks": 0,
-     "rushes": 92,
-     "epa_per_play": -0.0098,
-     "success": 0.4674,
+     "rushes": 93,
+     "epa_per_play": -0.0102,
+     "success": 0.4624,
      "epa_per_dropback": null,
      "dropback_success": null,
      "cpoe": null,
-     "epa_per_rush": -0.0098,
-     "rush_success": 0.4674,
-     "total_epa": -0.9
+     "epa_per_rush": -0.0102,
+     "rush_success": 0.4624,
+     "total_epa": -0.95
+    },
+    {
+     "player": "J.Daniels",
+     "team": "WAS",
+     "teams": [
+      {
+       "team": "WAS",
+       "plays": 391
+      },
+      {
+       "team": "TB",
+       "plays": 131
+      }
+     ],
+     "plays": 522,
+     "dropbacks": 509,
+     "rushes": 13,
+     "epa_per_play": -0.003,
+     "success": 0.4406,
+     "epa_per_dropback": 0.0007,
+     "dropback_success": 0.442,
+     "cpoe": -0.2075,
+     "epa_per_rush": -0.1485,
+     "rush_success": 0.3846,
+     "total_epa": -1.56
+    },
+    {
+     "player": "J.Coleman",
+     "team": "DEN",
+     "plays": 120,
+     "dropbacks": 0,
+     "rushes": 120,
+     "epa_per_play": -0.0151,
+     "success": 0.425,
+     "epa_per_dropback": null,
+     "dropback_success": null,
+     "cpoe": null,
+     "epa_per_rush": -0.0151,
+     "rush_success": 0.425,
+     "total_epa": -1.81
     },
     {
      "player": "Bi.Robinson",
      "team": "ATL",
-     "plays": 232,
+     "plays": 240,
      "dropbacks": 0,
-     "rushes": 232,
-     "epa_per_play": -0.0086,
-     "success": 0.4267,
+     "rushes": 240,
+     "epa_per_play": -0.0116,
+     "success": 0.425,
      "epa_per_dropback": null,
      "dropback_success": null,
      "cpoe": null,
-     "epa_per_rush": -0.0086,
-     "rush_success": 0.4267,
-     "total_epa": -1.99
-    },
-    {
-     "player": "Z.Charbonnet",
-     "team": "SEA",
-     "plays": 82,
-     "dropbacks": 0,
-     "rushes": 82,
-     "epa_per_play": -0.0268,
-     "success": 0.4512,
-     "epa_per_dropback": null,
-     "dropback_success": null,
-     "cpoe": null,
-     "epa_per_rush": -0.0268,
-     "rush_success": 0.4512,
-     "total_epa": -2.2
-    },
-    {
-     "player": "A.Estime",
-     "team": "NO",
-     "teams": [
-      {
-       "team": "NO",
-       "plays": 47
-      },
-      {
-       "team": "CLE",
-       "plays": 10
-      }
-     ],
-     "plays": 57,
-     "dropbacks": 0,
-     "rushes": 57,
-     "epa_per_play": -0.0404,
-     "success": 0.4211,
-     "epa_per_dropback": null,
-     "dropback_success": null,
-     "cpoe": null,
-     "epa_per_rush": -0.0404,
-     "rush_success": 0.4211,
-     "total_epa": -2.3
+     "epa_per_rush": -0.0116,
+     "rush_success": 0.425,
+     "total_epa": -2.78
     },
     {
      "player": "T.Allgeier",
@@ -5862,49 +5864,74 @@
      "total_epa": -2.97
     },
     {
-     "player": "S.Perine",
-     "team": "CIN",
-     "plays": 79,
+     "player": "K.Black",
+     "team": "SF",
+     "plays": 102,
      "dropbacks": 0,
-     "rushes": 79,
-     "epa_per_play": -0.0391,
-     "success": 0.4177,
+     "rushes": 102,
+     "epa_per_play": -0.0296,
+     "success": 0.4412,
      "epa_per_dropback": null,
      "dropback_success": null,
      "cpoe": null,
-     "epa_per_rush": -0.0391,
-     "rush_success": 0.4177,
-     "total_epa": -3.09
+     "epa_per_rush": -0.0296,
+     "rush_success": 0.4412,
+     "total_epa": -3.02
     },
     {
-     "player": "J.Croskey-Merritt",
-     "team": "WAS",
-     "plays": 107,
+     "player": "Z.Charbonnet",
+     "team": "SEA",
+     "plays": 100,
      "dropbacks": 0,
-     "rushes": 107,
-     "epa_per_play": -0.0338,
-     "success": 0.3832,
+     "rushes": 100,
+     "epa_per_play": -0.0306,
+     "success": 0.46,
      "epa_per_dropback": null,
      "dropback_success": null,
      "cpoe": null,
-     "epa_per_rush": -0.0338,
-     "rush_success": 0.3832,
-     "total_epa": -3.62
+     "epa_per_rush": -0.0306,
+     "rush_success": 0.46,
+     "total_epa": -3.06
     },
     {
-     "player": "B.Allen",
-     "team": "NYJ",
-     "plays": 160,
+     "player": "A.Estime",
+     "team": "NO",
+     "teams": [
+      {
+       "team": "NO",
+       "plays": 51
+      },
+      {
+       "team": "CLE",
+       "plays": 10
+      }
+     ],
+     "plays": 61,
      "dropbacks": 0,
-     "rushes": 160,
-     "epa_per_play": -0.0231,
-     "success": 0.5,
+     "rushes": 61,
+     "epa_per_play": -0.0567,
+     "success": 0.4098,
      "epa_per_dropback": null,
      "dropback_success": null,
      "cpoe": null,
-     "epa_per_rush": -0.0231,
-     "rush_success": 0.5,
-     "total_epa": -3.7
+     "epa_per_rush": -0.0567,
+     "rush_success": 0.4098,
+     "total_epa": -3.46
+    },
+    {
+     "player": "S.Vaki",
+     "team": "DET",
+     "plays": 59,
+     "dropbacks": 0,
+     "rushes": 59,
+     "epa_per_play": -0.0641,
+     "success": 0.4068,
+     "epa_per_dropback": null,
+     "dropback_success": null,
+     "cpoe": null,
+     "epa_per_rush": -0.0641,
+     "rush_success": 0.4068,
+     "total_epa": -3.78
     },
     {
      "player": "T.DeVito",
@@ -5937,34 +5964,19 @@
      "total_epa": -3.9
     },
     {
-     "player": "K.Williams",
-     "team": "LA",
-     "plays": 160,
+     "player": "S.Perine",
+     "team": "CIN",
+     "plays": 85,
      "dropbacks": 0,
-     "rushes": 160,
-     "epa_per_play": -0.0287,
-     "success": 0.45,
+     "rushes": 85,
+     "epa_per_play": -0.0536,
+     "success": 0.3882,
      "epa_per_dropback": null,
      "dropback_success": null,
      "cpoe": null,
-     "epa_per_rush": -0.0287,
-     "rush_success": 0.45,
-     "total_epa": -4.6
-    },
-    {
-     "player": "S.Barkley",
-     "team": "PHI",
-     "plays": 109,
-     "dropbacks": 0,
-     "rushes": 109,
-     "epa_per_play": -0.0447,
-     "success": 0.367,
-     "epa_per_dropback": null,
-     "dropback_success": null,
-     "cpoe": null,
-     "epa_per_rush": -0.0447,
-     "rush_success": 0.367,
-     "total_epa": -4.87
+     "epa_per_rush": -0.0536,
+     "rush_success": 0.3882,
+     "total_epa": -4.56
     },
     {
      "player": "R.Dowdle",
@@ -5997,34 +6009,49 @@
      "total_epa": -5.09
     },
     {
-     "player": "J.Milton",
-     "team": "PHI",
-     "plays": 155,
-     "dropbacks": 144,
-     "rushes": 11,
-     "epa_per_play": -0.0354,
-     "success": 0.3806,
-     "epa_per_dropback": -0.0151,
-     "dropback_success": 0.3889,
-     "cpoe": -5.4427,
-     "epa_per_rush": -0.3018,
-     "rush_success": 0.2727,
-     "total_epa": -5.49
-    },
-    {
-     "player": "K.Black",
-     "team": "SF",
-     "plays": 96,
+     "player": "K.Williams",
+     "team": "LA",
+     "plays": 166,
      "dropbacks": 0,
-     "rushes": 96,
-     "epa_per_play": -0.0598,
-     "success": 0.4375,
+     "rushes": 166,
+     "epa_per_play": -0.0328,
+     "success": 0.4398,
      "epa_per_dropback": null,
      "dropback_success": null,
      "cpoe": null,
-     "epa_per_rush": -0.0598,
-     "rush_success": 0.4375,
-     "total_epa": -5.74
+     "epa_per_rush": -0.0328,
+     "rush_success": 0.4398,
+     "total_epa": -5.45
+    },
+    {
+     "player": "B.Allen",
+     "team": "NYJ",
+     "plays": 177,
+     "dropbacks": 0,
+     "rushes": 177,
+     "epa_per_play": -0.0325,
+     "success": 0.4859,
+     "epa_per_dropback": null,
+     "dropback_success": null,
+     "cpoe": null,
+     "epa_per_rush": -0.0325,
+     "rush_success": 0.4859,
+     "total_epa": -5.75
+    },
+    {
+     "player": "S.Barkley",
+     "team": "PHI",
+     "plays": 119,
+     "dropbacks": 0,
+     "rushes": 119,
+     "epa_per_play": -0.0516,
+     "success": 0.3613,
+     "epa_per_dropback": null,
+     "dropback_success": null,
+     "cpoe": null,
+     "epa_per_rush": -0.0516,
+     "rush_success": 0.3613,
+     "total_epa": -6.14
     },
     {
      "player": "J.Warren",
@@ -6057,34 +6084,33 @@
      "total_epa": -7.07
     },
     {
-     "player": "J.Jacobs",
-     "team": "GB",
-     "plays": 54,
+     "player": "J.Williams",
+     "team": "DAL",
+     "teams": [
+      {
+       "team": "DAL",
+       "plays": 238
+      },
+      {
+       "team": "DET",
+       "plays": 4
+      },
+      {
+       "team": "GB",
+       "plays": 1
+      }
+     ],
+     "plays": 243,
      "dropbacks": 0,
-     "rushes": 54,
-     "epa_per_play": -0.1381,
-     "success": 0.3148,
+     "rushes": 243,
+     "epa_per_play": -0.032,
+     "success": 0.4362,
      "epa_per_dropback": null,
      "dropback_success": null,
      "cpoe": null,
-     "epa_per_rush": -0.1381,
-     "rush_success": 0.3148,
-     "total_epa": -7.46
-    },
-    {
-     "player": "F.Mendoza",
-     "team": "LV",
-     "plays": 124,
-     "dropbacks": 120,
-     "rushes": 4,
-     "epa_per_play": -0.0698,
-     "success": 0.3629,
-     "epa_per_dropback": -0.0907,
-     "dropback_success": 0.35,
-     "cpoe": -6.4291,
-     "epa_per_rush": 0.5575,
-     "rush_success": 0.75,
-     "total_epa": -8.65
+     "epa_per_rush": -0.032,
+     "rush_success": 0.4362,
+     "total_epa": -7.77
     },
     {
      "player": "K.Murray",
@@ -6100,50 +6126,6 @@
      "epa_per_rush": 0.5825,
      "rush_success": 1,
      "total_epa": -8.73
-    },
-    {
-     "player": "J.Taylor",
-     "team": "IND",
-     "plays": 210,
-     "dropbacks": 0,
-     "rushes": 210,
-     "epa_per_play": -0.042,
-     "success": 0.4048,
-     "epa_per_dropback": null,
-     "dropback_success": null,
-     "cpoe": null,
-     "epa_per_rush": -0.042,
-     "rush_success": 0.4048,
-     "total_epa": -8.83
-    },
-    {
-     "player": "J.Williams",
-     "team": "DAL",
-     "teams": [
-      {
-       "team": "DAL",
-       "plays": 238
-      },
-      {
-       "team": "DET",
-       "plays": 3
-      },
-      {
-       "team": "GB",
-       "plays": 1
-      }
-     ],
-     "plays": 242,
-     "dropbacks": 0,
-     "rushes": 242,
-     "epa_per_play": -0.0365,
-     "success": 0.4339,
-     "epa_per_dropback": null,
-     "dropback_success": null,
-     "cpoe": null,
-     "epa_per_rush": -0.0365,
-     "rush_success": 0.4339,
-     "total_epa": -8.83
     },
     {
      "player": "C.Kiner",
@@ -6163,47 +6145,77 @@
     {
      "player": "E.Wilson",
      "team": "SEA",
-     "plays": 129,
+     "plays": 139,
      "dropbacks": 0,
-     "rushes": 129,
-     "epa_per_play": -0.0709,
-     "success": 0.3876,
+     "rushes": 139,
+     "epa_per_play": -0.066,
+     "success": 0.3813,
      "epa_per_dropback": null,
      "dropback_success": null,
      "cpoe": null,
-     "epa_per_rush": -0.0709,
-     "rush_success": 0.3876,
-     "total_epa": -9.14
+     "epa_per_rush": -0.066,
+     "rush_success": 0.3813,
+     "total_epa": -9.18
+    },
+    {
+     "player": "B.Mayfield",
+     "team": "TB",
+     "plays": 376,
+     "dropbacks": 370,
+     "rushes": 6,
+     "epa_per_play": -0.0254,
+     "success": 0.4495,
+     "epa_per_dropback": -0.0261,
+     "dropback_success": 0.4486,
+     "cpoe": 1.3725,
+     "epa_per_rush": 0.02,
+     "rush_success": 0.5,
+     "total_epa": -9.54
     },
     {
      "player": "T.Pollard",
      "team": "TEN",
-     "plays": 224,
+     "plays": 242,
      "dropbacks": 0,
-     "rushes": 224,
-     "epa_per_play": -0.043,
-     "success": 0.4598,
+     "rushes": 242,
+     "epa_per_play": -0.0395,
+     "success": 0.4669,
      "epa_per_dropback": null,
      "dropback_success": null,
      "cpoe": null,
-     "epa_per_rush": -0.043,
-     "rush_success": 0.4598,
-     "total_epa": -9.63
+     "epa_per_rush": -0.0395,
+     "rush_success": 0.4669,
+     "total_epa": -9.55
+    },
+    {
+     "player": "D.Singletary",
+     "team": "NYG",
+     "plays": 64,
+     "dropbacks": 0,
+     "rushes": 64,
+     "epa_per_play": -0.1611,
+     "success": 0.3438,
+     "epa_per_dropback": null,
+     "dropback_success": null,
+     "cpoe": null,
+     "epa_per_rush": -0.1611,
+     "rush_success": 0.3438,
+     "total_epa": -10.31
     },
     {
      "player": "T.McKee",
      "team": "PHI",
-     "plays": 136,
-     "dropbacks": 135,
+     "plays": 145,
+     "dropbacks": 144,
      "rushes": 1,
-     "epa_per_play": -0.0716,
-     "success": 0.4044,
-     "epa_per_dropback": -0.0853,
-     "dropback_success": 0.4,
-     "cpoe": -2.4073,
+     "epa_per_play": -0.0715,
+     "success": 0.4276,
+     "epa_per_dropback": -0.0843,
+     "dropback_success": 0.4236,
+     "cpoe": -0.9573,
      "epa_per_rush": 1.77,
      "rush_success": 1,
-     "total_epa": -9.74
+     "total_epa": -10.37
     },
     {
      "player": "M.Washington",
@@ -6211,69 +6223,54 @@
      "teams": [
       {
        "team": "LV",
-       "plays": 99
+       "plays": 107
       },
       {
        "team": "MIA",
        "plays": 12
       }
      ],
-     "plays": 111,
+     "plays": 119,
      "dropbacks": 1,
-     "rushes": 110,
-     "epa_per_play": -0.0884,
-     "success": 0.3333,
+     "rushes": 118,
+     "epa_per_play": -0.0882,
+     "success": 0.3277,
      "epa_per_dropback": 3.04,
      "dropback_success": 1,
      "cpoe": 68.7,
-     "epa_per_rush": -0.1168,
-     "rush_success": 0.3273,
-     "total_epa": -9.81
-    },
-    {
-     "player": "D.Singletary",
-     "team": "NYG",
-     "plays": 60,
-     "dropbacks": 0,
-     "rushes": 60,
-     "epa_per_play": -0.1657,
-     "success": 0.3333,
-     "epa_per_dropback": null,
-     "dropback_success": null,
-     "cpoe": null,
-     "epa_per_rush": -0.1657,
-     "rush_success": 0.3333,
-     "total_epa": -9.94
+     "epa_per_rush": -0.1147,
+     "rush_success": 0.322,
+     "total_epa": -10.49
     },
     {
      "player": "B.Hall",
      "team": "NYJ",
-     "plays": 111,
+     "plays": 122,
      "dropbacks": 0,
-     "rushes": 111,
-     "epa_per_play": -0.0963,
-     "success": 0.3874,
+     "rushes": 122,
+     "epa_per_play": -0.0866,
+     "success": 0.3934,
      "epa_per_dropback": null,
      "dropback_success": null,
      "cpoe": null,
-     "epa_per_rush": -0.0963,
-     "rush_success": 0.3874,
-     "total_epa": -10.69
+     "epa_per_rush": -0.0866,
+     "rush_success": 0.3934,
+     "total_epa": -10.56
     },
     {
-     "player": "D.Henry",
-     "team": "BAL",
-     "plays": 222,
-     "dropbacks": 1,
-     "rushes": 221,
-     "epa_per_play": -0.0493,
-     "success": 0.4369,
-     "epa_per_dropback": -0.93,
-     "dropback_success": 0,
-     "cpoe": 16.3,
-     "epa_per_rush": -0.0453,
-     "rush_success": 0.4389,
-     "total_epa": -10.94
+     "player": "J.Taylor",
+     "team": "IND",
+     "plays": 241,
+     "dropbacks": 0,
+     "rushes": 241,
+     "epa_per_play": -0.0456,
+     "success": 0.4066,
+     "epa_per_dropback": null,
+     "dropback_success": null,
+     "cpoe": null,
+     "epa_per_rush": -0.0456,
+     "rush_success": 0.4066,
+     "total_epa": -10.99
     },
     {
      "player": "B.Tuten",
@@ -6291,31 +6288,6 @@
      "total_epa": -11.09
     },
     {
-     "player": "T.Etienne",
-     "team": "NO",
-     "teams": [
-      {
-       "team": "NO",
-       "plays": 84
-      },
-      {
-       "team": "CAR",
-       "plays": 23
-      }
-     ],
-     "plays": 107,
-     "dropbacks": 0,
-     "rushes": 107,
-     "epa_per_play": -0.1057,
-     "success": 0.3645,
-     "epa_per_dropback": null,
-     "dropback_success": null,
-     "cpoe": null,
-     "epa_per_rush": -0.1057,
-     "rush_success": 0.3645,
-     "total_epa": -11.31
-    },
-    {
      "player": "A.Jones",
      "team": "MIN",
      "plays": 168,
@@ -6331,21 +6303,6 @@
      "total_epa": -11.77
     },
     {
-     "player": "K.Mitchell",
-     "team": "LAC",
-     "plays": 54,
-     "dropbacks": 0,
-     "rushes": 54,
-     "epa_per_play": -0.2181,
-     "success": 0.3519,
-     "epa_per_dropback": null,
-     "dropback_success": null,
-     "cpoe": null,
-     "epa_per_rush": -0.2181,
-     "rush_success": 0.3519,
-     "total_epa": -11.78
-    },
-    {
      "player": "D.Swift",
      "team": "CHI",
      "plays": 194,
@@ -6359,6 +6316,31 @@
      "epa_per_rush": -0.0618,
      "rush_success": 0.3814,
      "total_epa": -11.98
+    },
+    {
+     "player": "T.Etienne",
+     "team": "NO",
+     "teams": [
+      {
+       "team": "NO",
+       "plays": 94
+      },
+      {
+       "team": "CAR",
+       "plays": 23
+      }
+     ],
+     "plays": 117,
+     "dropbacks": 0,
+     "rushes": 117,
+     "epa_per_play": -0.1049,
+     "success": 0.3504,
+     "epa_per_dropback": null,
+     "dropback_success": null,
+     "cpoe": null,
+     "epa_per_rush": -0.1049,
+     "rush_success": 0.3504,
+     "total_epa": -12.27
     },
     {
      "player": "J.Mason",
@@ -6391,6 +6373,21 @@
      "total_epa": -12.47
     },
     {
+     "player": "F.Mendoza",
+     "team": "LV",
+     "plays": 167,
+     "dropbacks": 162,
+     "rushes": 5,
+     "epa_per_play": -0.0762,
+     "success": 0.3533,
+     "epa_per_dropback": -0.0956,
+     "dropback_success": 0.3395,
+     "cpoe": -9.5974,
+     "epa_per_rush": 0.554,
+     "rush_success": 0.8,
+     "total_epa": -12.72
+    },
+    {
      "player": "A.Rodgers",
      "team": "PIT",
      "plays": 424,
@@ -6419,21 +6416,6 @@
      "epa_per_rush": -0.2075,
      "rush_success": 0.375,
      "total_epa": -13.28
-    },
-    {
-     "player": "W.Marks",
-     "team": "HOU",
-     "plays": 130,
-     "dropbacks": 0,
-     "rushes": 130,
-     "epa_per_play": -0.1062,
-     "success": 0.3615,
-     "epa_per_dropback": null,
-     "dropback_success": null,
-     "cpoe": null,
-     "epa_per_rush": -0.1062,
-     "rush_success": 0.3615,
-     "total_epa": -13.8
     },
     {
      "player": "J.Price",
@@ -6466,19 +6448,34 @@
      "total_epa": -14.02
     },
     {
+     "player": "D.Henry",
+     "team": "BAL",
+     "plays": 237,
+     "dropbacks": 1,
+     "rushes": 236,
+     "epa_per_play": -0.0595,
+     "success": 0.4262,
+     "epa_per_dropback": -0.93,
+     "dropback_success": 0,
+     "cpoe": 16.3,
+     "epa_per_rush": -0.0558,
+     "rush_success": 0.428,
+     "total_epa": -14.11
+    },
+    {
      "player": "C.Brown",
      "team": "CIN",
-     "plays": 137,
+     "plays": 154,
      "dropbacks": 0,
-     "rushes": 137,
-     "epa_per_play": -0.1026,
-     "success": 0.365,
+     "rushes": 154,
+     "epa_per_play": -0.0932,
+     "success": 0.3701,
      "epa_per_dropback": null,
      "dropback_success": null,
      "cpoe": null,
-     "epa_per_rush": -0.1026,
-     "rush_success": 0.365,
-     "total_epa": -14.05
+     "epa_per_rush": -0.0932,
+     "rush_success": 0.3701,
+     "total_epa": -14.36
     },
     {
      "player": "K.Miller",
@@ -6506,6 +6503,21 @@
      "total_epa": -14.72
     },
     {
+     "player": "W.Marks",
+     "team": "HOU",
+     "plays": 143,
+     "dropbacks": 0,
+     "rushes": 143,
+     "epa_per_play": -0.1121,
+     "success": 0.3636,
+     "epa_per_dropback": null,
+     "dropback_success": null,
+     "cpoe": null,
+     "epa_per_rush": -0.1121,
+     "rush_success": 0.3636,
+     "total_epa": -16.03
+    },
+    {
      "player": "J.Dobbins",
      "team": "DEN",
      "plays": 106,
@@ -6519,6 +6531,21 @@
      "epa_per_rush": -0.1587,
      "rush_success": 0.2925,
      "total_epa": -16.82
+    },
+    {
+     "player": "C.Skattebo",
+     "team": "NYG",
+     "plays": 160,
+     "dropbacks": 0,
+     "rushes": 160,
+     "epa_per_play": -0.113,
+     "success": 0.4063,
+     "epa_per_dropback": null,
+     "dropback_success": null,
+     "cpoe": null,
+     "epa_per_rush": -0.113,
+     "rush_success": 0.4063,
+     "total_epa": -18.08
     },
     {
      "player": "D.Montgomery",
@@ -6538,47 +6565,47 @@
     {
      "player": "O.Hampton",
      "team": "LAC",
-     "plays": 182,
+     "plays": 198,
      "dropbacks": 0,
-     "rushes": 182,
-     "epa_per_play": -0.1014,
-     "success": 0.4286,
+     "rushes": 198,
+     "epa_per_play": -0.0945,
+     "success": 0.4242,
      "epa_per_dropback": null,
      "dropback_success": null,
      "cpoe": null,
-     "epa_per_rush": -0.1014,
-     "rush_success": 0.4286,
-     "total_epa": -18.46
+     "epa_per_rush": -0.0945,
+     "rush_success": 0.4242,
+     "total_epa": -18.72
     },
     {
-     "player": "C.Skattebo",
-     "team": "NYG",
-     "plays": 149,
-     "dropbacks": 0,
-     "rushes": 149,
-     "epa_per_play": -0.1272,
-     "success": 0.3893,
-     "epa_per_dropback": null,
-     "dropback_success": null,
-     "cpoe": null,
-     "epa_per_rush": -0.1272,
-     "rush_success": 0.3893,
-     "total_epa": -18.95
+     "player": "J.Milton",
+     "team": "PHI",
+     "plays": 179,
+     "dropbacks": 168,
+     "rushes": 11,
+     "epa_per_play": -0.1051,
+     "success": 0.3575,
+     "epa_per_dropback": -0.0922,
+     "dropback_success": 0.3631,
+     "cpoe": -6.7984,
+     "epa_per_rush": -0.3018,
+     "rush_success": 0.2727,
+     "total_epa": -18.81
     },
     {
-     "player": "B.Mayfield",
-     "team": "TB",
-     "plays": 321,
-     "dropbacks": 315,
-     "rushes": 6,
-     "epa_per_play": -0.0675,
-     "success": 0.4299,
-     "epa_per_dropback": -0.0692,
-     "dropback_success": 0.4286,
-     "cpoe": -0.6122,
-     "epa_per_rush": 0.02,
-     "rush_success": 0.5,
-     "total_epa": -21.68
+     "player": "J.Herbert",
+     "team": "LAC",
+     "plays": 456,
+     "dropbacks": 442,
+     "rushes": 14,
+     "epa_per_play": -0.0514,
+     "success": 0.4145,
+     "epa_per_dropback": -0.0609,
+     "dropback_success": 0.4095,
+     "cpoe": -2.2921,
+     "epa_per_rush": 0.2471,
+     "rush_success": 0.5714,
+     "total_epa": -23.45
     },
     {
      "player": "Q.Judkins",
@@ -6598,47 +6625,32 @@
     {
      "player": "K.McCord",
      "team": "MIA",
-     "plays": 164,
-     "dropbacks": 161,
-     "rushes": 3,
-     "epa_per_play": -0.167,
-     "success": 0.3598,
-     "epa_per_dropback": -0.1914,
-     "dropback_success": 0.3478,
-     "cpoe": -9.4244,
-     "epa_per_rush": 1.14,
-     "rush_success": 1,
-     "total_epa": -27.39
+     "plays": 213,
+     "dropbacks": 207,
+     "rushes": 6,
+     "epa_per_play": -0.1227,
+     "success": 0.3756,
+     "epa_per_dropback": -0.139,
+     "dropback_success": 0.3623,
+     "cpoe": -8.3271,
+     "epa_per_rush": 0.44,
+     "rush_success": 0.8333,
+     "total_epa": -26.14
     },
     {
      "player": "A.Jeanty",
      "team": "LV",
-     "plays": 150,
-     "dropbacks": 0,
-     "rushes": 150,
-     "epa_per_play": -0.1913,
-     "success": 0.3533,
-     "epa_per_dropback": null,
-     "dropback_success": null,
-     "cpoe": null,
-     "epa_per_rush": -0.1913,
-     "rush_success": 0.3533,
-     "total_epa": -28.69
-    },
-    {
-     "player": "J.Herbert",
-     "team": "LAC",
-     "plays": 419,
-     "dropbacks": 406,
-     "rushes": 13,
-     "epa_per_play": -0.0997,
-     "success": 0.401,
-     "epa_per_dropback": -0.1085,
-     "dropback_success": 0.3966,
-     "cpoe": -3.3669,
-     "epa_per_rush": 0.1754,
-     "rush_success": 0.5385,
-     "total_epa": -41.78
+     "plays": 168,
+     "dropbacks": 2,
+     "rushes": 166,
+     "epa_per_play": -0.2003,
+     "success": 0.3512,
+     "epa_per_dropback": -0.135,
+     "dropback_success": 0.5,
+     "cpoe": 14.1,
+     "epa_per_rush": -0.2011,
+     "rush_success": 0.3494,
+     "total_epa": -33.65
     },
     {
      "player": "D.Jones",
@@ -6676,32 +6688,32 @@
    {
     "player": "B.Purdy",
     "team": "SF",
-    "plays": 1830,
-    "dropbacks": 1773,
-    "rushes": 57,
-    "epa_per_play": 0.2729,
-    "success": 0.553,
-    "epa_per_dropback": 0.2681,
-    "dropback_success": 0.5465,
-    "cpoe": 5.0797,
-    "epa_per_rush": 0.4221,
-    "rush_success": 0.7544,
-    "total_epa": 499.42
+    "plays": 1867,
+    "dropbacks": 1807,
+    "rushes": 60,
+    "epa_per_play": 0.2714,
+    "success": 0.5528,
+    "epa_per_dropback": 0.2668,
+    "dropback_success": 0.5457,
+    "cpoe": 5.0812,
+    "epa_per_rush": 0.41,
+    "rush_success": 0.7667,
+    "total_epa": 506.78
    },
    {
     "player": "J.Goff",
     "team": "DET",
-    "plays": 2381,
-    "dropbacks": 2350,
-    "rushes": 31,
-    "epa_per_play": 0.1781,
-    "success": 0.5086,
-    "epa_per_dropback": 0.1835,
-    "dropback_success": 0.5077,
-    "cpoe": 2.4532,
-    "epa_per_rush": -0.2319,
-    "rush_success": 0.5806,
-    "total_epa": 424.06
+    "plays": 2421,
+    "dropbacks": 2387,
+    "rushes": 34,
+    "epa_per_play": 0.1791,
+    "success": 0.5097,
+    "epa_per_dropback": 0.1843,
+    "dropback_success": 0.5082,
+    "cpoe": 2.4854,
+    "epa_per_rush": -0.1859,
+    "rush_success": 0.6176,
+    "total_epa": 433.62
    },
    {
     "player": "D.Prescott",
@@ -6750,17 +6762,17 @@
    {
     "player": "P.Mahomes",
     "team": "KC",
-    "plays": 2508,
-    "dropbacks": 2496,
-    "rushes": 12,
-    "epa_per_play": 0.1492,
-    "success": 0.4996,
-    "epa_per_dropback": 0.1494,
-    "dropback_success": 0.5,
-    "cpoe": 1.8313,
-    "epa_per_rush": 0.1025,
-    "rush_success": 0.4167,
-    "total_epa": 374.19
+    "plays": 2550,
+    "dropbacks": 2536,
+    "rushes": 14,
+    "epa_per_play": 0.1465,
+    "success": 0.4992,
+    "epa_per_dropback": 0.1465,
+    "dropback_success": 0.4996,
+    "cpoe": 1.8032,
+    "epa_per_rush": 0.1393,
+    "rush_success": 0.4286,
+    "total_epa": 373.55
    },
    {
     "player": "L.Jackson",
@@ -6780,47 +6792,47 @@
    {
     "player": "M.Stafford",
     "team": "LA",
-    "plays": 2323,
-    "dropbacks": 2300,
-    "rushes": 23,
-    "epa_per_play": 0.1376,
-    "success": 0.5011,
-    "epa_per_dropback": 0.1454,
-    "dropback_success": 0.5017,
-    "cpoe": -0.2631,
-    "epa_per_rush": -0.6413,
-    "rush_success": 0.4348,
-    "total_epa": 319.71
+    "plays": 2365,
+    "dropbacks": 2341,
+    "rushes": 24,
+    "epa_per_play": 0.1323,
+    "success": 0.5002,
+    "epa_per_dropback": 0.1404,
+    "dropback_success": 0.5011,
+    "cpoe": -0.3541,
+    "epa_per_rush": -0.6583,
+    "rush_success": 0.4167,
+    "total_epa": 312.82
    },
    {
     "player": "J.Burrow",
     "team": "CIN",
-    "plays": 2026,
-    "dropbacks": 1996,
-    "rushes": 30,
-    "epa_per_play": 0.1519,
-    "success": 0.5197,
-    "epa_per_dropback": 0.1512,
-    "dropback_success": 0.518,
-    "cpoe": 5.5725,
-    "epa_per_rush": 0.1967,
-    "rush_success": 0.6333,
-    "total_epa": 307.65
+    "plays": 2073,
+    "dropbacks": 2041,
+    "rushes": 32,
+    "epa_per_play": 0.1506,
+    "success": 0.521,
+    "epa_per_dropback": 0.1498,
+    "dropback_success": 0.5194,
+    "cpoe": 5.541,
+    "epa_per_rush": 0.2019,
+    "rush_success": 0.625,
+    "total_epa": 312.12
    },
    {
     "player": "B.Mayfield",
     "team": "TB",
-    "plays": 2372,
-    "dropbacks": 2340,
+    "plays": 2427,
+    "dropbacks": 2395,
     "rushes": 32,
-    "epa_per_play": 0.1056,
-    "success": 0.4739,
-    "epa_per_dropback": 0.1091,
-    "dropback_success": 0.4748,
-    "cpoe": 0.4773,
+    "epa_per_play": 0.1082,
+    "success": 0.4759,
+    "epa_per_dropback": 0.1117,
+    "dropback_success": 0.4768,
+    "cpoe": 0.7428,
     "epa_per_rush": -0.1525,
     "rush_success": 0.4063,
-    "total_epa": 250.43
+    "total_epa": 262.57
    },
    {
     "player": "J.Hurts",
@@ -6855,17 +6867,17 @@
    {
     "player": "C.Stroud",
     "team": "HOU",
-    "plays": 2289,
-    "dropbacks": 2248,
+    "plays": 2346,
+    "dropbacks": 2305,
     "rushes": 41,
-    "epa_per_play": 0.0944,
-    "success": 0.464,
-    "epa_per_dropback": 0.0971,
-    "dropback_success": 0.4609,
-    "cpoe": -0.0873,
+    "epa_per_play": 0.093,
+    "success": 0.4621,
+    "epa_per_dropback": 0.0956,
+    "dropback_success": 0.459,
+    "cpoe": -0.0687,
     "epa_per_rush": -0.0517,
     "rush_success": 0.6341,
-    "total_epa": 216.08
+    "total_epa": 218.17
    },
    {
     "player": "T.Lawrence",
@@ -6913,7 +6925,7 @@
     "teams": [
      {
       "team": "SEA",
-      "plays": 859
+      "plays": 879
      },
      {
       "team": "MIN",
@@ -6924,17 +6936,47 @@
       "plays": 63
      }
     ],
-    "plays": 1609,
-    "dropbacks": 1576,
+    "plays": 1629,
+    "dropbacks": 1596,
     "rushes": 33,
-    "epa_per_play": 0.0962,
-    "success": 0.5071,
-    "epa_per_dropback": 0.1083,
-    "dropback_success": 0.5057,
-    "cpoe": 3.3014,
+    "epa_per_play": 0.1048,
+    "success": 0.5089,
+    "epa_per_dropback": 0.117,
+    "dropback_success": 0.5075,
+    "cpoe": 3.4922,
     "epa_per_rush": -0.483,
     "rush_success": 0.5758,
-    "total_epa": 154.74
+    "total_epa": 170.74
+   },
+   {
+    "player": "J.Herbert",
+    "team": "LAC",
+    "plays": 2310,
+    "dropbacks": 2245,
+    "rushes": 65,
+    "epa_per_play": 0.0641,
+    "success": 0.4636,
+    "epa_per_dropback": 0.0651,
+    "dropback_success": 0.4588,
+    "cpoe": 0.4953,
+    "epa_per_rush": 0.0317,
+    "rush_success": 0.6308,
+    "total_epa": 148.17
+   },
+   {
+    "player": "B.Nix",
+    "team": "DEN",
+    "plays": 1956,
+    "dropbacks": 1873,
+    "rushes": 83,
+    "epa_per_play": 0.0725,
+    "success": 0.4433,
+    "epa_per_dropback": 0.0728,
+    "dropback_success": 0.4394,
+    "cpoe": -0.4434,
+    "epa_per_rush": 0.0646,
+    "rush_success": 0.5301,
+    "total_epa": 141.73
    },
    {
     "player": "J.Daniels",
@@ -6942,39 +6984,24 @@
     "teams": [
      {
       "team": "WAS",
-      "plays": 1340
+      "plays": 1368
      },
      {
       "team": "TB",
       "plays": 131
      }
     ],
-    "plays": 1471,
-    "dropbacks": 1376,
-    "rushes": 95,
-    "epa_per_play": 0.0972,
-    "success": 0.4718,
-    "epa_per_dropback": 0.1014,
-    "dropback_success": 0.4717,
-    "cpoe": 1.1294,
-    "epa_per_rush": 0.0363,
-    "rush_success": 0.4737,
-    "total_epa": 143.03
-   },
-   {
-    "player": "B.Nix",
-    "team": "DEN",
-    "plays": 1912,
-    "dropbacks": 1831,
-    "rushes": 81,
-    "epa_per_play": 0.073,
-    "success": 0.4425,
-    "epa_per_dropback": 0.0741,
-    "dropback_success": 0.4391,
-    "cpoe": -0.6069,
-    "epa_per_rush": 0.049,
-    "rush_success": 0.5185,
-    "total_epa": 139.65
+    "plays": 1499,
+    "dropbacks": 1402,
+    "rushes": 97,
+    "epa_per_play": 0.0933,
+    "success": 0.4696,
+    "epa_per_dropback": 0.0957,
+    "dropback_success": 0.4686,
+    "cpoe": 1.0717,
+    "epa_per_rush": 0.0588,
+    "rush_success": 0.4845,
+    "total_epa": 139.91
    },
    {
     "player": "K.Cousins",
@@ -7004,21 +7031,6 @@
     "epa_per_rush": -0.1536,
     "rush_success": 0.5278,
     "total_epa": 130.96
-   },
-   {
-    "player": "J.Herbert",
-    "team": "LAC",
-    "plays": 2273,
-    "dropbacks": 2209,
-    "rushes": 64,
-    "epa_per_play": 0.0571,
-    "success": 0.4619,
-    "epa_per_dropback": 0.0584,
-    "dropback_success": 0.4572,
-    "cpoe": 0.3539,
-    "epa_per_rush": 0.0138,
-    "rush_success": 0.625,
-    "total_epa": 129.84
    },
    {
     "player": "K.Murray",
@@ -7061,6 +7073,31 @@
     "total_epa": 82.56
    },
    {
+    "player": "C.Williams",
+    "team": "CHI",
+    "teams": [
+     {
+      "team": "CHI",
+      "plays": 1840
+     },
+     {
+      "team": "SEA",
+      "plays": 2
+     }
+    ],
+    "plays": 1842,
+    "dropbacks": 1782,
+    "rushes": 60,
+    "epa_per_play": 0.0404,
+    "success": 0.4425,
+    "epa_per_dropback": 0.0595,
+    "dropback_success": 0.4433,
+    "cpoe": -0.8519,
+    "epa_per_rush": -0.5267,
+    "rush_success": 0.4167,
+    "total_epa": 74.42
+   },
+   {
     "player": "D.Carr",
     "team": "NO",
     "plays": 930,
@@ -7074,31 +7111,6 @@
     "epa_per_rush": -0.7583,
     "rush_success": 0.5833,
     "total_epa": 72.51
-   },
-   {
-    "player": "C.Williams",
-    "team": "CHI",
-    "teams": [
-     {
-      "team": "CHI",
-      "plays": 1808
-     },
-     {
-      "team": "SEA",
-      "plays": 2
-     }
-    ],
-    "plays": 1810,
-    "dropbacks": 1751,
-    "rushes": 59,
-    "epa_per_play": 0.039,
-    "success": 0.442,
-    "epa_per_dropback": 0.0586,
-    "dropback_success": 0.4432,
-    "cpoe": -0.7144,
-    "epa_per_rush": -0.5427,
-    "rush_success": 0.4068,
-    "total_epa": 70.62
    },
    {
     "player": "M.Mariota",
@@ -7139,20 +7151,20 @@
      },
      {
       "team": "NYJ",
-      "plays": 403
+      "plays": 448
      }
     ],
-    "plays": 2273,
-    "dropbacks": 2228,
-    "rushes": 45,
-    "epa_per_play": 0.0219,
-    "success": 0.4699,
-    "epa_per_dropback": 0.0356,
-    "dropback_success": 0.4717,
-    "cpoe": 3.3593,
-    "epa_per_rush": -0.6553,
-    "rush_success": 0.3778,
-    "total_epa": 49.8
+    "plays": 2318,
+    "dropbacks": 2272,
+    "rushes": 46,
+    "epa_per_play": 0.0201,
+    "success": 0.4681,
+    "epa_per_dropback": 0.0333,
+    "dropback_success": 0.4696,
+    "cpoe": 3.0527,
+    "epa_per_rush": -0.6343,
+    "rush_success": 0.3913,
+    "total_epa": 46.59
    },
    {
     "player": "M.Willis",
@@ -7249,31 +7261,6 @@
     "total_epa": 28.49
    },
    {
-    "player": "D.Henry",
-    "team": "BAL",
-    "teams": [
-     {
-      "team": "BAL",
-      "plays": 866
-     },
-     {
-      "team": "TEN",
-      "plays": 290
-     }
-    ],
-    "plays": 1156,
-    "dropbacks": 5,
-    "rushes": 1151,
-    "epa_per_play": 0.0225,
-    "success": 0.423,
-    "epa_per_dropback": 0.626,
-    "dropback_success": 0.4,
-    "cpoe": 9.14,
-    "epa_per_rush": 0.0198,
-    "rush_success": 0.4231,
-    "total_epa": 25.96
-   },
-   {
     "player": "M.Penix",
     "team": "ATL",
     "plays": 767,
@@ -7289,19 +7276,44 @@
     "total_epa": 25.95
    },
    {
+    "player": "D.Henry",
+    "team": "BAL",
+    "teams": [
+     {
+      "team": "BAL",
+      "plays": 881
+     },
+     {
+      "team": "TEN",
+      "plays": 290
+     }
+    ],
+    "plays": 1171,
+    "dropbacks": 5,
+    "rushes": 1166,
+    "epa_per_play": 0.0195,
+    "success": 0.421,
+    "epa_per_dropback": 0.626,
+    "dropback_success": 0.4,
+    "cpoe": 9.14,
+    "epa_per_rush": 0.0169,
+    "rush_success": 0.4211,
+    "total_epa": 22.79
+   },
+   {
     "player": "B.Corum",
     "team": "LA",
-    "plays": 366,
+    "plays": 377,
     "dropbacks": 0,
-    "rushes": 366,
-    "epa_per_play": 0.0551,
-    "success": 0.4863,
+    "rushes": 377,
+    "epa_per_play": 0.0592,
+    "success": 0.4854,
     "epa_per_dropback": null,
     "dropback_success": null,
     "cpoe": null,
-    "epa_per_rush": 0.0551,
-    "rush_success": 0.4863,
-    "total_epa": 20.18
+    "epa_per_rush": 0.0592,
+    "rush_success": 0.4854,
+    "total_epa": 22.31
    },
    {
     "player": "D.Achane",
@@ -7334,35 +7346,6 @@
     "total_epa": 19.65
    },
    {
-    "player": "J.Winston",
-    "team": "CLE",
-    "teams": [
-     {
-      "team": "CLE",
-      "plays": 354
-     },
-     {
-      "team": "NYG",
-      "plays": 298
-     },
-     {
-      "team": "NO",
-      "plays": 52
-     }
-    ],
-    "plays": 704,
-    "dropbacks": 666,
-    "rushes": 38,
-    "epa_per_play": 0.025,
-    "success": 0.4403,
-    "epa_per_dropback": -0.0066,
-    "dropback_success": 0.4219,
-    "cpoe": -3.7891,
-    "epa_per_rush": 0.5795,
-    "rush_success": 0.7632,
-    "total_epa": 17.63
-   },
-   {
     "player": "C.Rodriguez",
     "team": "WAS",
     "teams": [
@@ -7386,6 +7369,35 @@
     "epa_per_rush": 0.0492,
     "rush_success": 0.4574,
     "total_epa": 13.88
+   },
+   {
+    "player": "J.Winston",
+    "team": "CLE",
+    "teams": [
+     {
+      "team": "CLE",
+      "plays": 354
+     },
+     {
+      "team": "NYG",
+      "plays": 300
+     },
+     {
+      "team": "NO",
+      "plays": 52
+     }
+    ],
+    "plays": 706,
+    "dropbacks": 667,
+    "rushes": 39,
+    "epa_per_play": 0.0168,
+    "success": 0.4405,
+    "epa_per_dropback": -0.0157,
+    "dropback_success": 0.4213,
+    "cpoe": -3.7891,
+    "epa_per_rush": 0.5721,
+    "rush_success": 0.7692,
+    "total_epa": 11.83
    },
    {
     "player": "D.Lock",
@@ -7413,6 +7425,21 @@
     "total_epa": 9.34
    },
    {
+    "player": "K.Monangai",
+    "team": "CHI",
+    "plays": 281,
+    "dropbacks": 0,
+    "rushes": 281,
+    "epa_per_play": 0.0278,
+    "success": 0.4555,
+    "epa_per_dropback": null,
+    "dropback_success": null,
+    "cpoe": null,
+    "epa_per_rush": 0.0278,
+    "rush_success": 0.4555,
+    "total_epa": 7.81
+   },
+   {
     "player": "T.Shough",
     "team": "NO",
     "plays": 930,
@@ -7428,21 +7455,6 @@
     "total_epa": 7.53
    },
    {
-    "player": "K.Monangai",
-    "team": "CHI",
-    "plays": 260,
-    "dropbacks": 0,
-    "rushes": 260,
-    "epa_per_play": 0.0287,
-    "success": 0.4462,
-    "epa_per_dropback": null,
-    "dropback_success": null,
-    "cpoe": null,
-    "epa_per_rush": 0.0287,
-    "rush_success": 0.4462,
-    "total_epa": 7.47
-   },
-   {
     "player": "J.Browning",
     "team": "CIN",
     "plays": 460,
@@ -7456,6 +7468,39 @@
     "epa_per_rush": 0.3992,
     "rush_success": 0.6923,
     "total_epa": 6.8
+   },
+   {
+    "player": "J.Brissett",
+    "team": "ARI",
+    "teams": [
+     {
+      "team": "ARI",
+      "plays": 960
+     },
+     {
+      "team": "NE",
+      "plays": 202
+     },
+     {
+      "team": "BAL",
+      "plays": 162
+     },
+     {
+      "team": "WAS",
+      "plays": 30
+     }
+    ],
+    "plays": 1354,
+    "dropbacks": 1309,
+    "rushes": 45,
+    "epa_per_play": 0.005,
+    "success": 0.4616,
+    "epa_per_dropback": -0.0019,
+    "dropback_success": 0.4538,
+    "cpoe": 0.4805,
+    "epa_per_rush": 0.2033,
+    "rush_success": 0.6889,
+    "total_epa": 6.72
    },
    {
     "player": "T.Taylor",
@@ -7489,39 +7534,6 @@
     "epa_per_rush": -0.3553,
     "rush_success": 0.4,
     "total_epa": 6.64
-   },
-   {
-    "player": "J.Brissett",
-    "team": "ARI",
-    "teams": [
-     {
-      "team": "ARI",
-      "plays": 960
-     },
-     {
-      "team": "NE",
-      "plays": 202
-     },
-     {
-      "team": "BAL",
-      "plays": 129
-     },
-     {
-      "team": "WAS",
-      "plays": 30
-     }
-    ],
-    "plays": 1321,
-    "dropbacks": 1277,
-    "rushes": 44,
-    "epa_per_play": 0.0049,
-    "success": 0.4603,
-    "epa_per_dropback": -0.0028,
-    "dropback_success": 0.4518,
-    "cpoe": 0.3971,
-    "epa_per_rush": 0.2282,
-    "rush_success": 0.7045,
-    "total_epa": 6.42
    },
    {
     "player": "R.Wilson",
@@ -7576,6 +7588,21 @@
     "epa_per_rush": 0.0151,
     "rush_success": 0.4472,
     "total_epa": 3.71
+   },
+   {
+    "player": "J.Hill",
+    "team": "BAL",
+    "plays": 213,
+    "dropbacks": 0,
+    "rushes": 213,
+    "epa_per_play": 0.0108,
+    "success": 0.3897,
+    "epa_per_dropback": null,
+    "dropback_success": null,
+    "cpoe": null,
+    "epa_per_rush": 0.0108,
+    "rush_success": 0.3897,
+    "total_epa": 2.29
    },
    {
     "player": "T.Huntley",
@@ -7643,34 +7670,74 @@
     "total_epa": -1.47
    },
    {
-    "player": "Bi.Robinson",
-    "team": "ATL",
-    "plays": 232,
+    "player": "J.Croskey-Merritt",
+    "team": "WAS",
+    "plays": 304,
     "dropbacks": 0,
-    "rushes": 232,
-    "epa_per_play": -0.0086,
-    "success": 0.4267,
+    "rushes": 304,
+    "epa_per_play": -0.008,
+    "success": 0.4276,
     "epa_per_dropback": null,
     "dropback_success": null,
     "cpoe": null,
-    "epa_per_rush": -0.0086,
-    "rush_success": 0.4267,
-    "total_epa": -1.99
+    "epa_per_rush": -0.008,
+    "rush_success": 0.4276,
+    "total_epa": -2.44
    },
    {
-    "player": "J.Hill",
-    "team": "BAL",
-    "plays": 209,
+    "player": "C.Hubbard",
+    "team": "CAR",
+    "plays": 896,
     "dropbacks": 0,
-    "rushes": 209,
-    "epa_per_play": -0.0104,
-    "success": 0.3876,
+    "rushes": 896,
+    "epa_per_play": -0.0029,
+    "success": 0.4263,
     "epa_per_dropback": null,
     "dropback_success": null,
     "cpoe": null,
-    "epa_per_rush": -0.0104,
-    "rush_success": 0.3876,
-    "total_epa": -2.18
+    "epa_per_rush": -0.0029,
+    "rush_success": 0.4263,
+    "total_epa": -2.6
+   },
+   {
+    "player": "Bi.Robinson",
+    "team": "ATL",
+    "plays": 240,
+    "dropbacks": 0,
+    "rushes": 240,
+    "epa_per_play": -0.0116,
+    "success": 0.425,
+    "epa_per_dropback": null,
+    "dropback_success": null,
+    "cpoe": null,
+    "epa_per_rush": -0.0116,
+    "rush_success": 0.425,
+    "total_epa": -2.78
+   },
+   {
+    "player": "J.McCarthy",
+    "team": "MIN",
+    "teams": [
+     {
+      "team": "MIN",
+      "plays": 313
+     },
+     {
+      "team": "NYG",
+      "plays": 285
+     }
+    ],
+    "plays": 598,
+    "dropbacks": 579,
+    "rushes": 19,
+    "epa_per_play": -0.0099,
+    "success": 0.4314,
+    "epa_per_dropback": -0.0035,
+    "dropback_success": 0.4335,
+    "cpoe": -4.1225,
+    "epa_per_rush": -0.2032,
+    "rush_success": 0.3684,
+    "total_epa": -5.9
    },
    {
     "player": "T.Henderson",
@@ -7690,111 +7757,17 @@
    {
     "player": "C.McCaffrey",
     "team": "SF",
-    "plays": 812,
+    "plays": 828,
     "dropbacks": 1,
-    "rushes": 811,
-    "epa_per_play": -0.0105,
-    "success": 0.4298,
+    "rushes": 827,
+    "epa_per_play": -0.0107,
+    "success": 0.4336,
     "epa_per_dropback": -0.77,
     "dropback_success": 0,
     "cpoe": null,
-    "epa_per_rush": -0.0096,
-    "rush_success": 0.4303,
-    "total_epa": -8.56
-   },
-   {
-    "player": "J.Croskey-Merritt",
-    "team": "WAS",
-    "plays": 287,
-    "dropbacks": 0,
-    "rushes": 287,
-    "epa_per_play": -0.0334,
-    "success": 0.4111,
-    "epa_per_dropback": null,
-    "dropback_success": null,
-    "cpoe": null,
-    "epa_per_rush": -0.0334,
-    "rush_success": 0.4111,
-    "total_epa": -9.6
-   },
-   {
-    "player": "J.McCarthy",
-    "team": "MIN",
-    "teams": [
-     {
-      "team": "MIN",
-      "plays": 313
-     },
-     {
-      "team": "NYG",
-      "plays": 243
-     }
-    ],
-    "plays": 556,
-    "dropbacks": 537,
-    "rushes": 19,
-    "epa_per_play": -0.0205,
-    "success": 0.4317,
-    "epa_per_dropback": -0.0141,
-    "dropback_success": 0.4339,
-    "cpoe": -4.2103,
-    "epa_per_rush": -0.2032,
-    "rush_success": 0.3684,
-    "total_epa": -11.41
-   },
-   {
-    "player": "T.Bigsby",
-    "team": "JAX",
-    "teams": [
-     {
-      "team": "JAX",
-      "plays": 228
-     },
-     {
-      "team": "PHI",
-      "plays": 89
-     }
-    ],
-    "plays": 317,
-    "dropbacks": 0,
-    "rushes": 317,
-    "epa_per_play": -0.0397,
-    "success": 0.388,
-    "epa_per_dropback": null,
-    "dropback_success": null,
-    "cpoe": null,
-    "epa_per_rush": -0.0397,
-    "rush_success": 0.388,
-    "total_epa": -12.58
-   },
-   {
-    "player": "S.Perine",
-    "team": "CIN",
-    "teams": [
-     {
-      "team": "CIN",
-      "plays": 164
-     },
-     {
-      "team": "DEN",
-      "plays": 55
-     },
-     {
-      "team": "KC",
-      "plays": 22
-     }
-    ],
-    "plays": 241,
-    "dropbacks": 0,
-    "rushes": 241,
-    "epa_per_play": -0.0534,
-    "success": 0.4606,
-    "epa_per_dropback": null,
-    "dropback_success": null,
-    "cpoe": null,
-    "epa_per_rush": -0.0534,
-    "rush_success": 0.4606,
-    "total_epa": -12.86
+    "epa_per_rush": -0.0098,
+    "rush_success": 0.4341,
+    "total_epa": -8.88
    },
    {
     "player": "J.Fields",
@@ -7830,19 +7803,58 @@
     "total_epa": -13.25
    },
    {
-    "player": "C.Hubbard",
-    "team": "CAR",
-    "plays": 864,
+    "player": "T.Bigsby",
+    "team": "JAX",
+    "teams": [
+     {
+      "team": "JAX",
+      "plays": 228
+     },
+     {
+      "team": "PHI",
+      "plays": 91
+     }
+    ],
+    "plays": 319,
     "dropbacks": 0,
-    "rushes": 864,
-    "epa_per_play": -0.0166,
-    "success": 0.419,
+    "rushes": 319,
+    "epa_per_play": -0.0427,
+    "success": 0.3887,
     "epa_per_dropback": null,
     "dropback_success": null,
     "cpoe": null,
-    "epa_per_rush": -0.0166,
-    "rush_success": 0.419,
-    "total_epa": -14.36
+    "epa_per_rush": -0.0427,
+    "rush_success": 0.3887,
+    "total_epa": -13.63
+   },
+   {
+    "player": "S.Perine",
+    "team": "CIN",
+    "teams": [
+     {
+      "team": "CIN",
+      "plays": 170
+     },
+     {
+      "team": "DEN",
+      "plays": 55
+     },
+     {
+      "team": "KC",
+      "plays": 22
+     }
+    ],
+    "plays": 247,
+    "dropbacks": 0,
+    "rushes": 247,
+    "epa_per_play": -0.058,
+    "success": 0.4494,
+    "epa_per_dropback": null,
+    "dropback_success": null,
+    "cpoe": null,
+    "epa_per_rush": -0.058,
+    "rush_success": 0.4494,
+    "total_epa": -14.33
    },
    {
     "player": "O.Gordon",
@@ -7858,35 +7870,6 @@
     "epa_per_rush": -0.0616,
     "rush_success": 0.3739,
     "total_epa": -14.65
-   },
-   {
-    "player": "K.Williams",
-    "team": "LA",
-    "teams": [
-     {
-      "team": "LA",
-      "plays": 983
-     },
-     {
-      "team": "NE",
-      "plays": 2
-     },
-     {
-      "team": "CIN",
-      "plays": 2
-     }
-    ],
-    "plays": 987,
-    "dropbacks": 0,
-    "rushes": 987,
-    "epa_per_play": -0.015,
-    "success": 0.461,
-    "epa_per_dropback": null,
-    "dropback_success": null,
-    "cpoe": null,
-    "epa_per_rush": -0.015,
-    "rush_success": 0.461,
-    "total_epa": -14.82
    },
    {
     "player": "G.Minshew II",
@@ -7922,19 +7905,33 @@
     "total_epa": -15.59
    },
    {
-    "player": "B.Irving",
-    "team": "TB",
-    "plays": 626,
+    "player": "K.Williams",
+    "team": "LA",
+    "teams": [
+     {
+      "team": "LA",
+      "plays": 989
+     },
+     {
+      "team": "NE",
+      "plays": 2
+     },
+     {
+      "team": "CIN",
+      "plays": 2
+     }
+    ],
+    "plays": 993,
     "dropbacks": 0,
-    "rushes": 626,
-    "epa_per_play": -0.026,
-    "success": 0.3994,
+    "rushes": 993,
+    "epa_per_play": -0.0158,
+    "success": 0.4592,
     "epa_per_dropback": null,
     "dropback_success": null,
     "cpoe": null,
-    "epa_per_rush": -0.026,
-    "rush_success": 0.3994,
-    "total_epa": -16.27
+    "epa_per_rush": -0.0158,
+    "rush_success": 0.4592,
+    "total_epa": -15.67
    },
    {
     "player": "R.Davis",
@@ -7957,24 +7954,54 @@
     "teams": [
      {
       "team": "SEA",
-      "plays": 129
+      "plays": 139
      },
      {
       "team": "GB",
       "plays": 126
      }
     ],
-    "plays": 255,
+    "plays": 265,
     "dropbacks": 0,
-    "rushes": 255,
-    "epa_per_play": -0.0707,
-    "success": 0.4118,
+    "rushes": 265,
+    "epa_per_play": -0.0682,
+    "success": 0.4075,
     "epa_per_dropback": null,
     "dropback_success": null,
     "cpoe": null,
-    "epa_per_rush": -0.0707,
-    "rush_success": 0.4118,
-    "total_epa": -18.04
+    "epa_per_rush": -0.0682,
+    "rush_success": 0.4075,
+    "total_epa": -18.08
+   },
+   {
+    "player": "B.Irving",
+    "team": "TB",
+    "plays": 643,
+    "dropbacks": 0,
+    "rushes": 643,
+    "epa_per_play": -0.0282,
+    "success": 0.3981,
+    "epa_per_dropback": null,
+    "dropback_success": null,
+    "cpoe": null,
+    "epa_per_rush": -0.0282,
+    "rush_success": 0.3981,
+    "total_epa": -18.13
+   },
+   {
+    "player": "A.Richardson",
+    "team": "IND",
+    "plays": 590,
+    "dropbacks": 495,
+    "rushes": 95,
+    "epa_per_play": -0.0319,
+    "success": 0.4153,
+    "epa_per_dropback": -0.0555,
+    "dropback_success": 0.3919,
+    "cpoe": -9.2217,
+    "epa_per_rush": 0.0913,
+    "rush_success": 0.5368,
+    "total_epa": -18.81
    },
    {
     "player": "J.Dobbins",
@@ -8096,17 +8123,32 @@
    {
     "player": "O.Hampton",
     "team": "LAC",
-    "plays": 314,
+    "plays": 330,
     "dropbacks": 0,
-    "rushes": 314,
-    "epa_per_play": -0.0756,
-    "success": 0.4204,
+    "rushes": 330,
+    "epa_per_play": -0.0728,
+    "success": 0.4182,
     "epa_per_dropback": null,
     "dropback_success": null,
     "cpoe": null,
-    "epa_per_rush": -0.0756,
-    "rush_success": 0.4204,
-    "total_epa": -23.75
+    "epa_per_rush": -0.0728,
+    "rush_success": 0.4182,
+    "total_epa": -24.01
+   },
+   {
+    "player": "A.O'Connell",
+    "team": "LV",
+    "plays": 709,
+    "dropbacks": 687,
+    "rushes": 22,
+    "epa_per_play": -0.0342,
+    "success": 0.433,
+    "epa_per_dropback": -0.0252,
+    "dropback_success": 0.4338,
+    "cpoe": -4.6787,
+    "epa_per_rush": -0.3173,
+    "rush_success": 0.4091,
+    "total_epa": -24.28
    },
    {
     "player": "A.Gibson",
@@ -8164,36 +8206,6 @@
     "total_epa": -27.01
    },
    {
-    "player": "Z.Charbonnet",
-    "team": "SEA",
-    "plays": 519,
-    "dropbacks": 0,
-    "rushes": 519,
-    "epa_per_play": -0.0521,
-    "success": 0.4046,
-    "epa_per_dropback": null,
-    "dropback_success": null,
-    "cpoe": null,
-    "epa_per_rush": -0.0521,
-    "rush_success": 0.4046,
-    "total_epa": -27.02
-   },
-   {
-    "player": "A.O'Connell",
-    "team": "LV",
-    "plays": 695,
-    "dropbacks": 673,
-    "rushes": 22,
-    "epa_per_play": -0.039,
-    "success": 0.4331,
-    "epa_per_dropback": -0.0299,
-    "dropback_success": 0.4339,
-    "cpoe": -4.5243,
-    "epa_per_rush": -0.3173,
-    "rush_success": 0.4091,
-    "total_epa": -27.12
-   },
-   {
     "player": "J.Mason",
     "team": "MIN",
     "teams": [
@@ -8217,6 +8229,21 @@
     "epa_per_rush": -0.0571,
     "rush_success": 0.4134,
     "total_epa": -27.33
+   },
+   {
+    "player": "Z.Charbonnet",
+    "team": "SEA",
+    "plays": 537,
+    "dropbacks": 0,
+    "rushes": 537,
+    "epa_per_play": -0.0519,
+    "success": 0.4078,
+    "epa_per_dropback": null,
+    "dropback_success": null,
+    "cpoe": null,
+    "epa_per_rush": -0.0519,
+    "rush_success": 0.4078,
+    "total_epa": -27.88
    },
    {
     "player": "D.Montgomery",
@@ -8323,44 +8350,19 @@
     "total_epa": -30.14
    },
    {
-    "player": "A.Richardson",
-    "team": "IND",
-    "plays": 547,
-    "dropbacks": 458,
-    "rushes": 89,
-    "epa_per_play": -0.0559,
-    "success": 0.4059,
-    "epa_per_dropback": -0.0761,
-    "dropback_success": 0.3843,
-    "cpoe": -9.9839,
-    "epa_per_rush": 0.048,
-    "rush_success": 0.5169,
-    "total_epa": -30.59
-   },
-   {
-    "player": "J.Taylor",
-    "team": "IND",
-    "teams": [
-     {
-      "team": "IND",
-      "plays": 1021
-     },
-     {
-      "team": "HOU",
-      "plays": 10
-     }
-    ],
-    "plays": 1031,
+    "player": "C.Skattebo",
+    "team": "NYG",
+    "plays": 266,
     "dropbacks": 0,
-    "rushes": 1031,
-    "epa_per_play": -0.0305,
-    "success": 0.3996,
+    "rushes": 266,
+    "epa_per_play": -0.1176,
+    "success": 0.4098,
     "epa_per_dropback": null,
     "dropback_success": null,
     "cpoe": null,
-    "epa_per_rush": -0.0305,
-    "rush_success": 0.3996,
-    "total_epa": -31.41
+    "epa_per_rush": -0.1176,
+    "rush_success": 0.4098,
+    "total_epa": -31.28
    },
    {
     "player": "A.Jones",
@@ -8386,21 +8388,6 @@
     "epa_per_rush": -0.0454,
     "rush_success": 0.4251,
     "total_epa": -32.13
-   },
-   {
-    "player": "C.Skattebo",
-    "team": "NYG",
-    "plays": 255,
-    "dropbacks": 0,
-    "rushes": 255,
-    "epa_per_play": -0.1261,
-    "success": 0.4,
-    "epa_per_dropback": null,
-    "dropback_success": null,
-    "cpoe": null,
-    "epa_per_rush": -0.1261,
-    "rush_success": 0.4,
-    "total_epa": -32.15
    },
    {
     "player": "A.Dillon",
@@ -8430,6 +8417,31 @@
     "epa_per_rush": -0.1566,
     "rush_success": 0.3429,
     "total_epa": -32.88
+   },
+   {
+    "player": "J.Taylor",
+    "team": "IND",
+    "teams": [
+     {
+      "team": "IND",
+      "plays": 1052
+     },
+     {
+      "team": "HOU",
+      "plays": 10
+     }
+    ],
+    "plays": 1062,
+    "dropbacks": 0,
+    "rushes": 1062,
+    "epa_per_play": -0.0316,
+    "success": 0.4002,
+    "epa_per_dropback": null,
+    "dropback_success": null,
+    "cpoe": null,
+    "epa_per_rush": -0.0316,
+    "rush_success": 0.4002,
+    "total_epa": -33.57
    },
    {
     "player": "J.Warren",
@@ -8499,21 +8511,6 @@
     "epa_per_rush": -0.1375,
     "rush_success": 0.3623,
     "total_epa": -36.45
-   },
-   {
-    "player": "T.Tracy",
-    "team": "NYG",
-    "plays": 393,
-    "dropbacks": 0,
-    "rushes": 393,
-    "epa_per_play": -0.0996,
-    "success": 0.3537,
-    "epa_per_dropback": null,
-    "dropback_success": null,
-    "cpoe": null,
-    "epa_per_rush": -0.0996,
-    "rush_success": 0.3537,
-    "total_epa": -39.16
    },
    {
     "player": "J.Mixon",
@@ -8599,34 +8596,34 @@
     "total_epa": -40.31
    },
    {
-    "player": "I.Pacheco",
-    "team": "KC",
-    "plays": 415,
+    "player": "T.Tracy",
+    "team": "NYG",
+    "plays": 397,
     "dropbacks": 0,
-    "rushes": 415,
-    "epa_per_play": -0.0971,
-    "success": 0.3711,
+    "rushes": 397,
+    "epa_per_play": -0.1019,
+    "success": 0.3501,
     "epa_per_dropback": null,
     "dropback_success": null,
     "cpoe": null,
-    "epa_per_rush": -0.0971,
-    "rush_success": 0.3711,
-    "total_epa": -40.31
+    "epa_per_rush": -0.1019,
+    "rush_success": 0.3501,
+    "total_epa": -40.47
    },
    {
     "player": "C.Brown",
     "team": "CIN",
-    "plays": 654,
+    "plays": 671,
     "dropbacks": 0,
-    "rushes": 654,
-    "epa_per_play": -0.0618,
-    "success": 0.3731,
+    "rushes": 671,
+    "epa_per_play": -0.0607,
+    "success": 0.3741,
     "epa_per_dropback": null,
     "dropback_success": null,
     "cpoe": null,
-    "epa_per_rush": -0.0618,
-    "rush_success": 0.3731,
-    "total_epa": -40.44
+    "epa_per_rush": -0.0607,
+    "rush_success": 0.3741,
+    "total_epa": -40.75
    },
    {
     "player": "T.Allgeier",
@@ -8683,31 +8680,6 @@
     "total_epa": -40.85
    },
    {
-    "player": "K.Walker",
-    "team": "SEA",
-    "teams": [
-     {
-      "team": "SEA",
-      "plays": 613
-     },
-     {
-      "team": "KC",
-      "plays": 182
-     }
-    ],
-    "plays": 795,
-    "dropbacks": 0,
-    "rushes": 795,
-    "epa_per_play": -0.0517,
-    "success": 0.3987,
-    "epa_per_dropback": null,
-    "dropback_success": null,
-    "cpoe": null,
-    "epa_per_rush": -0.0517,
-    "rush_success": 0.3987,
-    "total_epa": -41.13
-   },
-   {
     "player": "D.Jones",
     "team": "IND",
     "teams": [
@@ -8756,6 +8728,56 @@
     "epa_per_rush": -0.1564,
     "rush_success": 0.3523,
     "total_epa": -41.29
+   },
+   {
+    "player": "I.Pacheco",
+    "team": "KC",
+    "teams": [
+     {
+      "team": "KC",
+      "plays": 415
+     },
+     {
+      "team": "DET",
+      "plays": 15
+     }
+    ],
+    "plays": 430,
+    "dropbacks": 0,
+    "rushes": 430,
+    "epa_per_play": -0.0964,
+    "success": 0.3767,
+    "epa_per_dropback": null,
+    "dropback_success": null,
+    "cpoe": null,
+    "epa_per_rush": -0.0964,
+    "rush_success": 0.3767,
+    "total_epa": -41.47
+   },
+   {
+    "player": "K.Walker",
+    "team": "SEA",
+    "teams": [
+     {
+      "team": "SEA",
+      "plays": 613
+     },
+     {
+      "team": "KC",
+      "plays": 201
+     }
+    ],
+    "plays": 814,
+    "dropbacks": 0,
+    "rushes": 814,
+    "epa_per_play": -0.051,
+    "success": 0.4005,
+    "epa_per_dropback": null,
+    "dropback_success": null,
+    "cpoe": null,
+    "epa_per_rush": -0.051,
+    "rush_success": 0.4005,
+    "total_epa": -41.5
    },
    {
     "player": "J.Dobbs",
@@ -8829,20 +8851,20 @@
      },
      {
       "team": "WAS",
-      "plays": 142
+      "plays": 147
      }
     ],
-    "plays": 324,
+    "plays": 329,
     "dropbacks": 0,
-    "rushes": 324,
-    "epa_per_play": -0.1464,
-    "success": 0.3673,
+    "rushes": 329,
+    "epa_per_play": -0.1403,
+    "success": 0.3678,
     "epa_per_dropback": null,
     "dropback_success": null,
     "cpoe": null,
-    "epa_per_rush": -0.1464,
-    "rush_success": 0.3673,
-    "total_epa": -47.43
+    "epa_per_rush": -0.1403,
+    "rush_success": 0.3678,
+    "total_epa": -46.16
    },
    {
     "player": "E.Elliott",
@@ -8895,44 +8917,44 @@
     "total_epa": -47.8
    },
    {
-    "player": "W.Marks",
-    "team": "HOU",
-    "plays": 334,
-    "dropbacks": 0,
-    "rushes": 334,
-    "epa_per_play": -0.1439,
-    "success": 0.3593,
-    "epa_per_dropback": null,
-    "dropback_success": null,
-    "cpoe": null,
-    "epa_per_rush": -0.1439,
-    "rush_success": 0.3593,
-    "total_epa": -48.06
-   },
-   {
     "player": "D.Singletary",
     "team": "NYG",
     "teams": [
      {
       "team": "NYG",
-      "plays": 298
+      "plays": 302
      },
      {
       "team": "HOU",
       "plays": 223
      }
     ],
-    "plays": 521,
+    "plays": 525,
     "dropbacks": 1,
-    "rushes": 520,
+    "rushes": 524,
     "epa_per_play": -0.0931,
-    "success": 0.3666,
+    "success": 0.3676,
     "epa_per_dropback": 1.84,
     "dropback_success": 1,
     "cpoe": 69.2,
     "epa_per_rush": -0.0968,
-    "rush_success": 0.3654,
-    "total_epa": -48.49
+    "rush_success": 0.3664,
+    "total_epa": -48.86
+   },
+   {
+    "player": "W.Marks",
+    "team": "HOU",
+    "plays": 347,
+    "dropbacks": 0,
+    "rushes": 347,
+    "epa_per_play": -0.1449,
+    "success": 0.3602,
+    "epa_per_dropback": null,
+    "dropback_success": null,
+    "cpoe": null,
+    "epa_per_rush": -0.1449,
+    "rush_success": 0.3602,
+    "total_epa": -50.29
    },
    {
     "player": "D.Ridder",
@@ -8960,31 +8982,6 @@
     "total_epa": -56
    },
    {
-    "player": "S.Barkley",
-    "team": "PHI",
-    "teams": [
-     {
-      "team": "PHI",
-      "plays": 745
-     },
-     {
-      "team": "NYG",
-      "plays": 252
-     }
-    ],
-    "plays": 997,
-    "dropbacks": 1,
-    "rushes": 996,
-    "epa_per_play": -0.0568,
-    "success": 0.3902,
-    "epa_per_dropback": -1.66,
-    "dropback_success": 0,
-    "cpoe": null,
-    "epa_per_rush": -0.0552,
-    "rush_success": 0.3906,
-    "total_epa": -56.6
-   },
-   {
     "player": "T.DeVito",
     "team": "NYG",
     "teams": [
@@ -9010,19 +9007,29 @@
     "total_epa": -57.05
    },
    {
-    "player": "B.Hall",
-    "team": "NYJ",
-    "plays": 576,
+    "player": "S.Barkley",
+    "team": "PHI",
+    "teams": [
+     {
+      "team": "PHI",
+      "plays": 755
+     },
+     {
+      "team": "NYG",
+      "plays": 252
+     }
+    ],
+    "plays": 1007,
     "dropbacks": 1,
-    "rushes": 575,
-    "epa_per_play": -0.105,
-    "success": 0.3854,
-    "epa_per_dropback": 1.19,
-    "dropback_success": 1,
-    "cpoe": 56.9,
-    "epa_per_rush": -0.1072,
-    "rush_success": 0.3843,
-    "total_epa": -60.46
+    "rushes": 1006,
+    "epa_per_play": -0.0575,
+    "success": 0.3893,
+    "epa_per_dropback": -1.66,
+    "dropback_success": 0,
+    "cpoe": null,
+    "epa_per_rush": -0.0559,
+    "rush_success": 0.3897,
+    "total_epa": -57.87
    },
    {
     "player": "R.White",
@@ -9034,20 +9041,35 @@
      },
      {
       "team": "WAS",
-      "plays": 72
+      "plays": 77
      }
     ],
-    "plays": 632,
+    "plays": 637,
     "dropbacks": 0,
-    "rushes": 632,
-    "epa_per_play": -0.096,
-    "success": 0.3861,
+    "rushes": 637,
+    "epa_per_play": -0.0945,
+    "success": 0.3878,
     "epa_per_dropback": null,
     "dropback_success": null,
     "cpoe": null,
-    "epa_per_rush": -0.096,
-    "rush_success": 0.3861,
-    "total_epa": -60.65
+    "epa_per_rush": -0.0945,
+    "rush_success": 0.3878,
+    "total_epa": -60.21
+   },
+   {
+    "player": "B.Hall",
+    "team": "NYJ",
+    "plays": 587,
+    "dropbacks": 1,
+    "rushes": 586,
+    "epa_per_play": -0.1028,
+    "success": 0.3867,
+    "epa_per_dropback": 1.19,
+    "dropback_success": 1,
+    "cpoe": 56.9,
+    "epa_per_rush": -0.105,
+    "rush_success": 0.3857,
+    "total_epa": -60.33
    },
    {
     "player": "Q.Judkins",
@@ -9114,7 +9136,7 @@
     "teams": [
      {
       "team": "NYJ",
-      "plays": 275
+      "plays": 292
      },
      {
       "team": "SF",
@@ -9125,17 +9147,32 @@
       "plays": 32
      }
     ],
-    "plays": 340,
+    "plays": 357,
     "dropbacks": 65,
-    "rushes": 275,
-    "epa_per_play": -0.1977,
-    "success": 0.4235,
+    "rushes": 292,
+    "epa_per_play": -0.194,
+    "success": 0.4202,
     "epa_per_dropback": -0.6706,
     "dropback_success": 0.2462,
     "cpoe": -9.2351,
-    "epa_per_rush": -0.0859,
-    "rush_success": 0.4655,
-    "total_epa": -67.22
+    "epa_per_rush": -0.0879,
+    "rush_success": 0.4589,
+    "total_epa": -69.27
+   },
+   {
+    "player": "B.Young",
+    "team": "CAR",
+    "plays": 2248,
+    "dropbacks": 2237,
+    "rushes": 11,
+    "epa_per_play": -0.0319,
+    "success": 0.4279,
+    "epa_per_dropback": -0.0289,
+    "dropback_success": 0.4287,
+    "cpoe": 0.5091,
+    "epa_per_rush": -0.6464,
+    "rush_success": 0.2727,
+    "total_epa": -71.74
    },
    {
     "player": "A.Mattison",
@@ -9207,6 +9244,36 @@
     "total_epa": -77.86
    },
    {
+    "player": "C.Ward",
+    "team": "TEN",
+    "plays": 1177,
+    "dropbacks": 1152,
+    "rushes": 25,
+    "epa_per_play": -0.0662,
+    "success": 0.4265,
+    "epa_per_dropback": -0.0696,
+    "dropback_success": 0.4227,
+    "cpoe": -0.7657,
+    "epa_per_rush": 0.0904,
+    "rush_success": 0.6,
+    "total_epa": -77.9
+   },
+   {
+    "player": "S.Rattler",
+    "team": "NO",
+    "plays": 687,
+    "dropbacks": 665,
+    "rushes": 22,
+    "epa_per_play": -0.1162,
+    "success": 0.441,
+    "epa_per_dropback": -0.1282,
+    "dropback_success": 0.4361,
+    "cpoe": -2.8117,
+    "epa_per_rush": 0.2473,
+    "rush_success": 0.5909,
+    "total_epa": -79.84
+   },
+   {
     "player": "W.Levis",
     "team": "TEN",
     "plays": 716,
@@ -9237,49 +9304,49 @@
     "total_epa": -81.36
    },
    {
-    "player": "B.Young",
-    "team": "CAR",
-    "plays": 2215,
-    "dropbacks": 2204,
-    "rushes": 11,
-    "epa_per_play": -0.0382,
-    "success": 0.4266,
-    "epa_per_dropback": -0.0351,
-    "dropback_success": 0.4274,
-    "cpoe": 0.3051,
-    "epa_per_rush": -0.6464,
-    "rush_success": 0.2727,
-    "total_epa": -84.57
-   },
-   {
-    "player": "C.Ward",
-    "team": "TEN",
-    "plays": 1128,
-    "dropbacks": 1105,
-    "rushes": 23,
-    "epa_per_play": -0.0756,
-    "success": 0.4211,
-    "epa_per_dropback": -0.0785,
-    "dropback_success": 0.4181,
-    "cpoe": -0.9927,
-    "epa_per_rush": 0.0635,
-    "rush_success": 0.5652,
-    "total_epa": -85.3
-   },
-   {
-    "player": "S.Rattler",
-    "team": "NO",
-    "plays": 645,
-    "dropbacks": 625,
-    "rushes": 20,
-    "epa_per_play": -0.1377,
-    "success": 0.4341,
-    "epa_per_dropback": -0.1467,
-    "dropback_success": 0.4304,
-    "cpoe": -3.5322,
-    "epa_per_rush": 0.143,
-    "rush_success": 0.55,
-    "total_epa": -88.81
+    "player": "J.Williams",
+    "team": "DAL",
+    "teams": [
+     {
+      "team": "DAL",
+      "plays": 494
+     },
+     {
+      "team": "DEN",
+      "plays": 365
+     },
+     {
+      "team": "NO",
+      "plays": 108
+     },
+     {
+      "team": "DET",
+      "plays": 24
+     },
+     {
+      "team": "TB",
+      "plays": 5
+     },
+     {
+      "team": "WAS",
+      "plays": 1
+     },
+     {
+      "team": "GB",
+      "plays": 1
+     }
+    ],
+    "plays": 998,
+    "dropbacks": 0,
+    "rushes": 998,
+    "epa_per_play": -0.0906,
+    "success": 0.3898,
+    "epa_per_dropback": null,
+    "dropback_success": null,
+    "cpoe": null,
+    "epa_per_rush": -0.0906,
+    "rush_success": 0.3898,
+    "total_epa": -90.43
    },
    {
     "player": "S.Howell",
@@ -9309,66 +9376,6 @@
     "epa_per_rush": 0.005,
     "rush_success": 0.5,
     "total_epa": -90.72
-   },
-   {
-    "player": "J.Williams",
-    "team": "DAL",
-    "teams": [
-     {
-      "team": "DAL",
-      "plays": 494
-     },
-     {
-      "team": "DEN",
-      "plays": 365
-     },
-     {
-      "team": "NO",
-      "plays": 108
-     },
-     {
-      "team": "DET",
-      "plays": 23
-     },
-     {
-      "team": "TB",
-      "plays": 5
-     },
-     {
-      "team": "WAS",
-      "plays": 1
-     },
-     {
-      "team": "GB",
-      "plays": 1
-     }
-    ],
-    "plays": 997,
-    "dropbacks": 0,
-    "rushes": 997,
-    "epa_per_play": -0.0918,
-    "success": 0.3892,
-    "epa_per_dropback": null,
-    "dropback_success": null,
-    "cpoe": null,
-    "epa_per_rush": -0.0918,
-    "rush_success": 0.3892,
-    "total_epa": -91.49
-   },
-   {
-    "player": "A.Jeanty",
-    "team": "LV",
-    "plays": 425,
-    "dropbacks": 0,
-    "rushes": 425,
-    "epa_per_play": -0.227,
-    "success": 0.3294,
-    "epa_per_dropback": null,
-    "dropback_success": null,
-    "cpoe": null,
-    "epa_per_rush": -0.227,
-    "rush_success": 0.3294,
-    "total_epa": -96.49
    },
    {
     "player": "C.Rush",
@@ -9405,24 +9412,39 @@
     "teams": [
      {
       "team": "TEN",
-      "plays": 748
+      "plays": 766
      },
      {
       "team": "DAL",
       "plays": 257
      }
     ],
-    "plays": 1005,
+    "plays": 1023,
     "dropbacks": 0,
-    "rushes": 1005,
-    "epa_per_play": -0.0986,
-    "success": 0.392,
+    "rushes": 1023,
+    "epa_per_play": -0.0968,
+    "success": 0.3949,
     "epa_per_dropback": null,
     "dropback_success": null,
     "cpoe": null,
-    "epa_per_rush": -0.0986,
-    "rush_success": 0.392,
-    "total_epa": -99.11
+    "epa_per_rush": -0.0968,
+    "rush_success": 0.3949,
+    "total_epa": -99.03
+   },
+   {
+    "player": "A.Jeanty",
+    "team": "LV",
+    "plays": 443,
+    "dropbacks": 2,
+    "rushes": 441,
+    "epa_per_play": -0.229,
+    "success": 0.3296,
+    "epa_per_dropback": -0.135,
+    "dropback_success": 0.5,
+    "cpoe": 14.1,
+    "epa_per_rush": -0.2294,
+    "rush_success": 0.3288,
+    "total_epa": -101.45
    },
    {
     "player": "T.Etienne",
@@ -9434,24 +9456,24 @@
      },
      {
       "team": "NO",
-      "plays": 84
+      "plays": 94
      },
      {
       "team": "CAR",
       "plays": 43
      }
     ],
-    "plays": 822,
+    "plays": 832,
     "dropbacks": 0,
-    "rushes": 822,
-    "epa_per_play": -0.1329,
-    "success": 0.3504,
+    "rushes": 832,
+    "epa_per_play": -0.1325,
+    "success": 0.3486,
     "epa_per_dropback": null,
     "dropback_success": null,
     "cpoe": null,
-    "epa_per_rush": -0.1329,
-    "rush_success": 0.3504,
-    "total_epa": -109.26
+    "epa_per_rush": -0.1325,
+    "rush_success": 0.3486,
+    "total_epa": -110.22
    },
    {
     "player": "J.Jacobs",
@@ -9506,6 +9528,6 @@
   ]
  },
  "tier_meaning": "Working Dawg — earned its collar. Evidence survived validation: receipts against a benchmark chosen in advance for forecasters, named sources and reproducible maths for measurement tools.",
- "built": "2026-12-13",
+ "built": "2026-12-14",
  "canonical_url": "https://datadawgs216.com/data/epa-players.json"
 }
