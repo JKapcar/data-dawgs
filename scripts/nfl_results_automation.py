@@ -73,6 +73,30 @@ def result_candidate(base, upstream, now):
     return result, accepted, review
 
 
+def held_final_reviews(base, upstream, review):
+    """Surface known finals left scheduled without changing eligibility."""
+    scheduled = {g["game_id"] for g in base["data"]["games"] if g["status"] == "scheduled"}
+    finals = {g["game_id"] for g in upstream["data"]["games"] if g["status"] == "final"
+              and all(type(g[k]) is int and g[k] >= 0 for k in ("home_score", "away_score"))}
+    held = {}
+    for entry in review:
+        gid, sep, reason = entry.partition(": ")
+        if sep and gid in scheduled and gid in finals:
+            held[gid] = reason
+    return sorted(held.items())
+
+
+def write_held_final_summary(path, held):
+    """Replace this step's summary so retries show one row per current game."""
+    message = "## NFL finals waiting for review\n\n"
+    if held:
+        message += "These games have upstream final scores but are still scheduled on the site. The results-only job did not change them.\n\n"
+        message += "".join(f"- `{gid}`: {reason}\n" for gid, reason in held)
+    else:
+        message += "None in this verified upstream snapshot.\n"
+    Path(path).write_text(message, encoding="utf-8")
+
+
 def verify_candidate(base, upstream, candidate, now):
     expected, ids, _ = result_candidate(base, upstream, now)
     if not ids:
@@ -147,7 +171,11 @@ def accept_results(upstream_path):
             base = b.read_json(work / "data/nfl-schedule.json")
             now = datetime.now(timezone.utc)
             candidate, ids, review = result_candidate(base, upstream, now)
-            print(json.dumps({"accepted_results": ids, "review_only": review, "base": base_sha}), flush=True)
+            held = held_final_reviews(base, upstream, review)
+            print(json.dumps({"accepted_results": ids, "review_only": review,
+                              "held_finals": dict(held), "base": base_sha}), flush=True)
+            if summary_path := os.environ.get("GITHUB_STEP_SUMMARY"):
+                write_held_final_summary(summary_path, held)
             if not ids:
                 print("No new eligible finals; no results PR or main commit.")
                 return
