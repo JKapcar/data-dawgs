@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-14",
- "source": "nfelodcm 0.2.21 typed load of nflverse/nfldata data/games.csv at commit 641cf5dd7052134c39eb43c1afbf18935d062894.",
+ "source": "nfelodcm 0.2.21 typed load of nflverse/nfldata data/games.csv at commit 13039d73463902b2aeeb0dd516ea4bfaa0bbd129.",
  "tier": "labs",
  "graded": false,
  "note": "Canonical schedule facts only. Market prices are deliberately excluded because the upstream table does not identify their book and observation timestamp. Git history retains every changed snapshot; models must record integrity.snapshot_id in receipts.",
@@ -10,10 +10,10 @@
   "loader_license": "MIT",
   "source_repository": "nflverse/nfldata",
   "source_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-  "source_commit": "641cf5dd7052134c39eb43c1afbf18935d062894",
-  "source_committed_at": "2026-12-14T01:45:19Z",
+  "source_commit": "13039d73463902b2aeeb0dd516ea4bfaa0bbd129",
+  "source_committed_at": "2026-12-14T06:45:18Z",
   "source_data_license": "not-verified-for-nfldata-repository",
-  "captured_at": "2026-12-14T01:54:16.986763Z",
+  "captured_at": "2026-12-14T07:01:21.754782Z",
   "manual_result_amendments": [
    {
     "game_id": "2026_09_LAR_WAS",
@@ -162,7 +162,7 @@
   ]
  },
  "integrity": {
-  "snapshot_id": "sha256:c83897da7100cb6c89535fb8446f50630a4b1405d9c170b90b03872f49c755c7",
+  "snapshot_id": "sha256:83b3e8924616e4baf82a8304216c66625cff68e74fc0ef67f8b6ed9411932062",
   "algorithm": "SHA-256 of canonical UTF-8 JSON for data.games (sorted object keys, no insignificant whitespace).",
   "rows": 272,
   "regular_season_rows": 272
@@ -3685,9 +3685,9 @@
     "divisional": false,
     "away_rest_days": 7,
     "home_rest_days": 7,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 40,
+    "home_score": 37
    },
    {
     "game_id": "2026_14_PIT_JAX",
