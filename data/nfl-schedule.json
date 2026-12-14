@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-11",
- "source": "nfelodcm 0.2.21 typed load of nflverse/nfldata data/games.csv at commit 5b39d817ba37dfc2e1fd732ab50c90b3bf8634bb.",
+ "as_of": "2026-12-14",
+ "source": "nfelodcm 0.2.21 typed load of nflverse/nfldata data/games.csv at commit 641cf5dd7052134c39eb43c1afbf18935d062894.",
  "tier": "labs",
  "graded": false,
  "note": "Canonical schedule facts only. Market prices are deliberately excluded because the upstream table does not identify their book and observation timestamp. Git history retains every changed snapshot; models must record integrity.snapshot_id in receipts.",
@@ -10,10 +10,10 @@
   "loader_license": "MIT",
   "source_repository": "nflverse/nfldata",
   "source_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-  "source_commit": "5b39d817ba37dfc2e1fd732ab50c90b3bf8634bb",
-  "source_committed_at": "2026-12-11T05:15:21Z",
+  "source_commit": "641cf5dd7052134c39eb43c1afbf18935d062894",
+  "source_committed_at": "2026-12-14T01:45:19Z",
   "source_data_license": "not-verified-for-nfldata-repository",
-  "captured_at": "2026-12-11T05:20:32.036357Z",
+  "captured_at": "2026-12-14T01:54:16.986763Z",
   "manual_result_amendments": [
    {
     "game_id": "2026_09_LAR_WAS",
@@ -162,7 +162,7 @@
   ]
  },
  "integrity": {
-  "snapshot_id": "sha256:99b31adea84a7ff11b1d5d9b3cea5d1014fa4c41513ae6d89b6a905c3f449681",
+  "snapshot_id": "sha256:c83897da7100cb6c89535fb8446f50630a4b1405d9c170b90b03872f49c755c7",
   "algorithm": "SHA-256 of canonical UTF-8 JSON for data.games (sorted object keys, no insignificant whitespace).",
   "rows": 272,
   "regular_season_rows": 272
@@ -3481,9 +3481,9 @@
     "divisional": false,
     "away_rest_days": 7,
     "home_rest_days": 7,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 13,
+    "home_score": 27
    },
    {
     "game_id": "2026_14_CHI_MIA",
@@ -3498,9 +3498,9 @@
     "divisional": false,
     "away_rest_days": 7,
     "home_rest_days": 7,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 29,
+    "home_score": 23
    },
    {
     "game_id": "2026_14_DEN_NYJ",
@@ -3515,9 +3515,9 @@
     "divisional": false,
     "away_rest_days": 7,
     "home_rest_days": 14,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 24,
+    "home_score": 22
    },
    {
     "game_id": "2026_14_HOU_WAS",
@@ -3532,9 +3532,9 @@
     "divisional": false,
     "away_rest_days": 7,
     "home_rest_days": 7,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 19,
+    "home_score": 22
    },
    {
     "game_id": "2026_14_IND_PHI",
@@ -3549,9 +3549,9 @@
     "divisional": false,
     "away_rest_days": 14,
     "home_rest_days": 7,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 27,
+    "home_score": 0
    },
    {
     "game_id": "2026_14_NO_CAR",
@@ -3566,9 +3566,9 @@
     "divisional": true,
     "away_rest_days": 7,
     "home_rest_days": 7,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 35,
+    "home_score": 52
    },
    {
     "game_id": "2026_14_TB_BAL",
@@ -3583,9 +3583,9 @@
     "divisional": false,
     "away_rest_days": 7,
     "home_rest_days": 14,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 33,
+    "home_score": 32
    },
    {
     "game_id": "2026_14_TEN_DET",
@@ -3600,9 +3600,9 @@
     "divisional": false,
     "away_rest_days": 7,
     "home_rest_days": 7,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 24,
+    "home_score": 31
    },
    {
     "game_id": "2026_14_LAC_LV",
@@ -3617,9 +3617,9 @@
     "divisional": true,
     "away_rest_days": 7,
     "home_rest_days": 14,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 41,
+    "home_score": 18
    },
    {
     "game_id": "2026_14_KC_CIN",
@@ -3651,9 +3651,9 @@
     "divisional": true,
     "away_rest_days": 10,
     "home_rest_days": 7,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 12,
+    "home_score": 27
    },
    {
     "game_id": "2026_14_NYG_SEA",
@@ -3668,9 +3668,9 @@
     "divisional": false,
     "away_rest_days": 7,
     "home_rest_days": 6,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 10,
+    "home_score": 38
    },
    {
     "game_id": "2026_14_BUF_GB",
@@ -4797,6 +4797,6 @@
   ]
  },
  "tier_meaning": "Pup — live and useful, not yet validated. It may compute real answers and still have open questions about calibration, assumptions, data quality or edge. Everything starts here.",
- "built": "2026-12-11",
+ "built": "2026-12-14",
  "canonical_url": "https://datadawgs216.com/data/nfl-schedule.json"
 }
