@@ -337,16 +337,16 @@
     "path": "/data/models.json",
     "url": "https://datadawgs216.com/data/models.json",
     "bytes": 3930,
-    "as_of": "2026-12-14",
-    "sha256": "b0197b8eb5800082c8ff172076e153ba15b7e9ada0a39592ee04042f37752538",
+    "as_of": "2026-12-15",
+    "sha256": "3bc58a4cb2dffadf91d014b274e7fbac4145bf5192cded390d60213907d945a7",
     "note": "Survivor uses nfelo published probabilities or nfelo-season-v1, not the legacy margin model below. The margin model is a linear Elo-to-points map with a normal residual — it is deliberately simple and its residual SD (13.18) is larger than most people intuit, which is the whole point."
    },
    {
     "path": "/data/nfelo.json",
     "url": "https://datadawgs216.com/data/nfelo.json",
-    "bytes": 225381,
-    "as_of": "2026-12-14",
-    "sha256": "db65c1b6a3a41cb564664ce7b436d5a179a8ad89f84b975e36f695a6773f6d0e",
+    "bytes": 225385,
+    "as_of": "2026-12-15",
+    "sha256": "0075c681b73fccd7ba8b6218bed09940423144adb7f812583073cbee57bf138e",
     "note": "Backtest figures span 2009-2025 and OVERLAP the model's own optimisation window, so they are in-sample-ish and should not be read as out-of-sample skill. nfelo straight-up 0.6674 vs market 0.6677 over n=4053 is a difference well inside noise (SE 0.20 pp)."
    },
    {
@@ -441,8 +441,8 @@
     "path": "/data/survivor.json",
     "url": "https://datadawgs216.com/data/survivor.json",
     "bytes": 121167,
-    "as_of": "2026-12-14",
-    "sha256": "35c12eb9b9f3c7c2370a064b79d0959526ad36f1f52a21f34739f0a572d07b0b",
+    "as_of": "2026-12-15",
+    "sha256": "012a1be25f704f147d6130a15f0593ca9326cf325bbcd0be3200bb4e72bd68e9",
     "note": "Full 2026 schedule with per-game win probabilities. `src` says where each probability came from: \"nfelo\" = published nfelo forecast without an extra blend; \"nfelo-season\" = nfelo pre-market calculation with current team/QB strength and game-specific HFA. Ownership is modelled, not observed."
    },
    {
