@@ -4306,7 +4306,7 @@ TIERS: Pup = live and useful but not yet validated. Working Dawg = it survived a
 <div class="card" id="gradeCard" style="display:none">
   <h2 class="bz">Grade the week</h2>
   <div class="row"><button class="btn" id="autoGrade">Pull results</button>
-    <span class="tm">NFL and CFB scores come from the Worker's scheduled cache. Props and closing prices are the only manual bits.</span></div>
+    <span class="tm">NFL, CFB, NHL and college basketball scores come from the Worker's scheduled cache. Props and closing prices are the only manual bits.</span></div>
   <div class="err" id="gerr"></div>
   <!-- ⚠️ The per-leg editor used to live here. Result, closing price and CLV are settled
        in Manager Override now — one panel, one place, and the button that names the bozo
@@ -4762,7 +4762,8 @@ async function fetchScores(sport){
     adopt(j);
     if(j && Array.isArray(j.games)) return j.games.filter(inWeekWindow);
   }catch(e){ /* fall through to ESPN */ }
-  const url = `https://site.api.espn.com/apis/site/v2/sports/${ESPN_PATH[sport]}/scoreboard?dates=${dateRange()}&limit=400`;
+  // groups=50 is Division I: without it ESPN's college basketball board is its featured games only.
+  const url = `https://site.api.espn.com/apis/site/v2/sports/${ESPN_PATH[sport]}/scoreboard?dates=${dateRange()}&limit=400${sport==='cbb'?'&groups=50':''}`;
   try{
     const r = await fetch(url);
     if(!r.ok) throw new Error('ESPN '+r.status);

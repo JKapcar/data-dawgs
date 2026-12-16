@@ -1807,7 +1807,15 @@ export default {
         return { error: String((e && e.message) || e) };
       });
       if (ctx && ctx.waitUntil) ctx.waitUntil(nhlRun);
-      const gradeRun = Promise.all([scoresRun, nhlRun]).then(() => runBozoAutoGrade(env, tickMs))
+      // Men's college basketball: the same ESPN adapter, its own doc and lasterror key.
+      const cbbRun = runBozoCbbSchedule(env, tickMs).catch(async e => {
+        const kv = cfbMarketKV(env);
+        if (kv) await kv.put("bozo:cbb:lasterror",
+          JSON.stringify({ at: new Date().toISOString(), error: String((e && e.message) || e) }));
+        return { error: String((e && e.message) || e) };
+      });
+      if (ctx && ctx.waitUntil) ctx.waitUntil(cbbRun);
+      const gradeRun = Promise.all([scoresRun, nhlRun, cbbRun]).then(() => runBozoAutoGrade(env, tickMs))
         .catch(async e => {
           const kv = cfbMarketKV(env);
           if (kv) await kv.put("bozo:autograde:lasterror",
@@ -1821,7 +1829,7 @@ export default {
         opsTrack(ctx, env, "bozo:close", tickMs, closeRun);
         const bozo = await closeRun;
         return { ...bozo, forecast: await forecastRun, scores: await scoresRun,
-          nearCloses: await nearCloseRun, pacer: await pacerRun, nhl: await nhlRun, autograde: await gradeRun };
+          nearCloses: await nearCloseRun, pacer: await pacerRun, nhl: await nhlRun, cbb: await cbbRun, autograde: await gradeRun };
       } catch (e) {
         const kv = cfbMarketKV(env);
         if (kv) await kv.put("bozo:close:lasterror",
@@ -2350,7 +2358,7 @@ async function handleScores(url, env, cors) {
   const week = weekRaw != null && weekRaw !== "" ? Number(weekRaw) : null;
   if (!BOZO_GRADEABLE_SPORTS.has(sport))
     return json({ error: "sport_not_gradeable", sport,
-      detail: "NFL, CFB and NHL are the only sports with a Worker-reachable schedule adapter." }, 422, cors);
+      detail: "NFL, CFB, NHL and men's college basketball (cbb) are the only sports with a Worker-reachable schedule adapter." }, 422, cors);
   let doc;
   try { doc = await bozoScheduleDoc(env, sport, SEASON); }
   catch (e) { return json({ error: "scores unavailable", detail: e.message }, 503, cors); }
@@ -8063,7 +8071,10 @@ const SEASON = 2026;
    block below). It carries ESPN's final, which already counts overtime and the shootout
    the way DraftKings settles game lines: OT goals count, and the shootout adds one goal to
    the winner. ESPN is the only NHL source, so its final is the official one here. */
-const BOZO_GRADEABLE_SPORTS = new Set(["nfl", "cfb", "nhl"]);
+/* Men's college basketball (Dec 2026): schedule:cbb:<season> is built the same way, from
+   ESPN's public D-I scoreboard by runBozoCbbSchedule (see the CBB block below). ESPN's
+   final includes overtime, as DraftKings settles college basketball game lines. */
+const BOZO_GRADEABLE_SPORTS = new Set(["nfl", "cfb", "nhl", "cbb"]);
 const BOZO_SCHEDULE_SOURCE = Object.freeze({
   nfl: "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
   cfb: "https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/schedules/csv/cfb_schedules_2026.csv",
@@ -8323,11 +8334,14 @@ function bozoNormalizeNhlScoreboard(raw, observedAt, via = "site") {
   return games;
 }
 
-async function runBozoNhlSchedule(env, nowMs = Date.now(), season = SEASON,
+/* The ESPN daily-scoreboard schedule runner, shared by NHL and men's college basketball.
+   `cfg` carries the sport's ESPN path, its normalizer and its cadence and budget; the doc
+   shape, the final-means-final rule and the host block are the same for both. */
+async function runBozoEspnDailySchedule(env, cfg, nowMs = Date.now(), season = SEASON,
     fetcher = (typeof fetch === "function" ? fetch : null)) {
   if (!env || !env.RL) throw new Error("schedule KV is not configured");
   if (!fetcher) return { skipped: "no_fetch" };
-  const key = bozoScheduleKey("nhl", season);
+  const key = bozoScheduleKey(cfg.sport, season);
   let prev = null;
   try { prev = await env.RL.get(key, "json"); } catch { prev = null; }
   prev = prev || {};
@@ -8338,31 +8352,31 @@ async function runBozoNhlSchedule(env, nowMs = Date.now(), season = SEASON,
 
   const today = bozoEasternDate(nowIso);
   const wanted = new Set();
-  for (let d = -1; d <= 4; d++) wanted.add(bozoNhlShiftDate(today, d));
+  for (let d = cfg.daysBack; d <= cfg.daysAhead; d++) wanted.add(bozoNhlShiftDate(today, d));
   const dueDates = new Set();
   for (const g of byId.values()) {
     if (g.completed) continue;
     const age = nowMs - Date.parse(g.startsAt || "");
-    if (!Number.isFinite(age) || age > BOZO_NHL_GIVE_UP_MS || /POSTPON|CANCEL/i.test(g.status || "")) continue;
-    if (age >= BOZO_NHL_DUE_AFTER_MS && g.localDate) { dueDates.add(g.localDate); wanted.add(g.localDate); }
+    if (!Number.isFinite(age) || age > cfg.giveUpMs || /POSTPON|CANCEL/i.test(g.status || "")) continue;
+    if (age >= cfg.dueAfterMs && g.localDate) { dueDates.add(g.localDate); wanted.add(g.localDate); }
   }
   const age = d => nowMs - (Date.parse(dates[bozoNhlCompact(d)] || "") || 0);
   const queue = [...wanted].filter(d => {
     if (!dates[bozoNhlCompact(d)]) return true;
-    return dueDates.has(d) ? age(d) >= BOZO_NHL_FAST_MS : age(d) >= BOZO_NHL_SLOW_MS;
+    return dueDates.has(d) ? age(d) >= cfg.fastMs : age(d) >= cfg.slowMs;
   }).sort((a, b) => (dueDates.has(b) - dueDates.has(a)) || (age(b) - age(a)) || (a < b ? -1 : 1))
-    .slice(0, BOZO_NHL_MAX_DATES);
+    .slice(0, cfg.maxDates);
   if (!queue.length) return { skipped: "fresh", games: byId.size };
 
   let read = 0, error = null, httpStatus = null, via = null;
-  const spend = () => calls.n < BOZO_NHL_DAILY_CAP && ++calls.n > 0;
+  const spend = () => calls.n < cfg.dailyCap && ++calls.n > 0;
   for (const d of queue) {
     for (const [name, host] of BOZO_NHL_HOSTS) {
       if (Date.parse((hosts[name] || {}).blockedUntil || "") > nowMs) continue;
-      const url = `${host}/apis/site/v2/sports/hockey/nhl/scoreboard?dates=${bozoNhlCompact(d)}&limit=100`;
+      const url = `${host}/apis/site/v2/sports/${cfg.path}/scoreboard?dates=${bozoNhlCompact(d)}&${cfg.query}`;
       try {
         const raw = await bozoEspnGet(fetcher, url, spend);
-        const rows = bozoNormalizeNhlScoreboard(raw, nowIso, name);
+        const rows = cfg.normalize(raw, nowIso, name);
         for (const row of rows) {
           const old = byId.get(row.espnEventId);
           // FINAL MEANS FINAL: a later non-final read never un-grades a stored final.
@@ -8381,16 +8395,136 @@ async function runBozoNhlSchedule(env, nowMs = Date.now(), season = SEASON,
       }
     }
   }
-  const keepAfter = nowMs - BOZO_NHL_KEEP_MS;
+  const keepAfter = nowMs - cfg.keepMs;
   const games = [...byId.values()].filter(g => !(Date.parse(g.startsAt || "") < keepAfter))
     .sort((a, b) => Date.parse(a.startsAt) - Date.parse(b.startsAt));
   for (const d of Object.keys(dates)) if (Date.parse(dates[d]) < keepAfter) delete dates[d];
-  const doc = { schemaVersion: 1, sport: "nhl", season, source: BOZO_NHL_SOURCE,
+  const doc = { schemaVersion: 1, sport: cfg.sport, season, source: BOZO_NHL_SOURCE,
     fetchedAt: read ? nowIso : (prev.fetchedAt || null), checkedAt: nowIso, via: read ? via : null,
     error: read ? null : (error || "espn_no_request"), httpStatus: read ? null : httpStatus,
     calls, dates, hosts, games };
+  // The team list the registry is built from where no generated seed exists (cbb). Kept
+  // across prunes, since a program's spelling does not expire with its last game.
+  if (cfg.collectTeams) doc.teams = bozoMergeScheduleTeams(prev.teams, games);
   await env.RL.put(key, JSON.stringify(doc));
   return { read, games: games.length, error: doc.error, via: doc.via };
+}
+
+const BOZO_NHL_SCHEDULE = Object.freeze({
+  sport: "nhl", path: "hockey/nhl", query: "limit=100",
+  normalize: (raw, observedAt, via) => bozoNormalizeNhlScoreboard(raw, observedAt, via),
+  daysBack: -1, daysAhead: 4, maxDates: BOZO_NHL_MAX_DATES, dailyCap: BOZO_NHL_DAILY_CAP,
+  dueAfterMs: BOZO_NHL_DUE_AFTER_MS, giveUpMs: BOZO_NHL_GIVE_UP_MS,
+  fastMs: BOZO_NHL_FAST_MS, slowMs: BOZO_NHL_SLOW_MS, keepMs: BOZO_NHL_KEEP_MS,
+});
+
+async function runBozoNhlSchedule(env, nowMs = Date.now(), season = SEASON,
+    fetcher = (typeof fetch === "function" ? fetch : null)) {
+  return runBozoEspnDailySchedule(env, BOZO_NHL_SCHEDULE, nowMs, season, fetcher);
+}
+
+/* ===================== Men's college basketball schedule + finals (ESPN) =====================
+   schedule:cbb:<season>, the same doc and row shape as NHL, so the week gate,
+   bozoScheduleFindGame, /scores and bozoGradeFromScheduleKv need no CBB branch.
+
+   SOURCE. .../basketball/mens-college-basketball/scoreboard?dates=YYYYMMDD&groups=50&limit=400.
+   ⚠️ groups=50 is Division I. Without it ESPN returns only its featured/Top-25 games, a
+   few dozen of a 150-game Saturday, and a leg on any other game could never be found.
+
+   WHAT COUNTS AS FINAL. bozoEspnIsFinal, exactly as NHL and football. DraftKings settles
+   college basketball sides, moneylines and totals with overtime included, and ESPN's final
+   already includes it. A level final cannot exist in basketball, so one is never stored.
+
+   VOLUME. One request per Eastern date covers every D-I game that day. Dates covered:
+   yesterday through six days ahead, so a board opened on a Tuesday already lists the
+   Monday of the Bozo week. Due dates re-read every tick, others hourly; at most
+   BOZO_CBB_MAX_DATES requests a tick and BOZO_CBB_DAILY_CAP a UTC day. Rows are kept nine
+   days, which covers a Thursday-to-Monday week plus grading slack; a busy fortnight is
+   about 1,500 rows.
+
+   TEAMS. There is no generated CBB seed in bozo-team-registry.mjs (ESPN's D-I list is
+   ~360 programs). The doc keeps every team ESPN has shown it (`teams`, by ESPN id), and
+   bozoTeamRegistry builds the CBB alias table from that, so DraftKings and Odds API
+   spellings ("Duke", "DUKE", "Duke Blue Devils") meet one canonical name. */
+const BOZO_CBB_MAX_DATES = 3;
+const BOZO_CBB_DAILY_CAP = 400;
+const BOZO_CBB_KEEP_MS = 9 * 86400 * 1000;
+
+// ESPN basketball: periods 1 and 2 are halves; 3 and up are overtimes ("Final/OT", "Final/2OT").
+function bozoCbbFinalPeriod(status) {
+  const t = (status && status.type) || {};
+  const text = [t.detail, t.shortDetail, t.description].map(x => String(x || "")).join(" ");
+  const period = Number(status && status.period);
+  if (/\b\d*OT\b|overtime/i.test(text) || period > 2) return "OT";
+  return "REG";
+}
+
+function bozoNormalizeCbbScoreboard(raw, observedAt, via = "site") {
+  const events = raw && Array.isArray(raw.events) ? raw.events : null;
+  if (!events) throw Object.assign(new Error("ESPN CBB scoreboard has no events array"), { espnKind: "invalid_response" });
+  const games = [];
+  for (const ev of events) {
+    const comp = ev && Array.isArray(ev.competitions) ? ev.competitions[0] : null;
+    if (!comp || !/^\d{1,20}$/.test(String(ev.id || ""))) continue;
+    const homes = (comp.competitors || []).filter(c => c && c.homeAway === "home");
+    const aways = (comp.competitors || []).filter(c => c && c.homeAway === "away");
+    if (homes.length !== 1 || aways.length !== 1) continue;
+    const t = Date.parse(ev.date || comp.date || "");
+    if (!Number.isFinite(t)) continue;
+    const team = x => ({ id: x && x.id != null ? String(x.id) : null,
+      name: String((x && (x.displayName || x.shortDisplayName || x.location)) || ""),
+      abbr: String((x && x.abbreviation) || ""),
+      short: String((x && x.shortDisplayName) || ""), location: String((x && x.location) || "") });
+    const home = team(homes[0].team), away = team(aways[0].team);
+    if (!home.name || !away.name) continue;
+    const status = comp.status || ev.status || {};
+    const type = status.type || {};
+    const startsAt = new Date(t).toISOString();
+    let completed = bozoEspnIsFinal(type);
+    let homeScore = null, awayScore = null, finalPeriod = null;
+    if (completed) {
+      homeScore = bozoEspnScore(homes[0].score);
+      awayScore = bozoEspnScore(aways[0].score);
+      finalPeriod = bozoCbbFinalPeriod(status);
+      if (homeScore === null || awayScore === null || homeScore === awayScore) {
+        completed = false; homeScore = null; awayScore = null; finalPeriod = null;
+      }
+    }
+    games.push({
+      espnEventId: String(ev.id), canonicalKey: bozoCanonicalScheduleKey("cbb", away.name, home.name, startsAt),
+      startsAt, localDate: bozoEasternDate(startsAt), week: null,
+      seasonType: ev.season && ev.season.type != null ? String(ev.season.type) : null,
+      status: String(type.name || ""), completed, finalPeriod,
+      neutralSite: comp.neutralSite === true,
+      away, home, awayScore, homeScore,
+      scoreSource: completed ? BOZO_NHL_SOURCE : null, scoreObservedAt: completed ? observedAt : null, via,
+    });
+  }
+  return games;
+}
+
+// ESPN id → the four spellings the registry indexes. Newest read wins for a team.
+function bozoMergeScheduleTeams(previous, games) {
+  const out = { ...(previous && typeof previous === "object" ? previous : {}) };
+  for (const g of games || []) for (const x of [g.away, g.home]) {
+    if (!x || !x.id || !x.name) continue;
+    out[x.id] = { abbreviation: x.abbr || "", displayName: x.name,
+      shortDisplayName: x.short || "", location: x.location || "" };
+  }
+  return out;
+}
+
+const BOZO_CBB_SCHEDULE = Object.freeze({
+  sport: "cbb", path: "basketball/mens-college-basketball", query: "groups=50&limit=400",
+  normalize: (raw, observedAt, via) => bozoNormalizeCbbScoreboard(raw, observedAt, via),
+  daysBack: -1, daysAhead: 6, maxDates: BOZO_CBB_MAX_DATES, dailyCap: BOZO_CBB_DAILY_CAP,
+  dueAfterMs: BOZO_NHL_DUE_AFTER_MS, giveUpMs: BOZO_NHL_GIVE_UP_MS,
+  fastMs: BOZO_NHL_FAST_MS, slowMs: BOZO_NHL_SLOW_MS, keepMs: BOZO_CBB_KEEP_MS, collectTeams: true,
+});
+
+async function runBozoCbbSchedule(env, nowMs = Date.now(), season = SEASON,
+    fetcher = (typeof fetch === "function" ? fetch : null)) {
+  return runBozoEspnDailySchedule(env, BOZO_CBB_SCHEDULE, nowMs, season, fetcher);
 }
 
 // Bozo week N is NFL regular-season week N. The date window is the inclusive Eastern
@@ -8530,7 +8664,17 @@ function bozoScheduleFindGame(doc, pick) {
   const startsAt = pick.startsAt || pick.commenceTime;
   if (parts.length !== 2 || isNaN(Date.parse(startsAt || ""))) return null;
   const wanted = bozoCanonicalScheduleKey(pick.sport, parts[0], parts[1], startsAt);
-  return games.find(g => g.canonicalKey === wanted) || null;
+  const keyed = games.find(g => g.canonicalKey === wanted);
+  if (keyed) return keyed;
+  // Sports with no generated seed (cbb) key games by ESPN's full names, so a leg typed with
+  // abbreviations ("UNC @ DUKE") misses the key. Match both teams by any name ESPN gave them,
+  // on the same date, and only when exactly one game fits.
+  const day = new Date(startsAt).toISOString().slice(0, 10);
+  const names = t => [t?.abbr, t?.name, t?.short, t?.location].map(v => bzNorm(v)).filter(Boolean);
+  const [a, h] = parts.map(x => bzNorm(x));
+  const fits = games.filter(g => String(g.startsAt || "").slice(0, 10) === day
+    && names(g.away).includes(a) && names(g.home).includes(h));
+  return fits.length === 1 ? fits[0] : null;
 }
 
 const ledgerKey = (season, week, playerKey) => `${season}-w${week}-${playerKey}`;
@@ -8847,11 +8991,14 @@ const BOZO_TEAM_SEED_EXCLUDED = Object.freeze({
 const BOZO_TEAM_REGISTRY_VERSION = 3;
 const BOZO_TEAM_REGISTRY_TTL = 7 * 24 * 60 * 60;
 
-function bozoBuildTeamRegistry(sport) {
+function bozoBuildTeamRegistry(sport, observedTeams = null) {
   const excluded = BOZO_TEAM_SEED_EXCLUDED[sport];
   let rows = ((BOZO_ESPN_TEAM_SEED.sports || {})[sport] || [])
     .filter(team => !(excluded && excluded.has(String(team.id))));
   if (sport === "nhl" && !rows.length) rows = BOZO_NHL_TEAMS;
+  // CBB has no generated seed: its rows are the teams the ESPN schedule doc has observed.
+  if (!rows.length && observedTeams && typeof observedTeams === "object")
+    rows = Object.entries(observedTeams).map(([id, t]) => ({ id, ...t }));
   const aliases = Object.create(null);
   const ambiguous = new Set();
   const add = (value, canonical) => {
@@ -8885,8 +9032,16 @@ function bozoBuildTeamRegistry(sport) {
 }
 
 async function bozoTeamRegistry(env, sport) {
-  const built = bozoBuildTeamRegistry(sport);
+  let built = bozoBuildTeamRegistry(sport);
   const kv = env && env.RL;
+  // No seed for this sport: build from the teams its ESPN schedule doc has seen. Not cached
+  // under the seed's key — the list grows as new programs appear, and it is one KV read.
+  if (!built.teamCount && kv) {
+    let doc = null;
+    try { doc = await bozoScheduleDoc(env, sport, SEASON); } catch { doc = null; }
+    if (doc && doc.teams) built = bozoBuildTeamRegistry(sport, doc.teams);
+    return built.aliases;
+  }
   if (!kv || !built.teamCount) return built.aliases;
   const key = `bozo:team-registry:v${BOZO_TEAM_REGISTRY_VERSION}:${built.sourceAsOf}:${sport}`;
   try {
@@ -9477,7 +9632,8 @@ function bozoCanonicalKey(sport, event, registry) {
 
 // The already-configured paid account supplies exact DraftKings game markets. SGO
 // remains the fallback for missing quotes and unsupported markets (props/periods).
-const BOZO_ODDS_API_SPORT = {nfl:"americanfootball_nfl", cfb:"americanfootball_ncaaf"};
+// basketball_ncaab: the T-30 fallback only, after ESPN's free DraftKings line misses.
+const BOZO_ODDS_API_SPORT = {nfl:"americanfootball_nfl", cfb:"americanfootball_ncaaf", cbb:"basketball_ncaab"};
 function bozoOddsApiMarkets(p) {
   if (!BOZO_ODDS_API_SPORT[p.sport] || bozoPeriodOf(p) !== "game") return null;
   return ({ml:["h2h"], spread:["spreads","alternate_spreads"], total:["totals","alternate_totals"]})[p.mkt] || null;
@@ -9663,8 +9819,8 @@ async function bozoOddsApiCapture(env,p,registry,options = {}) {
    is stamped with OUR fetch time and kept only pregame, and it is the main number only, so
    a leg at an alternate number never matches it. */
 const BOZO_ESPN_ODDS_HOST = "https://sports.core.api.espn.com";
-const BOZO_ESPN_ODDS_LEAGUE = {nfl:"nfl", cfb:"college-football", nhl:"nhl"};
-const BOZO_ESPN_ODDS_GROUP = {nfl:"football", cfb:"football", nhl:"hockey"};
+const BOZO_ESPN_ODDS_LEAGUE = {nfl:"nfl", cfb:"college-football", nhl:"nhl", cbb:"mens-college-basketball"};
+const BOZO_ESPN_ODDS_GROUP = {nfl:"football", cfb:"football", nhl:"hockey", cbb:"basketball"};
 const BOZO_ESPN_DK_PROVIDER = "100";
 const bozoEspnOddsSupports = p => !!BOZO_ESPN_ODDS_LEAGUE[p.sport] && bozoPeriodOf(p) === "game" &&
   ["ml","spread","total"].includes(p.mkt) && /^\d{5,12}$/.test(String(p.espnEventId || p.eventId || ""));
@@ -11325,7 +11481,9 @@ async function bozoCloseGaps(request, url, env, cors) {
 function bozoScheduledTeamSide(pick, game) {
   const registry = bozoBuildTeamRegistry(pick.sport).aliases;
   const side = bozoTeamNorm(pick.side, registry);
-  const matches = team => [team?.abbr, team?.name].some(v => bozoTeamNorm(v, registry) === side);
+  // CBB rows also carry ESPN's short name and location ("Duke"), the slip's usual spelling.
+  const matches = team => [team?.abbr, team?.name, team?.short, team?.location]
+    .some(v => v && bozoTeamNorm(v, registry) === side);
   if (matches(game.home)) return "home";
   if (matches(game.away)) return "away";
   // The stored matchup is always away @ home. This is a final compatibility belt for
@@ -27388,7 +27546,7 @@ const MCP_TOOLS = [
     title: "Live scores",
     catalog: "core",
     readOnlyHint: true,
-    description: "NFL/CFB/NHL schedule and scores (sport + optional YYYYMMDD dates). NHL is ESPN's public NHL scoreboard only (schedule and finals, refreshed on the five-minute tick; finals include OT and the shootout goal, as DraftKings settles game lines). The NFL/CFB schedule is the Worker's nflverse/cfbfastR cache; games the schedule has not finalized are overlaid from ESPN's public scoreboard (scoreSource espn; completed games only, never in-progress scores), refreshed every 5 minutes while a game is due; no paid score feed is used. An official nflverse/cfbfastR final always wins over ESPN. Each game names its scoreSource and scoreObservedAt; `feeds` reports each feed's freshness and any refresh error (feeds.live is ESPN). Other sports fail until an adapter exists.",
+    description: "NFL/CFB/NHL/CBB schedule and scores (sport + optional YYYYMMDD dates; cbb is men's college basketball, Division I). NHL and CBB are ESPN's public scoreboards only (schedule and finals, refreshed on the five-minute tick; NHL finals include OT and the shootout goal, CBB finals include overtime, as DraftKings settles game lines). The NFL/CFB schedule is the Worker's nflverse/cfbfastR cache; games the schedule has not finalized are overlaid from ESPN's public scoreboard (scoreSource espn; completed games only, never in-progress scores), refreshed every 5 minutes while a game is due; no paid score feed is used. An official nflverse/cfbfastR final always wins over ESPN. Each game names its scoreSource and scoreObservedAt; `feeds` reports each feed's freshness and any refresh error (feeds.live is ESPN). Other sports fail until an adapter exists.",
     inputSchema: {
       type: "object",
       properties: {
