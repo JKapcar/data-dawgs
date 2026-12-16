@@ -219,3 +219,20 @@ test('Worker and page both gate on the current Bozo week', () => {
   assert.match(page, /inWeekWindow/);
   assert.match(page, /no games in this Bozo week/);
 });
+
+test('2026 Week 15 opens a day early, Wed Dec 16, for non-NFL legs', () => {
+  const doc = { games: [
+    { espnEventId: 'w15a', week: 15, seasonType: 'REG', localDate: '2026-12-17', startsAt: '2026-12-18T01:15:00.000Z',
+      away: { abbr: 'A', name: 'A' }, home: { abbr: 'B', name: 'B' } },
+    { espnEventId: 'w15b', week: 15, seasonType: 'REG', localDate: '2026-12-21', startsAt: '2026-12-22T01:15:00.000Z',
+      away: { abbr: 'C', name: 'C' }, home: { abbr: 'D', name: 'D' } },
+  ] };
+  const w = api.bozoNflWeekWindow(doc, 15, 2026);
+  assert.equal(w.loDate, '2026-12-16');
+  assert.equal(w.hiDate, '2026-12-21');
+  const gate = { week: 15, window: w, docs: {} };
+  assert.equal(api.bozoWeekGateError({ sport: 'nhl', game: 'SJ @ VGK', startsAt: '2026-12-17T03:10:00.000Z' }, gate), null);
+  assert.match(api.bozoWeekGateError({ sport: 'nhl', game: 'X @ Y', startsAt: '2026-12-16T03:10:00.000Z' }, gate), /^out_of_week/);
+  // Another season's Week 15 keeps the schedule-derived start.
+  assert.equal(api.bozoNflWeekWindow(doc, 15, 2027).loDate, '2026-12-17');
+});
