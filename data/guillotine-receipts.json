@@ -4959,7 +4959,7 @@
       "feed_sha256": "ab834c6b9ba7f67894b7b6649b71bb7f03915087933bdc1ae5d88ac7091407b1",
       "lineup_sha256": "59fb10c2a07f0f95231e127312cf685a8845f0de6ff07e162bfc7af08dd53325",
       "n": 10000,
-      "status": "pending",
+      "status": "graded",
       "chop_line": 106.2,
       "rows": [
         {
@@ -5012,7 +5012,32 @@
           "draft_position": 11,
           "prior_season_points": 1417.66
         }
-      ]
+      ],
+      "graded_at": "2026-12-16T18:56:21.217Z",
+      "chopped_rid": 7,
+      "actual_scores": [
+        {
+          "rid": 7,
+          "points": 116.68
+        },
+        {
+          "rid": 5,
+          "points": 140.46
+        },
+        {
+          "rid": 1,
+          "points": 149.24
+        },
+        {
+          "rid": 2,
+          "points": 154.98
+        },
+        {
+          "rid": 3,
+          "points": 137.18
+        }
+      ],
+      "brier": 1.09471458
     },
     {
       "receipt_id": "1389344040964599808:2026:14",
@@ -5026,7 +5051,7 @@
       "feed_sha256": "ab834c6b9ba7f67894b7b6649b71bb7f03915087933bdc1ae5d88ac7091407b1",
       "lineup_sha256": "55dd262b4a34ed3ba629caf92cb92822c7e92bacede95290ff5e8a50e47e150e",
       "n": 10000,
-      "status": "pending",
+      "status": "graded",
       "chop_line": 89.87,
       "rows": [
         {
@@ -5079,7 +5104,32 @@
           "draft_position": 16,
           "prior_season_points": 1355.14
         }
-      ]
+      ],
+      "graded_at": "2026-12-16T18:56:21.217Z",
+      "chopped_rid": 13,
+      "actual_scores": [
+        {
+          "rid": 13,
+          "points": 98.88
+        },
+        {
+          "rid": 3,
+          "points": 120.82
+        },
+        {
+          "rid": 14,
+          "points": 115.58
+        },
+        {
+          "rid": 17,
+          "points": 137.26
+        },
+        {
+          "rid": 11,
+          "points": 132.34
+        }
+      ],
+      "brier": 1.12456558
     }
   ]
 }
