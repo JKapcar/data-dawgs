@@ -2,7 +2,7 @@
  "source_page": "/survivor.html",
  "tier": "labs",
  "graded": false,
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "source": "nfelo published forecasts and nfelo-season-v1 parameters; legacy margin diagnostics retained for provenance.",
  "note": "Survivor uses nfelo published probabilities or nfelo-season-v1, not the legacy margin model below. The margin model is a linear Elo-to-points map with a normal residual — it is deliberately simple and its residual SD (13.18) is larger than most people intuit, which is the whole point.",
  "data": {
@@ -65,13 +65,13 @@
      }
     },
     "compatibility": {
-     "forecasts_checked": 208,
+     "forecasts_checked": 224,
      "rating_qb_tolerance": 0.000001
     },
     "z": 401.62,
     "qb_weight": 1,
-    "hfa_sha": "7253b1e7852b1ef23cd5e256b1742449c2b4fecc",
-    "hfa_committed_at": "2026-12-09T23:19:34-08:00",
+    "hfa_sha": "c7e771b3ea94543ee15654145a4eb6d6347f79ee",
+    "hfa_committed_at": "2026-12-16T03:15:57Z",
     "assumption": "Data Dawgs-owned extrapolation with frozen retained z=401.62 and qb_weight=1 (2026-11-11), not current upstream configuration or an official nfelo forecast. Current base team strength and QB adjustments held fixed for future games; game-specific HFA from nfelohfa. No extra market regression."
    },
    "defaults": {
@@ -93,11 +93,11 @@
   },
   "nfelo_reference": {
    "version": "4.3.1",
-   "commit": "d07bd95f",
+   "commit": "1fd7ace0",
    "repo": "greerreNFL/nfelo"
   }
  },
  "tier_meaning": "Pup — live and useful, not yet validated. It may compute real answers and still have open questions about calibration, assumptions, data quality or edge. Everything starts here.",
- "built": "2026-12-15",
+ "built": "2026-12-16",
  "canonical_url": "https://datadawgs216.com/data/models.json"
 }
