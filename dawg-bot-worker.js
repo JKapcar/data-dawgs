@@ -8539,7 +8539,14 @@ function bozoEasternDate(iso) {
   }).format(new Date(t));
 }
 
-function bozoNflWeekWindow(nflDoc, week) {
+// Owner-set early opens, keyed "season:week". Only the first Eastern gameday moves, so
+// non-NFL legs on that day become pickable; NFL legs still gate on their week number.
+// 2026 Week 15: Kap opened the board Wed Dec 16 for that night's NHL and CFB games.
+const BOZO_WEEK_OPEN_OVERRIDES = Object.freeze({
+  "2026:15": "2026-12-16",
+});
+
+function bozoNflWeekWindow(nflDoc, week, season = SEASON) {
   const wk = Number(week);
   if (!Number.isFinite(wk) || wk < 1) return null;
   const games = ((nflDoc && nflDoc.games) || []).filter(g =>
@@ -8557,6 +8564,8 @@ function bozoNflWeekWindow(nflDoc, week) {
     }
   }
   if (!loDate || !hiDate) return null;
+  const earlyOpen = BOZO_WEEK_OPEN_OVERRIDES[String(season) + ":" + wk];
+  if (earlyOpen && earlyOpen < loDate) loDate = earlyOpen;
   return {
     week: wk, loDate, hiDate,
     startMs: Number.isFinite(startMs) ? startMs : null,
@@ -8613,7 +8622,7 @@ async function bozoWeekGate(env, state) {
   try { cfbDoc = await bozoScheduleDoc(env, "cfb", season); } catch { cfbDoc = null; }
   return {
     week, season,
-    window: bozoNflWeekWindow(nflDoc, week),
+    window: bozoNflWeekWindow(nflDoc, week, season),
     docs: { nfl: nflDoc, cfb: cfbDoc },
   };
 }
