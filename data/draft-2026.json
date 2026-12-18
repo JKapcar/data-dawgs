@@ -7063,7 +7063,7 @@
     "par_delta": 0.98,
     "internal_games": 2,
     "sd_sim": 4.71,
-    "sd_model": 1.663,
+    "sd_model": 1.657,
     "picks_remaining": 0
    },
    "Rob": {
@@ -7081,7 +7081,7 @@
     "par_delta": 1.63,
     "internal_games": 3,
     "sd_sim": 4.55,
-    "sd_model": 1.529,
+    "sd_model": 1.484,
     "picks_remaining": 0
    },
    "Kevin": {
@@ -7099,7 +7099,7 @@
     "par_delta": -0.63,
     "internal_games": 4,
     "sd_sim": 4.62,
-    "sd_model": 1.324,
+    "sd_model": 1.33,
     "picks_remaining": 0
    },
    "Chris": {
@@ -7135,7 +7135,7 @@
     "par_delta": 1.59,
     "internal_games": 1,
     "sd_sim": 4.7,
-    "sd_model": 1.671,
+    "sd_model": 1.633,
     "picks_remaining": 0
    },
    "Kap": {
@@ -7153,7 +7153,7 @@
     "par_delta": 2.78,
     "internal_games": 3,
     "sd_sim": 4.76,
-    "sd_model": 1.422,
+    "sd_model": 1.423,
     "picks_remaining": 0
    },
    "Jared": {
@@ -7171,7 +7171,7 @@
     "par_delta": -0.33,
     "internal_games": 3,
     "sd_sim": 4.46,
-    "sd_model": 1.431,
+    "sd_model": 1.424,
     "picks_remaining": 0
    },
    "Alan": {
@@ -7189,7 +7189,7 @@
     "par_delta": -4.15,
     "internal_games": 2,
     "sd_sim": 5.08,
-    "sd_model": 1.565,
+    "sd_model": 1.566,
     "picks_remaining": 0
    }
   },
@@ -8282,7 +8282,7 @@
    }
   },
   "diagnostics": {
-   "checked_at_as_of": "2026-12-17",
+   "checked_at_as_of": "2026-12-18",
    "hard_failures": [],
    "checks": [
     {
@@ -8417,8 +8417,8 @@
      "id": "sd_models",
      "label": "Two roster standard deviations, and they disagree",
      "ok": true,
-     "detail": "The upstream simulation and the quadrature-plus-head-to-head calculation sit within 3.52 wins of each other (worst: Alan). They diverge most for rosters with internal games, and the simulation is the smaller of the two — it also draws correlated team strength, which quadrature cannot see. The page shows the simulated figure wherever it exists and says when it is falling back.",
-     "value": 3.515,
+     "detail": "The upstream simulation and the quadrature-plus-head-to-head calculation sit within 3.51 wins of each other (worst: Alan). They diverge most for rosters with internal games, and the simulation is the smaller of the two — it also draws correlated team strength, which quadrature cannot see. The page shows the simulated figure wherever it exists and says when it is falling back.",
+     "value": 3.514,
      "severity": "info"
     }
    ]
