@@ -1,9 +1,9 @@
 {
-  "title": "Dec 18 Bozo Menu · partial weekend refresh · 0 cleared",
+  "title": "Dec 19 Bozo Menu · partial weekend price refresh · 0 cleared",
   "week": "2026-12-14",
-  "revision": 2,
-  "published_at": "2026-12-18T15:40:51.291Z",
-  "retrieved_at": "2026-12-19T14:12:35.978Z",
+  "revision": 3,
+  "published_at": "2026-12-19T15:42:09.456Z",
+  "retrieved_at": "2026-12-19T18:27:37.283Z",
   "status": "published",
   "scope": "Public Data Dawgs research. Saved quotes, not guaranteed current offers. No contest picks submitted.",
   "candidates": [
@@ -185,7 +185,7 @@
       ],
       "sport": "cfb",
       "status": "hold",
-      "quote_state": "On hold"
+      "quote_state": "Started / archived"
     },
     {
       "base": {
@@ -592,20 +592,20 @@
       "base": {
         "book": "DraftKings",
         "line": 56.5,
-        "odds": -105,
-        "quoted_at": "2026-12-18T15:21:00Z"
+        "odds": -114,
+        "quoted_at": "2026-12-19T15:41:00Z"
       },
       "event": "Chicago at Buffalo",
       "id": "w15-chi-buf-u565",
       "kickoff": "2026-12-20T01:20:00Z",
       "market": "total",
       "rank": 20,
-      "reason": "The same full-game total is available in the public comparison. The main price is outside the Bozo band; an alternate needs independent probability and price checks.",
+      "reason": "DraftKings has Under 56.5 at -114. The PFF screen has a different total; do not transfer its projection across thresholds. This main-market price is outside the Bozo band.",
       "result": "pending",
       "selection": "Under 56.5",
       "sources": [
         {
-          "as_of": "2026-12-18T15:21:00Z",
+          "as_of": "2026-12-19T15:41:00Z",
           "name": "BetSharp public odds comparison, DraftKings column",
           "url": "https://betsharp.com/nfl/game/2026-12-19-chicago-bears-at-buffalo-bills"
         }
@@ -619,19 +619,19 @@
         "book": "DraftKings",
         "line": 48.5,
         "odds": -115,
-        "quoted_at": "2026-12-18T15:31:00Z"
+        "quoted_at": "2026-12-19T15:21:00Z"
       },
       "event": "Indianapolis at Tennessee",
       "id": "w15-ind-ten-u485",
       "kickoff": "2026-12-20T18:00:00Z",
       "market": "total",
       "rank": 21,
-      "reason": "DraftKings shows a different threshold from the model screen. Do not transfer a cover estimate between lines; this base price is outside the Bozo band.",
+      "reason": "DraftKings still shows Under 48.5 at -115. The model screen used a different threshold; no alternate or edge is cleared.",
       "result": "pending",
       "selection": "Under 48.5",
       "sources": [
         {
-          "as_of": "2026-12-18T15:31:00Z",
+          "as_of": "2026-12-19T15:21:00Z",
           "name": "BetSharp public odds comparison, DraftKings column",
           "url": "https://betsharp.com/nfl/game/2026-12-20-indianapolis-colts-at-tennessee-titans"
         }
@@ -645,19 +645,19 @@
         "book": "DraftKings",
         "line": 56.5,
         "odds": -120,
-        "quoted_at": "2026-12-18T15:01:00Z"
+        "quoted_at": "2026-12-19T15:31:00Z"
       },
       "event": "Cincinnati at Carolina",
       "id": "w15-cin-car-u565",
       "kickoff": "2026-12-20T18:00:00Z",
       "market": "total",
       "rank": 22,
-      "reason": "The public book comparison shows several total thresholds. Do not equate them; this base price is outside the Bozo band.",
+      "reason": "DraftKings still shows Under 56.5 at -120. This is a price observation, not validation of an eligible alternate.",
       "result": "pending",
       "selection": "Under 56.5",
       "sources": [
         {
-          "as_of": "2026-12-18T15:01:00Z",
+          "as_of": "2026-12-19T15:31:00Z",
           "name": "BetSharp public odds comparison, DraftKings column",
           "url": "https://betsharp.com/nfl/game/2026-12-20-cincinnati-bengals-at-carolina-panthers"
         }
@@ -678,13 +678,18 @@
       "kickoff": "2026-12-21T01:20:00Z",
       "market": "spread",
       "rank": 23,
-      "reason": "Different shops show +3.5 to +4.5. This is a current research snapshot, not a league entry, closing line, or cleared alternate.",
+      "reason": "Archived quote for this exact DraftKings number. The Dec 19 public comparison now shows DraftKings +4.5 at -120, while FanDuel showed +3.5 at -104. Do not carry a probability or price across those lines; no alternate cleared.",
       "result": "pending",
       "selection": "Detroit +3.5",
       "sources": [
         {
           "as_of": "2026-12-18T15:31:00Z",
           "name": "BetSharp public odds comparison, DraftKings column",
+          "url": "https://betsharp.com/nfl/game/2026-12-20-detroit-lions-at-minnesota-vikings"
+        },
+        {
+          "as_of": "2026-12-19T15:32:00Z",
+          "name": "BetSharp current market comparison",
           "url": "https://betsharp.com/nfl/game/2026-12-20-detroit-lions-at-minnesota-vikings"
         }
       ],
@@ -695,20 +700,20 @@
     {
       "base": {
         "book": "DraftKings",
-        "odds": 171,
-        "quoted_at": "2026-12-18T15:31:00Z"
+        "odds": 172,
+        "quoted_at": "2026-12-19T15:32:00Z"
       },
       "event": "Detroit at Minnesota",
       "id": "w15-det-min-detml",
       "kickoff": "2026-12-21T01:20:00Z",
       "market": "moneyline",
       "rank": 24,
-      "reason": "Detroit is plus money in the public comparison, outside the Bozo band. Correlated with Detroit spread alternatives; not a separate cleared play.",
+      "reason": "DraftKings shows Detroit +172 on the moneyline. Plus money is outside the Bozo band; this is correlated with the Detroit spread, not a separate cleared play.",
       "result": "pending",
       "selection": "Detroit ML",
       "sources": [
         {
-          "as_of": "2026-12-18T15:31:00Z",
+          "as_of": "2026-12-19T15:32:00Z",
           "name": "BetSharp public odds comparison, DraftKings column",
           "url": "https://betsharp.com/nfl/game/2026-12-20-detroit-lions-at-minnesota-vikings"
         }
@@ -721,9 +726,9 @@
   "published_weeks": [
     {
       "week": "2026-12-14",
-      "title": "Dec 18 Bozo Menu · partial weekend refresh · 0 cleared",
-      "revision": 2,
-      "published_at": "2026-12-18T15:40:51.291Z"
+      "title": "Dec 19 Bozo Menu · partial weekend price refresh · 0 cleared",
+      "revision": 3,
+      "published_at": "2026-12-19T15:42:09.456Z"
     },
     {
       "week": "2026-12-07",
@@ -787,8 +792,8 @@
     }
   ],
   "snapshot": {
-    "checked_at": "2026-12-19T14:12:38.486Z",
+    "checked_at": "2026-12-19T18:27:39.887Z",
     "source": "https://toto.jkapcar4.workers.dev/bozo/menu.json?week=2026-12-14",
-    "notice": "Static copy checked 2026-12-19T14:12:38.486Z. Refresh is attempted hourly; delays or failures can leave this copy behind the publisher. Compare the week, revision and source publication time. These are saved research observations, not live odds or available bets. Holds and scratches are not active recommendations."
+    "notice": "Static copy checked 2026-12-19T18:27:39.887Z. Refresh is attempted hourly; delays or failures can leave this copy behind the publisher. Compare the week, revision and source publication time. These are saved research observations, not live odds or available bets. Holds and scratches are not active recommendations."
   }
 }
