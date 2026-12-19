@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-18",
+ "as_of": "2026-12-19",
  "source": "Data Dawgs public Bozo Menu (Worker /bozo/menu.json) graded against Worker /scores finals and DraftKings near-closes (SportsGameOdds).",
  "tier": "labs",
  "graded": true,
@@ -25,14 +25,14 @@
    "close": "clv_points and close MAE are measured against the DraftKings near-close"
   },
   "menu": {
-   "n_graded": 375,
-   "wins": 231,
-   "losses": 144,
+   "n_graded": 378,
+   "wins": 232,
+   "losses": 146,
    "pushes": 1,
-   "hit_rate": 0.616,
+   "hit_rate": 0.6138,
    "hit_wilson90": [
-    0.574,
-    0.6563
+    0.5719,
+    0.654
    ],
    "clv_points": {
     "n": 45,
@@ -248,14 +248,14 @@
     "verdict": "insufficient (n=5 < 30)"
    },
    "points: 3-5": {
-    "n_graded": 17,
+    "n_graded": 18,
     "wins": 9,
-    "losses": 8,
+    "losses": 9,
     "pushes": 0,
-    "hit_rate": 0.5294,
+    "hit_rate": 0.5,
     "hit_wilson90": [
-     0.3404,
-     0.7104
+     0.3193,
+     0.6807
     ],
     "clv_points": {
      "n": 13,
@@ -265,17 +265,17 @@
      "n": 10,
      "mean": 0.493
     },
-    "verdict": "insufficient (n=17 < 30)"
+    "verdict": "insufficient (n=18 < 30)"
    },
    "points: 5+": {
-    "n_graded": 13,
+    "n_graded": 14,
     "wins": 7,
-    "losses": 6,
+    "losses": 7,
     "pushes": 0,
-    "hit_rate": 0.5385,
+    "hit_rate": 0.5,
     "hit_wilson90": [
-     0.3248,
-     0.7389
+     0.2988,
+     0.7012
     ],
     "clv_points": {
      "n": 9,
@@ -285,17 +285,17 @@
      "n": 5,
      "mean": 0.5195
     },
-    "verdict": "insufficient (n=13 < 30)"
+    "verdict": "insufficient (n=14 < 30)"
    },
    "points: <3": {
-    "n_graded": 25,
-    "wins": 15,
+    "n_graded": 26,
+    "wins": 16,
     "losses": 10,
     "pushes": 0,
-    "hit_rate": 0.6,
+    "hit_rate": 0.6154,
     "hit_wilson90": [
-     0.4368,
-     0.7436
+     0.4548,
+     0.7543
     ],
     "clv_points": {
      "n": 23,
@@ -305,11 +305,11 @@
      "n": 13,
      "mean": 0.5201
     },
-    "verdict": "insufficient (n=25 < 30)"
+    "verdict": "insufficient (n=26 < 30)"
    }
   }
  },
  "tier_meaning": "Pup — live and useful, not yet validated. It may compute real answers and still have open questions about calibration, assumptions, data quality or edge. Everything starts here.",
- "built": "2026-12-18T18:08:29.798Z",
+ "built": "2026-12-19T12:16:36.724Z",
  "canonical_url": "https://datadawgs216.com/data/bozo-menu-scorecard.json"
 }
