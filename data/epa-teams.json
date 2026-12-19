@@ -2,7 +2,7 @@
  "source_page": "/stats.html",
  "tier": "dawg",
  "graded": false,
- "as_of": "2026-12-18",
+ "as_of": "2026-12-19",
  "source": "nflverse play-by-play; current-season completed games refreshed daily, with corrections; historical seasons retain their dated snapshots. See data.coverage for exact games, source hash and timestamps.",
  "note": "Regular season only, plays with a down (excludes kickoffs/XPs/etc). Per-season tables use a 200-dropback minimum for QBs; the pooled table uses 500. 2026 covers Weeks 1-15 ONLY (209 games) — a small sample sensitive to opponent and game script; its QB minimum is the 200 bar prorated to 154 dropbacks. The pooled table spans every season in the snapshot, including the partial one. These are descriptive aggregates, not projections — team EPA is famously unstable year to year, so do not read 2025 as 2026, and do not interpret an incomplete season as a complete season. Dropback EPA counts every dropback including scrambles and penalty-nullified plays and uses play epa, not qb_epa; Rush EPA excludes scrambles and kneels. These will not match nflverse passing_epa / rushing_epa.",
  "field_notes": {
@@ -4687,12 +4687,12 @@
      "WAS": 13
     },
     "through": "2026-12-17",
-    "captured": "2026-12-18",
-    "refreshed_at": "2026-12-18T16:55:42.459200Z",
+    "captured": "2026-12-19",
+    "refreshed_at": "2026-12-19T16:02:47.972257Z",
     "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz",
-    "source_updated": "Fri, 18 Dec 2026 10:01:43 GMT",
-    "source_sha256": "89d5c0f416dc1485bd6ee2634d140426344be95b3008af39ef2354980f1b262b",
-    "schedule_sha256": "e42c8cf949b96a2ccb199e2f770fd13673855e9af0872761691af214d93f0d43",
+    "source_updated": "Sat, 19 Dec 2026 10:01:24 GMT",
+    "source_sha256": "a92541a403a00e1d95d4d7b5d2cf67f1c19353329d00d1ead02c262945d8795e",
+    "schedule_sha256": "a1a433ddf41d4bbb219b6d740406686ba7ea9d2de00e016ef2be1336a28d114b",
     "pending_games": [],
     "refresh_frequency": "daily at 11:43 UTC",
     "note": "Completed games only, including incomplete weeks. Daily published nflverse EPA; not live. Historical seasons retained; current-season corrections incorporated."
@@ -4707,6 +4707,6 @@
   }
  },
  "tier_meaning": "Working Dawg — earned its collar. Evidence survived validation: receipts against a benchmark chosen in advance for forecasters, named sources and reproducible maths for measurement tools.",
- "built": "2026-12-18",
+ "built": "2026-12-19",
  "canonical_url": "https://datadawgs216.com/data/epa-teams.json"
 }
