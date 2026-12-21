@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-20",
+ "as_of": "2026-12-21",
  "source": "Data Dawgs public Bozo Menu (Worker /bozo/menu.json) graded against Worker /scores finals and DraftKings near-closes (SportsGameOdds).",
  "tier": "labs",
  "graded": true,
@@ -16,23 +16,24 @@
    "2026-11-23",
    "2026-11-30",
    "2026-12-07",
-   "2026-12-14"
+   "2026-12-14",
+   "2026-12-21"
   ],
-  "rows_total": 755,
+  "rows_total": 776,
   "benchmarks": {
    "random_hit_rate": 0.5,
    "breakeven_at_minus_110": 0.5238,
    "close": "clv_points and close MAE are measured against the DraftKings near-close"
   },
   "menu": {
-   "n_graded": 381,
+   "n_graded": 382,
    "wins": 233,
-   "losses": 148,
+   "losses": 149,
    "pushes": 1,
-   "hit_rate": 0.6115,
+   "hit_rate": 0.6099,
    "hit_wilson90": [
-    0.5698,
-    0.6517
+    0.5683,
+    0.6501
    ],
    "clv_points": {
     "n": 45,
@@ -288,14 +289,14 @@
     "verdict": "insufficient (n=15 < 30)"
    },
    "points: <3": {
-    "n_graded": 28,
+    "n_graded": 29,
     "wins": 17,
-    "losses": 11,
+    "losses": 12,
     "pushes": 0,
-    "hit_rate": 0.6071,
+    "hit_rate": 0.5862,
     "hit_wilson90": [
-     0.4524,
-     0.743
+     0.4348,
+     0.7229
     ],
     "clv_points": {
      "n": 23,
@@ -305,11 +306,11 @@
      "n": 13,
      "mean": 0.5201
     },
-    "verdict": "insufficient (n=28 < 30)"
+    "verdict": "insufficient (n=29 < 30)"
    }
   }
  },
  "tier_meaning": "Pup — live and useful, not yet validated. It may compute real answers and still have open questions about calibration, assumptions, data quality or edge. Everything starts here.",
- "built": "2026-12-20T17:47:25.686Z",
+ "built": "2026-12-21T21:41:02.106Z",
  "canonical_url": "https://datadawgs216.com/data/bozo-menu-scorecard.json"
 }
