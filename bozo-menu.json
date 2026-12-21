@@ -1,96 +1,330 @@
 {
-  "title": "Dec 20 Bozo Menu · weekend quote refresh · 0 cleared",
-  "week": "2026-12-14",
-  "revision": 4,
-  "published_at": "2026-12-20T15:42:56.223Z",
-  "retrieved_at": "2026-12-21T08:56:03.224Z",
+  "title": "Dec 21 Bozo Menu · 0 cleared · partial price verification",
+  "week": "2026-12-21",
+  "revision": 1,
+  "published_at": "2026-12-21T15:36:21.815Z",
+  "retrieved_at": "2026-12-21T18:58:38.212Z",
   "status": "published",
   "scope": "Public Data Dawgs research. Saved quotes, not guaranteed current offers. No contest picks submitted.",
   "candidates": [
     {
-      "edge": {
-        "definition": "Public SP+ projected margin versus the comparison spread; not a cover probability or EV.",
-        "unit": "points",
-        "value": 7.8
+      "alternate": {
+        "book": "DraftKings",
+        "line": 20.5,
+        "odds": -223,
+        "quoted_at": "2026-12-21T15:11:00Z"
       },
-      "event": "Boise State at Texas",
-      "id": "cfb-tex-bsu",
-      "kickoff": "2026-12-19T20:30:00Z",
+      "base": {
+        "book": "DraftKings",
+        "line": 14,
+        "odds": -112,
+        "quoted_at": "2026-12-21T15:11:00Z"
+      },
+      "edge": {
+        "definition": "SP+ margin versus the cited comparison spread, not a cover probability or EV.",
+        "unit": "points",
+        "value": 9.2
+      },
+      "event": "Western Michigan vs Texas State",
+      "id": "cfb-dec21-wmu",
+      "kickoff": "2026-12-21T19:30:00Z",
       "market": "spread",
       "rank": 1,
-      "reason": "Public model margins put Texas ahead by 10.7 to 16.5, inside this comparison spread. No probability or exact eligible offer verified.",
-      "result": "pending",
-      "selection": "Boise State +18.5",
+      "reason": "SP+ and PRIME point the same way at this spread. The quoted alternate is a separate line. No calibrated chance for that exact alternate; check lineup and price before use.",
+      "selection": "Western Michigan +14",
       "sources": [
         {
-          "as_of": "2026-12-18T15:40:13.205Z",
-          "name": "College Football Charts public SP+ and market comparison (observed)",
+          "as_of": "2026-12-21T05:47:00Z",
+          "name": "College Football Charts: SP+ and PRIME (Dec. 21 comparison)",
           "url": "https://collegefootballcharts.com/this-week"
         },
         {
-          "as_of": "2026-12-17T05:00:00Z",
-          "name": "NCAA bowl and playoff schedule (Dec. 17 date; time not supplied)",
-          "url": "https://www.ncaa.com/news/football/article/2026-12-15/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+          "as_of": "2026-12-21T15:35:48.328Z",
+          "name": "NCAA bowl schedule (observed)",
+          "url": "https://www.ncaa.com/news/football/article/2026-12-19/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+        },
+        {
+          "as_of": "2026-12-21T15:11:00Z",
+          "name": "BetSharp, DraftKings price column",
+          "url": "https://betsharp.com/ncaaf/game/2026-12-21-western-michigan-broncos-at-texas-state-bobcats"
         }
       ],
       "sport": "cfb",
       "status": "hold",
-      "quote_state": "Started / archived"
+      "quote_state": "On hold"
     },
     {
       "edge": {
-        "definition": "Public SP+ projected margin versus the comparison spread; not a cover probability or EV.",
+        "definition": "SP+ margin versus the cited comparison spread, not a cover probability or EV.",
         "unit": "points",
-        "value": 9.6
+        "value": 13
       },
-      "event": "Cincinnati vs Alabama",
-      "id": "cfb-cin-ala",
-      "kickoff": "2026-12-18T19:30:00Z",
+      "event": "Stanford vs Oregon State",
+      "id": "cfb-dec21-orst",
+      "kickoff": "2026-12-24T00:30:00Z",
       "market": "spread",
       "rank": 2,
-      "reason": "Both public model margins exceed the listed spread. Bowl lineup uncertainty and exact eligible price are unresolved.",
-      "result": "pending",
-      "selection": "Alabama -16.5",
+      "reason": "SP+ and PRIME point the same way at this spread. Comparison spread only; current exact price, lineup and eligible alternate not verified.",
+      "selection": "Oregon State -1.5",
       "sources": [
         {
-          "as_of": "2026-12-18T15:40:13.205Z",
-          "name": "College Football Charts public SP+ and market comparison (observed)",
+          "as_of": "2026-12-21T05:47:00Z",
+          "name": "College Football Charts: SP+ and PRIME (Dec. 21 comparison)",
           "url": "https://collegefootballcharts.com/this-week"
         },
         {
-          "as_of": "2026-12-17T05:00:00Z",
-          "name": "NCAA bowl and playoff schedule (Dec. 17 date; time not supplied)",
-          "url": "https://www.ncaa.com/news/football/article/2026-12-15/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+          "as_of": "2026-12-21T15:35:48.328Z",
+          "name": "NCAA bowl schedule (observed)",
+          "url": "https://www.ncaa.com/news/football/article/2026-12-19/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
         }
       ],
       "sport": "cfb",
       "status": "hold",
-      "quote_state": "Started / archived"
+      "quote_state": "On hold"
     },
     {
       "edge": {
-        "definition": "Public SP+ projected margin versus the comparison spread; not a cover probability or EV.",
+        "definition": "SP+ margin versus the cited comparison spread, not a cover probability or EV.",
         "unit": "points",
-        "value": 4.8
+        "value": 9.7
       },
-      "event": "UConn at Florida Atlantic",
-      "id": "cfb-uconn-fau",
-      "kickoff": "2026-12-18T16:00:00Z",
+      "event": "UTSA vs Air Force",
+      "id": "cfb-dec21-utsa",
+      "kickoff": "2026-12-23T22:30:00Z",
       "market": "spread",
       "rank": 3,
-      "reason": "The comparison spread is now -1.5, versus 6.3 points in SP+ and 4.2 in PRIME. No exact eligible offer verified.",
-      "result": "pending",
-      "selection": "Florida Atlantic -1.5",
+      "reason": "SP+ and PRIME point the same way at this spread. Comparison spread only; current exact price, lineup and eligible alternate not verified.",
+      "selection": "UTSA +10",
       "sources": [
         {
-          "as_of": "2026-12-18T15:40:13.205Z",
-          "name": "College Football Charts public SP+ and market comparison (observed)",
+          "as_of": "2026-12-21T05:47:00Z",
+          "name": "College Football Charts: SP+ and PRIME (Dec. 21 comparison)",
           "url": "https://collegefootballcharts.com/this-week"
         },
         {
-          "as_of": "2026-12-17T05:00:00Z",
-          "name": "NCAA bowl and playoff schedule (Dec. 17 date; time not supplied)",
-          "url": "https://www.ncaa.com/news/football/article/2026-12-15/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+          "as_of": "2026-12-21T15:35:48.328Z",
+          "name": "NCAA bowl schedule (observed)",
+          "url": "https://www.ncaa.com/news/football/article/2026-12-19/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+        }
+      ],
+      "sport": "cfb",
+      "status": "hold",
+      "quote_state": "On hold"
+    },
+    {
+      "edge": {
+        "definition": "SP+ margin versus the cited comparison spread, not a cover probability or EV.",
+        "unit": "points",
+        "value": 8.3
+      },
+      "event": "Delaware vs Miami (OH)",
+      "id": "cfb-dec21-moh",
+      "kickoff": "2026-12-22T18:30:00Z",
+      "market": "spread",
+      "rank": 4,
+      "reason": "SP+ and PRIME point the same way at this spread. Comparison spread only; current exact price, lineup and eligible alternate not verified.",
+      "selection": "Miami (OH) +2.5",
+      "sources": [
+        {
+          "as_of": "2026-12-21T05:47:00Z",
+          "name": "College Football Charts: SP+ and PRIME (Dec. 21 comparison)",
+          "url": "https://collegefootballcharts.com/this-week"
+        },
+        {
+          "as_of": "2026-12-21T15:35:48.328Z",
+          "name": "NCAA bowl schedule (observed)",
+          "url": "https://www.ncaa.com/news/football/article/2026-12-19/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+        }
+      ],
+      "sport": "cfb",
+      "status": "hold",
+      "quote_state": "On hold"
+    },
+    {
+      "edge": {
+        "definition": "SP+ margin versus the cited comparison spread, not a cover probability or EV.",
+        "unit": "points",
+        "value": 6.7
+      },
+      "event": "Illinois vs North Carolina",
+      "id": "cfb-dec21-ill",
+      "kickoff": "2026-12-26T20:30:00Z",
+      "market": "spread",
+      "rank": 5,
+      "reason": "SP+ and PRIME point the same way at this spread. Comparison spread only; current exact price, lineup and eligible alternate not verified.",
+      "selection": "Illinois +6.5",
+      "sources": [
+        {
+          "as_of": "2026-12-21T05:47:00Z",
+          "name": "College Football Charts: SP+ and PRIME (Dec. 21 comparison)",
+          "url": "https://collegefootballcharts.com/this-week"
+        },
+        {
+          "as_of": "2026-12-21T15:35:48.328Z",
+          "name": "NCAA bowl schedule (observed)",
+          "url": "https://www.ncaa.com/news/football/article/2026-12-19/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+        }
+      ],
+      "sport": "cfb",
+      "status": "hold",
+      "quote_state": "On hold"
+    },
+    {
+      "edge": {
+        "definition": "SP+ margin versus the cited comparison spread, not a cover probability or EV.",
+        "unit": "points",
+        "value": 5.5
+      },
+      "event": "Toledo vs Georgia Southern",
+      "id": "cfb-dec21-toldo",
+      "kickoff": "2026-12-22T22:00:00Z",
+      "market": "spread",
+      "rank": 6,
+      "reason": "SP+ and PRIME point the same way at this spread. Comparison spread only; current exact price, lineup and eligible alternate not verified.",
+      "selection": "Toledo +10.5",
+      "sources": [
+        {
+          "as_of": "2026-12-21T05:47:00Z",
+          "name": "College Football Charts: SP+ and PRIME (Dec. 21 comparison)",
+          "url": "https://collegefootballcharts.com/this-week"
+        },
+        {
+          "as_of": "2026-12-21T15:35:48.328Z",
+          "name": "NCAA bowl schedule (observed)",
+          "url": "https://www.ncaa.com/news/football/article/2026-12-19/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+        }
+      ],
+      "sport": "cfb",
+      "status": "hold",
+      "quote_state": "On hold"
+    },
+    {
+      "edge": {
+        "definition": "SP+ margin versus the cited comparison spread, not a cover probability or EV.",
+        "unit": "points",
+        "value": 5
+      },
+      "event": "James Madison vs Pittsburgh",
+      "id": "cfb-dec21-jmu",
+      "kickoff": "2026-12-26T19:00:00Z",
+      "market": "spread",
+      "rank": 7,
+      "reason": "SP+ and PRIME disagree at this spread. Comparison spread only; current exact price, lineup and eligible alternate not verified.",
+      "selection": "James Madison -5.5",
+      "sources": [
+        {
+          "as_of": "2026-12-21T05:47:00Z",
+          "name": "College Football Charts: SP+ and PRIME (Dec. 21 comparison)",
+          "url": "https://collegefootballcharts.com/this-week"
+        },
+        {
+          "as_of": "2026-12-21T15:35:48.328Z",
+          "name": "NCAA bowl schedule (observed)",
+          "url": "https://www.ncaa.com/news/football/article/2026-12-19/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+        }
+      ],
+      "sport": "cfb",
+      "status": "hold",
+      "quote_state": "On hold"
+    },
+    {
+      "edge": {
+        "definition": "SP+ margin versus the cited comparison spread, not a cover probability or EV.",
+        "unit": "points",
+        "value": 3.6
+      },
+      "event": "San Diego State vs UNLV",
+      "id": "cfb-dec21-unlv",
+      "kickoff": "2026-12-25T00:00:00Z",
+      "market": "spread",
+      "rank": 8,
+      "reason": "SP+ and PRIME disagree at this spread. Comparison spread only; current exact price, lineup and eligible alternate not verified.",
+      "selection": "UNLV -2.5",
+      "sources": [
+        {
+          "as_of": "2026-12-21T05:47:00Z",
+          "name": "College Football Charts: SP+ and PRIME (Dec. 21 comparison)",
+          "url": "https://collegefootballcharts.com/this-week"
+        },
+        {
+          "as_of": "2026-12-21T15:35:48.328Z",
+          "name": "NCAA bowl schedule (observed)",
+          "url": "https://www.ncaa.com/news/football/article/2026-12-19/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+        }
+      ],
+      "sport": "cfb",
+      "status": "hold",
+      "quote_state": "On hold"
+    },
+    {
+      "edge": {
+        "definition": "SP+ margin versus the cited comparison spread, not a cover probability or EV.",
+        "unit": "points",
+        "value": 3.5
+      },
+      "event": "Wyoming vs Tulane",
+      "id": "cfb-dec21-wyo",
+      "kickoff": "2026-12-24T19:30:00Z",
+      "market": "spread",
+      "rank": 9,
+      "reason": "SP+ and PRIME disagree at this spread. Comparison spread only; current exact price, lineup and eligible alternate not verified.",
+      "selection": "Wyoming -1.5",
+      "sources": [
+        {
+          "as_of": "2026-12-21T05:47:00Z",
+          "name": "College Football Charts: SP+ and PRIME (Dec. 21 comparison)",
+          "url": "https://collegefootballcharts.com/this-week"
+        },
+        {
+          "as_of": "2026-12-21T15:35:48.328Z",
+          "name": "NCAA bowl schedule (observed)",
+          "url": "https://www.ncaa.com/news/football/article/2026-12-19/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+        }
+      ],
+      "sport": "cfb",
+      "status": "hold",
+      "quote_state": "On hold"
+    },
+    {
+      "alternate": {
+        "book": "DraftKings",
+        "line": 14.5,
+        "odds": -246,
+        "quoted_at": "2026-12-21T15:28:00Z"
+      },
+      "base": {
+        "book": "DraftKings",
+        "line": 7,
+        "odds": -105,
+        "quoted_at": "2026-12-21T15:28:00Z"
+      },
+      "edge": {
+        "definition": "SP+ margin versus the cited comparison spread, not a cover probability or EV.",
+        "unit": "points",
+        "value": 2.4
+      },
+      "event": "App State vs Middle Tennessee",
+      "id": "cfb-dec21-mtsu",
+      "kickoff": "2026-12-21T16:00:00Z",
+      "market": "spread",
+      "rank": 10,
+      "reason": "SP+ and PRIME point the same way at this spread. The quoted alternate is a separate line. No calibrated chance for that exact alternate; check lineup and price before use.",
+      "selection": "Middle Tennessee +7",
+      "sources": [
+        {
+          "as_of": "2026-12-21T05:47:00Z",
+          "name": "College Football Charts: SP+ and PRIME (Dec. 21 comparison)",
+          "url": "https://collegefootballcharts.com/this-week"
+        },
+        {
+          "as_of": "2026-12-21T15:35:48.328Z",
+          "name": "NCAA bowl schedule (observed)",
+          "url": "https://www.ncaa.com/news/football/article/2026-12-19/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+        },
+        {
+          "as_of": "2026-12-21T15:28:00Z",
+          "name": "BetSharp, DraftKings price column",
+          "url": "https://betsharp.com/ncaaf/game/2026-12-21-app-state-mountaineers-at-middle-tennessee-blue-raiders"
         }
       ],
       "sport": "cfb",
@@ -99,1399 +333,330 @@
     },
     {
       "edge": {
-        "definition": "Public SP+ projected margin versus the comparison spread; not a cover probability or EV.",
+        "definition": "SP+ margin versus the cited comparison spread, not a cover probability or EV.",
+        "unit": "points",
+        "value": 2.3
+      },
+      "event": "Louisiana vs Jacksonville State",
+      "id": "cfb-dec21-jaxst",
+      "kickoff": "2026-12-23T19:00:00Z",
+      "market": "spread",
+      "rank": 11,
+      "reason": "SP+ and PRIME point the same way at this spread. Comparison spread only; current exact price, lineup and eligible alternate not verified.",
+      "selection": "Jacksonville State +3",
+      "sources": [
+        {
+          "as_of": "2026-12-21T05:47:00Z",
+          "name": "College Football Charts: SP+ and PRIME (Dec. 21 comparison)",
+          "url": "https://collegefootballcharts.com/this-week"
+        },
+        {
+          "as_of": "2026-12-21T15:35:48.328Z",
+          "name": "NCAA bowl schedule (observed)",
+          "url": "https://www.ncaa.com/news/football/article/2026-12-19/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+        }
+      ],
+      "sport": "cfb",
+      "status": "hold",
+      "quote_state": "On hold"
+    },
+    {
+      "edge": {
+        "definition": "SP+ margin versus the cited comparison spread, not a cover probability or EV.",
+        "unit": "points",
+        "value": 1.1
+      },
+      "event": "Liberty vs New Mexico",
+      "id": "cfb-dec21-lib",
+      "kickoff": "2026-12-24T02:00:00Z",
+      "market": "spread",
+      "rank": 12,
+      "reason": "SP+ and PRIME point the same way at this spread. Comparison spread only; current exact price, lineup and eligible alternate not verified.",
+      "selection": "Liberty -3",
+      "sources": [
+        {
+          "as_of": "2026-12-21T05:47:00Z",
+          "name": "College Football Charts: SP+ and PRIME (Dec. 21 comparison)",
+          "url": "https://collegefootballcharts.com/this-week"
+        },
+        {
+          "as_of": "2026-12-21T15:35:48.328Z",
+          "name": "NCAA bowl schedule (observed)",
+          "url": "https://www.ncaa.com/news/football/article/2026-12-19/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+        }
+      ],
+      "sport": "cfb",
+      "status": "hold",
+      "quote_state": "On hold"
+    },
+    {
+      "edge": {
+        "definition": "SP+ margin versus the cited comparison spread, not a cover probability or EV.",
+        "unit": "points",
+        "value": 1.1
+      },
+      "event": "Marshall vs Central Michigan",
+      "id": "cfb-dec21-cmu",
+      "kickoff": "2026-12-26T22:30:00Z",
+      "market": "spread",
+      "rank": 13,
+      "reason": "SP+ and PRIME point the same way at this spread. Comparison spread only; current exact price, lineup and eligible alternate not verified.",
+      "selection": "Central Michigan +3.5",
+      "sources": [
+        {
+          "as_of": "2026-12-21T05:47:00Z",
+          "name": "College Football Charts: SP+ and PRIME (Dec. 21 comparison)",
+          "url": "https://collegefootballcharts.com/this-week"
+        },
+        {
+          "as_of": "2026-12-21T15:35:48.328Z",
+          "name": "NCAA bowl schedule (observed)",
+          "url": "https://www.ncaa.com/news/football/article/2026-12-19/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+        }
+      ],
+      "sport": "cfb",
+      "status": "hold",
+      "quote_state": "On hold"
+    },
+    {
+      "edge": {
+        "definition": "SP+ margin versus the cited comparison spread, not a cover probability or EV.",
+        "unit": "points",
+        "value": 0.9
+      },
+      "event": "Arizona State vs Washington",
+      "id": "cfb-dec21-wash",
+      "kickoff": "2026-12-23T01:30:00Z",
+      "market": "spread",
+      "rank": 14,
+      "reason": "SP+ and PRIME disagree at this spread. Comparison spread only; current exact price, lineup and eligible alternate not verified.",
+      "selection": "Washington -9.5",
+      "sources": [
+        {
+          "as_of": "2026-12-21T05:47:00Z",
+          "name": "College Football Charts: SP+ and PRIME (Dec. 21 comparison)",
+          "url": "https://collegefootballcharts.com/this-week"
+        },
+        {
+          "as_of": "2026-12-21T15:35:48.328Z",
+          "name": "NCAA bowl schedule (observed)",
+          "url": "https://www.ncaa.com/news/football/article/2026-12-19/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+        }
+      ],
+      "sport": "cfb",
+      "status": "hold",
+      "quote_state": "On hold"
+    },
+    {
+      "edge": {
+        "definition": "SP+ margin versus the cited comparison spread, not a cover probability or EV.",
         "unit": "points",
         "value": 0.8
       },
-      "event": "Texas Tech at Miami",
-      "id": "cfb-tt-mia",
-      "kickoff": "2026-12-20T00:30:00Z",
+      "event": "Virginia vs Northwestern",
+      "id": "cfb-dec21-uva",
+      "kickoff": "2026-12-26T17:00:00Z",
       "market": "spread",
-      "rank": 4,
-      "reason": "SP+ is inside the spread and PRIME is outside it. Model disagreement and no verified eligible alternate keep it on hold.",
-      "result": "pending",
-      "selection": "Texas Tech +7",
+      "rank": 15,
+      "reason": "SP+ and PRIME disagree at this spread. Comparison spread only; current exact price, lineup and eligible alternate not verified.",
+      "selection": "Virginia +2.5",
       "sources": [
         {
-          "as_of": "2026-12-18T15:40:13.205Z",
-          "name": "College Football Charts public SP+ and market comparison (observed)",
+          "as_of": "2026-12-21T05:47:00Z",
+          "name": "College Football Charts: SP+ and PRIME (Dec. 21 comparison)",
           "url": "https://collegefootballcharts.com/this-week"
         },
         {
-          "as_of": "2026-12-17T05:00:00Z",
-          "name": "NCAA bowl and playoff schedule (Dec. 17 date; time not supplied)",
-          "url": "https://www.ncaa.com/news/football/article/2026-12-15/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+          "as_of": "2026-12-21T15:35:48.328Z",
+          "name": "NCAA bowl schedule (observed)",
+          "url": "https://www.ncaa.com/news/football/article/2026-12-19/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
         }
       ],
       "sport": "cfb",
       "status": "hold",
-      "quote_state": "Started / archived"
+      "quote_state": "On hold"
     },
     {
       "edge": {
-        "definition": "Public SP+ projected margin versus the comparison spread; not a cover probability or EV.",
+        "definition": "SP+ margin versus the cited comparison spread, not a cover probability or EV.",
         "unit": "points",
-        "value": 1.6
+        "value": 0.5
       },
-      "event": "Indiana at BYU",
-      "id": "cfb-iu-byu",
-      "kickoff": "2026-12-19T01:00:00Z",
+      "event": "Minnesota vs UCF",
+      "id": "cfb-dec21-ucf",
+      "kickoff": "2026-12-27T00:30:00Z",
       "market": "spread",
-      "rank": 5,
-      "reason": "SP+ and PRIME lean BYU; the ratings-only Elo comparison favors Indiana. This is not a verified quote for the separate league ticket leg.",
-      "result": "pending",
-      "selection": "BYU +1.5",
+      "rank": 16,
+      "reason": "SP+ and PRIME point the same way at this spread. Comparison spread only; current exact price, lineup and eligible alternate not verified.",
+      "selection": "UCF -3",
       "sources": [
         {
-          "as_of": "2026-12-18T15:40:13.205Z",
-          "name": "College Football Charts public SP+ and market comparison (observed)",
+          "as_of": "2026-12-21T05:47:00Z",
+          "name": "College Football Charts: SP+ and PRIME (Dec. 21 comparison)",
           "url": "https://collegefootballcharts.com/this-week"
         },
         {
-          "as_of": "2026-12-17T05:00:00Z",
-          "name": "NCAA bowl and playoff schedule (Dec. 17 date; time not supplied)",
-          "url": "https://www.ncaa.com/news/football/article/2026-12-15/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+          "as_of": "2026-12-21T15:35:48.328Z",
+          "name": "NCAA bowl schedule (observed)",
+          "url": "https://www.ncaa.com/news/football/article/2026-12-19/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
         }
       ],
       "sport": "cfb",
       "status": "hold",
-      "quote_state": "Started / archived"
+      "quote_state": "On hold"
     },
     {
-      "edge": {
-        "definition": "Public SP+ projected margin versus the comparison spread; not a cover probability or EV.",
-        "unit": "points",
-        "value": 1.8
-      },
-      "event": "Iowa at Tennessee",
-      "id": "cfb-iowa-tenn",
-      "kickoff": "2026-12-19T17:00:00Z",
-      "market": "spread",
-      "rank": 6,
-      "reason": "The public comparison spread is now -4. The SP+ and PRIME margins exceed it, but the small gap is not an exact-line cover probability.",
-      "result": "pending",
-      "selection": "Tennessee -4",
-      "sources": [
-        {
-          "as_of": "2026-12-18T15:40:13.205Z",
-          "name": "College Football Charts public SP+ and market comparison (observed)",
-          "url": "https://collegefootballcharts.com/this-week"
-        },
-        {
-          "as_of": "2026-12-17T05:00:00Z",
-          "name": "NCAA bowl and playoff schedule (Dec. 17 date; time not supplied)",
-          "url": "https://www.ncaa.com/news/football/article/2026-12-15/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
-        }
-      ],
-      "sport": "cfb",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "odds": 457,
-        "quoted_at": "2026-12-17T15:18:00Z"
-      },
-      "event": "San Francisco at Los Angeles Chargers",
-      "id": "tnf-lac-ml",
-      "kickoff": "2026-12-18T01:15:00Z",
+      "event": "New England at Kansas City",
+      "id": "nfl-dec21-ne-ml",
+      "kickoff": "2026-12-22T01:15:00Z",
       "market": "moneyline",
-      "rank": 7,
-      "reason": "The ratings-only model is more favorable to Los Angeles than the market. The DraftKings snapshot needs about 18% to break even, leaving little margin for injury and model error. Plus odds are outside the Bozo band.",
-      "result": "pending",
-      "selection": "Chargers ML",
+      "rank": 17,
+      "reason": "Public ratings favor New England more than book odds, but the ratings-only signal does not account for lineup context. Neither moneyline was in the Bozo favorite-price band at this snapshot. DraftKings snapshot: New England +448 and Kansas City -610.",
+      "selection": "Patriots moneyline",
       "sources": [
         {
-          "as_of": "2026-12-17T15:18:00Z",
-          "name": "BetSharp book comparison, observed",
-          "url": "https://betsharp.com/nfl/game/2026-12-17-san-francisco-49ers-at-los-angeles-chargers"
+          "as_of": "2026-12-21T15:16:00Z",
+          "name": "BetSharp, DraftKings price column",
+          "url": "https://betsharp.com/nfl/game/2026-12-21-new-england-patriots-at-kansas-city-chiefs"
         },
         {
-          "as_of": "2026-12-16T21:30:00Z",
-          "name": "Chargers official injury report",
-          "url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
+          "as_of": "2026-12-19T19:52:00Z",
+          "name": "Kansas City Chiefs official Week 15 injury report",
+          "url": "https://www.chiefs.com/news/week-15-injury-report-patriots-vs-chiefs-2026"
         }
       ],
       "sport": "nfl",
       "status": "hold",
-      "quote_state": "Started / archived"
+      "quote_state": "On hold"
     },
     {
       "base": {
         "book": "DraftKings",
         "line": 10.5,
-        "odds": -114,
-        "quoted_at": "2026-12-17T15:18:00Z"
+        "odds": -109,
+        "quoted_at": "2026-12-21T15:16:00Z"
       },
-      "event": "San Francisco at Los Angeles Chargers",
-      "id": "tnf-lac-sp",
-      "kickoff": "2026-12-18T01:15:00Z",
+      "event": "New England at Kansas City",
+      "id": "nfl-dec21-ne-spread",
+      "kickoff": "2026-12-22T01:15:00Z",
       "market": "spread",
-      "rank": 8,
-      "reason": "DraftKings needs 53.3% at this snapshot. Base spread is outside the menu price band; buying points needs a separately checked margin probability.",
-      "result": "pending",
-      "selection": "Chargers +10.5",
+      "rank": 18,
+      "reason": "No robust edge on the main spread. Kansas City -3.5 is a separate favorite-priced alternate, not support for the Patriots side; it is screened separately.",
+      "selection": "Patriots +10.5",
       "sources": [
         {
-          "as_of": "2026-12-17T15:18:00Z",
-          "name": "BetSharp book comparison, observed",
-          "url": "https://betsharp.com/nfl/game/2026-12-17-san-francisco-49ers-at-los-angeles-chargers"
+          "as_of": "2026-12-21T15:16:00Z",
+          "name": "BetSharp, DraftKings price column",
+          "url": "https://betsharp.com/nfl/game/2026-12-21-new-england-patriots-at-kansas-city-chiefs"
         },
         {
-          "as_of": "2026-12-16T21:30:00Z",
-          "name": "Chargers official injury report",
-          "url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
+          "as_of": "2026-12-19T19:52:00Z",
+          "name": "Kansas City Chiefs official Week 15 injury report",
+          "url": "https://www.chiefs.com/news/week-15-injury-report-patriots-vs-chiefs-2026"
         }
       ],
       "sport": "nfl",
       "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "odds": -620,
-        "quoted_at": "2026-12-17T15:18:00Z"
-      },
-      "event": "San Francisco at Los Angeles Chargers",
-      "id": "tnf-sf-ml",
-      "kickoff": "2026-12-18T01:15:00Z",
-      "market": "moneyline",
-      "rank": 9,
-      "reason": "The DraftKings snapshot requires 86.1% to win and is outside the Bozo band. The public ratings-only model is lower; no clearance.",
-      "result": "pending",
-      "selection": "49ers ML",
-      "sources": [
-        {
-          "as_of": "2026-12-17T15:18:00Z",
-          "name": "BetSharp book comparison, observed",
-          "url": "https://betsharp.com/nfl/game/2026-12-17-san-francisco-49ers-at-los-angeles-chargers"
-        },
-        {
-          "as_of": "2026-12-16T21:30:00Z",
-          "name": "Chargers official injury report",
-          "url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
+      "quote_state": "On hold"
     },
     {
       "alternate": {
         "book": "DraftKings",
         "line": -3.5,
-        "odds": -312,
-        "quoted_at": "2026-12-17T15:18:00Z"
+        "odds": -326,
+        "quoted_at": "2026-12-21T15:16:00Z"
       },
-      "event": "San Francisco at Los Angeles Chargers",
-      "id": "tnf-sf35",
-      "kickoff": "2026-12-18T01:15:00Z",
+      "event": "New England at Kansas City",
+      "id": "nfl-dec21-kc-alt",
+      "kickoff": "2026-12-22T01:15:00Z",
       "market": "spread",
-      "rank": 10,
-      "reason": "Observed DraftKings alternate; break-even 75.7%. No calibrated probability for this exact line; track Derwin James and Daiyan Henley for matchup context.",
-      "result": "pending",
-      "selection": "49ers -3.5",
-      "sources": [
-        {
-          "as_of": "2026-12-17T15:18:00Z",
-          "name": "BetSharp book comparison, observed",
-          "url": "https://betsharp.com/nfl/game/2026-12-17-san-francisco-49ers-at-los-angeles-chargers"
-        },
-        {
-          "as_of": "2026-12-16T21:30:00Z",
-          "name": "Chargers official injury report",
-          "url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "alternate": {
-        "book": "DraftKings",
-        "line": -5.5,
-        "odds": -238,
-        "quoted_at": "2026-12-17T15:18:00Z"
-      },
-      "event": "San Francisco at Los Angeles Chargers",
-      "id": "tnf-sf55",
-      "kickoff": "2026-12-18T01:15:00Z",
-      "market": "spread",
-      "rank": 11,
-      "reason": "Observed DraftKings alternate; break-even 70.4%. No calibrated probability for this exact line; correlated with every San Francisco spread.",
-      "result": "pending",
-      "selection": "49ers -5.5",
-      "sources": [
-        {
-          "as_of": "2026-12-17T15:18:00Z",
-          "name": "BetSharp book comparison, observed",
-          "url": "https://betsharp.com/nfl/game/2026-12-17-san-francisco-49ers-at-los-angeles-chargers"
-        },
-        {
-          "as_of": "2026-12-16T21:30:00Z",
-          "name": "Chargers official injury report",
-          "url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "alternate": {
-        "book": "DraftKings",
-        "line": -6.5,
-        "odds": -205,
-        "quoted_at": "2026-12-17T15:18:00Z"
-      },
-      "event": "San Francisco at Los Angeles Chargers",
-      "id": "tnf-sf65",
-      "kickoff": "2026-12-18T01:15:00Z",
-      "market": "spread",
-      "rank": 12,
-      "reason": "Observed DraftKings alternate; break-even 67.2%. No calibrated probability for this exact line; adds sensitivity to a one-score margin.",
-      "result": "pending",
-      "selection": "49ers -6.5",
-      "sources": [
-        {
-          "as_of": "2026-12-17T15:18:00Z",
-          "name": "BetSharp book comparison, observed",
-          "url": "https://betsharp.com/nfl/game/2026-12-17-san-francisco-49ers-at-los-angeles-chargers"
-        },
-        {
-          "as_of": "2026-12-16T21:30:00Z",
-          "name": "Chargers official injury report",
-          "url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "alternate": {
-        "book": "DraftKings",
-        "line": 15.5,
-        "odds": -214,
-        "quoted_at": "2026-12-17T15:18:00Z"
-      },
-      "event": "San Francisco at Los Angeles Chargers",
-      "id": "tnf-lac155",
-      "kickoff": "2026-12-18T01:15:00Z",
-      "market": "spread",
-      "rank": 13,
-      "reason": "Observed DraftKings alternate; break-even 68.2%. No calibrated probability for this exact line; correlated with the Chargers moneyline and other spreads.",
-      "result": "pending",
-      "selection": "Chargers +15.5",
-      "sources": [
-        {
-          "as_of": "2026-12-17T15:18:00Z",
-          "name": "BetSharp book comparison, observed",
-          "url": "https://betsharp.com/nfl/game/2026-12-17-san-francisco-49ers-at-los-angeles-chargers"
-        },
-        {
-          "as_of": "2026-12-16T21:30:00Z",
-          "name": "Chargers official injury report",
-          "url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "alternate": {
-        "book": "DraftKings",
-        "line": 16.5,
-        "odds": -236,
-        "quoted_at": "2026-12-17T15:18:00Z"
-      },
-      "event": "San Francisco at Los Angeles Chargers",
-      "id": "tnf-lac165",
-      "kickoff": "2026-12-18T01:15:00Z",
-      "market": "spread",
-      "rank": 14,
-      "reason": "Observed DraftKings alternate; break-even 70.2%. No calibrated probability for this exact line; costs more for one additional point.",
-      "result": "pending",
-      "selection": "Chargers +16.5",
-      "sources": [
-        {
-          "as_of": "2026-12-17T15:18:00Z",
-          "name": "BetSharp book comparison, observed",
-          "url": "https://betsharp.com/nfl/game/2026-12-17-san-francisco-49ers-at-los-angeles-chargers"
-        },
-        {
-          "as_of": "2026-12-16T21:30:00Z",
-          "name": "Chargers official injury report",
-          "url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "alternate": {
-        "book": "DraftKings",
-        "line": 17.5,
-        "odds": -279,
-        "quoted_at": "2026-12-17T15:18:00Z"
-      },
-      "event": "San Francisco at Los Angeles Chargers",
-      "id": "tnf-lac175",
-      "kickoff": "2026-12-18T01:15:00Z",
-      "market": "spread",
-      "rank": 15,
-      "reason": "Observed DraftKings alternate; break-even 73.6%. No calibrated probability for this exact line; the improved number is not proof the price is worth paying.",
-      "result": "pending",
-      "selection": "Chargers +17.5",
-      "sources": [
-        {
-          "as_of": "2026-12-17T15:18:00Z",
-          "name": "BetSharp book comparison, observed",
-          "url": "https://betsharp.com/nfl/game/2026-12-17-san-francisco-49ers-at-los-angeles-chargers"
-        },
-        {
-          "as_of": "2026-12-16T21:30:00Z",
-          "name": "Chargers official injury report",
-          "url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "alternate": {
-        "book": "DraftKings",
-        "line": 55.5,
-        "odds": -213,
-        "quoted_at": "2026-12-17T15:18:00Z"
-      },
-      "event": "San Francisco at Los Angeles Chargers",
-      "id": "tnf-u555",
-      "kickoff": "2026-12-18T01:15:00Z",
-      "market": "total",
-      "rank": 16,
-      "reason": "Observed DraftKings alternate; break-even 68.1%. These alternate unders are correlated and unvalidated at this price.",
-      "result": "pending",
-      "selection": "Under 55.5",
-      "sources": [
-        {
-          "as_of": "2026-12-17T15:18:00Z",
-          "name": "BetSharp book comparison, observed",
-          "url": "https://betsharp.com/nfl/game/2026-12-17-san-francisco-49ers-at-los-angeles-chargers"
-        },
-        {
-          "as_of": "2026-12-16T21:30:00Z",
-          "name": "Chargers official injury report",
-          "url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "alternate": {
-        "book": "DraftKings",
-        "line": 56.5,
-        "odds": -235,
-        "quoted_at": "2026-12-17T15:18:00Z"
-      },
-      "event": "San Francisco at Los Angeles Chargers",
-      "id": "tnf-u565",
-      "kickoff": "2026-12-18T01:15:00Z",
-      "market": "total",
-      "rank": 17,
-      "reason": "Observed DraftKings alternate; break-even 70.1%. These alternate unders are correlated and unvalidated at this price.",
-      "result": "pending",
-      "selection": "Under 56.5",
-      "sources": [
-        {
-          "as_of": "2026-12-17T15:18:00Z",
-          "name": "BetSharp book comparison, observed",
-          "url": "https://betsharp.com/nfl/game/2026-12-17-san-francisco-49ers-at-los-angeles-chargers"
-        },
-        {
-          "as_of": "2026-12-16T21:30:00Z",
-          "name": "Chargers official injury report",
-          "url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "alternate": {
-        "book": "DraftKings",
-        "line": 58.5,
-        "odds": -315,
-        "quoted_at": "2026-12-17T15:18:00Z"
-      },
-      "event": "San Francisco at Los Angeles Chargers",
-      "id": "tnf-u585",
-      "kickoff": "2026-12-18T01:15:00Z",
-      "market": "total",
-      "rank": 18,
-      "reason": "Observed DraftKings alternate; break-even 75.9%. These alternate unders are correlated and unvalidated at this price.",
-      "result": "pending",
-      "selection": "Under 58.5",
-      "sources": [
-        {
-          "as_of": "2026-12-17T15:18:00Z",
-          "name": "BetSharp book comparison, observed",
-          "url": "https://betsharp.com/nfl/game/2026-12-17-san-francisco-49ers-at-los-angeles-chargers"
-        },
-        {
-          "as_of": "2026-12-16T21:30:00Z",
-          "name": "Chargers official injury report",
-          "url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "line": 54.5,
-        "odds": -110,
-        "quoted_at": "2026-12-17T15:18:00Z"
-      },
-      "event": "San Francisco at Los Angeles Chargers",
-      "id": "tnf-mike-evans-545",
-      "kickoff": "2026-12-18T01:15:00Z",
-      "market": "prop",
       "rank": 19,
-      "reason": "The team lists Evans questionable and the main price is outside the Bozo band. Wait for official inactives and an exact alternate quote.",
-      "result": "pending",
-      "selection": "Mike Evans under 54.5 receiving yards",
+      "reason": "The alternate needs 76.5% to break even. Mahomes had full practice and no game designation; no independent exact-line estimate establishes value.",
+      "selection": "Chiefs -3.5",
       "sources": [
         {
-          "as_of": "2026-12-17T15:18:00Z",
-          "name": "BetSharp book comparison, observed",
-          "url": "https://betsharp.com/nfl/game/2026-12-17-san-francisco-49ers-at-los-angeles-chargers"
+          "as_of": "2026-12-21T15:16:00Z",
+          "name": "BetSharp, DraftKings price column",
+          "url": "https://betsharp.com/nfl/game/2026-12-21-new-england-patriots-at-kansas-city-chiefs"
         },
         {
-          "as_of": "2026-12-16T21:30:00Z",
-          "name": "Chargers official injury report",
-          "url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
+          "as_of": "2026-12-19T19:52:00Z",
+          "name": "Kansas City Chiefs official Week 15 injury report",
+          "url": "https://www.chiefs.com/news/week-15-injury-report-patriots-vs-chiefs-2026"
         }
       ],
       "sport": "nfl",
       "status": "hold",
-      "quote_state": "Started / archived"
+      "quote_state": "On hold"
     },
     {
       "base": {
         "book": "DraftKings",
-        "line": 56.5,
-        "odds": -114,
-        "quoted_at": "2026-12-19T15:41:00Z"
+        "line": 37.5,
+        "odds": -101,
+        "quoted_at": "2026-12-21T15:16:00Z"
       },
-      "event": "Chicago at Buffalo",
-      "id": "w15-chi-buf-u565",
-      "kickoff": "2026-12-20T01:20:00Z",
+      "event": "New England at Kansas City",
+      "id": "nfl-dec21-over",
+      "kickoff": "2026-12-22T01:15:00Z",
       "market": "total",
       "rank": 20,
-      "reason": "DraftKings has Under 56.5 at -114. The PFF screen has a different total; do not transfer its projection across thresholds. This main-market price is outside the Bozo band.",
-      "result": "pending",
-      "selection": "Under 56.5",
+      "reason": "Directional interest at a different total is not transferable. This price and line need an exact probability and game-time weather check. No clearance.",
+      "selection": "Over 37.5",
       "sources": [
         {
-          "as_of": "2026-12-19T15:41:00Z",
-          "name": "BetSharp public odds comparison, DraftKings column",
-          "url": "https://betsharp.com/nfl/game/2026-12-19-chicago-bears-at-buffalo-bills"
+          "as_of": "2026-12-21T15:16:00Z",
+          "name": "BetSharp, DraftKings price column",
+          "url": "https://betsharp.com/nfl/game/2026-12-21-new-england-patriots-at-kansas-city-chiefs"
+        },
+        {
+          "as_of": "2026-12-19T19:52:00Z",
+          "name": "Kansas City Chiefs official Week 15 injury report",
+          "url": "https://www.chiefs.com/news/week-15-injury-report-patriots-vs-chiefs-2026"
         }
       ],
       "sport": "nfl",
       "status": "hold",
-      "quote_state": "Started / archived"
+      "quote_state": "On hold"
     },
     {
       "base": {
-        "book": "DraftKings",
-        "line": 48.5,
-        "odds": -115,
-        "quoted_at": "2026-12-19T15:21:00Z"
+        "book": "BetMGM",
+        "line": 20.5,
+        "odds": -135,
+        "quoted_at": "2026-12-21T15:35:48.328Z"
       },
-      "event": "Indianapolis at Tennessee",
-      "id": "w15-ind-ten-u485",
-      "kickoff": "2026-12-20T18:00:00Z",
-      "market": "total",
+      "event": "New England at Kansas City",
+      "id": "nfl-dec21-walker",
+      "kickoff": "2026-12-22T01:15:00Z",
+      "market": "prop",
       "rank": 21,
-      "reason": "DraftKings still shows Under 48.5 at -115. The model screen used a different threshold; no alternate or edge is cleared.",
-      "result": "pending",
-      "selection": "Under 48.5",
+      "reason": "BetMGM quoted this exact full-game prop outside the Bozo price band; no verified eligible alternate. DFS volume projections are not calibrated prop probabilities.",
+      "selection": "Kenneth Walker III under 20.5 rushing attempts",
       "sources": [
         {
-          "as_of": "2026-12-19T15:21:00Z",
-          "name": "BetSharp public odds comparison, DraftKings column",
-          "url": "https://betsharp.com/nfl/game/2026-12-20-indianapolis-colts-at-tennessee-titans"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "line": 56.5,
-        "odds": -113,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "Cincinnati at Carolina",
-      "id": "w15-cin-car-u565",
-      "kickoff": "2026-12-20T18:00:00Z",
-      "market": "total",
-      "rank": 22,
-      "reason": "The current number differs from the model line; the edge does not transfer. This price is lighter than the Bozo band. Recheck kickoff and inactives; overlapping markets on the same game are not independent.",
-      "result": "pending",
-      "selection": "Under 56.5",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/cin-bengals-%40-car-panthers/34118044"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "line": 3.5,
-        "odds": -107,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "Detroit at Minnesota",
-      "id": "w15-det-min-det35",
-      "kickoff": "2026-12-21T01:20:00Z",
-      "market": "spread",
-      "rank": 23,
-      "reason": "The current number differs from the model line; the edge does not transfer. This price is lighter than the Bozo band. Recheck kickoff and inactives; overlapping markets on the same game are not independent.",
-      "result": "pending",
-      "selection": "Detroit +3.5",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/det-lions-%40-min-vikings/34118146"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "odds": 157,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "Detroit at Minnesota",
-      "id": "w15-det-min-detml",
-      "kickoff": "2026-12-21T01:20:00Z",
-      "market": "moneyline",
-      "rank": 24,
-      "reason": "Observed main-market price; this is not an independent estimate of fair value. Plus odds are outside the Bozo band. Recheck kickoff and inactives; overlapping markets on the same game are not independent.",
-      "result": "pending",
-      "selection": "Detroit ML",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/det-lions-%40-min-vikings/34118146"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "odds": 124,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "Cleveland at New York Giants",
-      "id": "w15-sun26-2",
-      "kickoff": "2026-12-20T18:00:00Z",
-      "market": "moneyline",
-      "rank": 25,
-      "reason": "Observed main-market price; this is not an independent estimate of fair value. Plus odds are outside the Bozo band. Recheck kickoff and inactives; overlapping markets on the same game are not independent.",
-      "selection": "Cleveland ML",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/cle-browns-%40-ny-giants/34118113"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "odds": 660,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "Miami at Green Bay",
-      "id": "w15-sun26-3",
-      "kickoff": "2026-12-20T18:00:00Z",
-      "market": "moneyline",
-      "rank": 26,
-      "reason": "Observed main-market price; this is not an independent estimate of fair value. Plus odds are outside the Bozo band. Recheck kickoff and inactives; overlapping markets on the same game are not independent.",
-      "selection": "Miami ML",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/mia-dolphins-%40-gb-packers/34118190"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "line": 3.5,
-        "odds": -103,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "Jacksonville at Houston",
-      "id": "w15-sun26-4",
-      "kickoff": "2026-12-20T18:00:00Z",
-      "market": "spread",
-      "rank": 27,
-      "reason": "Observed main-market price; this is not an independent estimate of fair value. This price is lighter than the Bozo band. Recheck kickoff and inactives; overlapping markets on the same game are not independent.",
-      "selection": "Jacksonville +3.5",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/jax-jaguars-%40-hou-texans/34118015"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "odds": 171,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "Jacksonville at Houston",
-      "id": "w15-sun26-5",
-      "kickoff": "2026-12-20T18:00:00Z",
-      "market": "moneyline",
-      "rank": 28,
-      "reason": "Observed main-market price; this is not an independent estimate of fair value. Plus odds are outside the Bozo band. Recheck kickoff and inactives; overlapping markets on the same game are not independent.",
-      "selection": "Jacksonville ML",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/jax-jaguars-%40-hou-texans/34118015"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "line": 40.5,
-        "odds": -109,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "Jacksonville at Houston",
-      "id": "w15-sun26-6",
-      "kickoff": "2026-12-20T18:00:00Z",
-      "market": "total",
-      "rank": 29,
-      "reason": "Observed main-market price; this is not an independent estimate of fair value. This price is lighter than the Bozo band. Recheck kickoff and inactives; overlapping markets on the same game are not independent.",
-      "selection": "Over 40.5",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/jax-jaguars-%40-hou-texans/34118015"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "line": -2.5,
-        "odds": -121,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "Baltimore at Pittsburgh",
-      "id": "w15-sun26-7",
-      "kickoff": "2026-12-20T18:00:00Z",
-      "market": "spread",
-      "rank": 30,
-      "reason": "Observed main-market price; this is not an independent estimate of fair value. This price is lighter than the Bozo band. Recheck kickoff and inactives; overlapping markets on the same game are not independent.",
-      "selection": "Pittsburgh -2.5",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/bal-ravens-%40-pit-steelers/34118049"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "odds": -144,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "Baltimore at Pittsburgh",
-      "id": "w15-sun26-8",
-      "kickoff": "2026-12-20T18:00:00Z",
-      "market": "moneyline",
-      "rank": 31,
-      "reason": "Observed main-market price; this is not an independent estimate of fair value. This price is lighter than the Bozo band. Recheck kickoff and inactives; overlapping markets on the same game are not independent.",
-      "selection": "Pittsburgh ML",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/bal-ravens-%40-pit-steelers/34118049"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "odds": 237,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "Atlanta at Washington",
-      "id": "w15-sun26-9",
-      "kickoff": "2026-12-20T18:00:00Z",
-      "market": "moneyline",
-      "rank": 32,
-      "reason": "Observed main-market price; this is not an independent estimate of fair value. Plus odds are outside the Bozo band. Recheck kickoff and inactives; overlapping markets on the same game are not independent.",
-      "selection": "Atlanta ML",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/atl-falcons-%40-was-commanders/34118056"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "line": -6.5,
-        "odds": -115,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "New Orleans at Tampa Bay",
-      "id": "w15-sun26-10",
-      "kickoff": "2026-12-20T18:00:00Z",
-      "market": "spread",
-      "rank": 33,
-      "reason": "Observed main-market price; this is not an independent estimate of fair value. This price is lighter than the Bozo band. Recheck kickoff and inactives; overlapping markets on the same game are not independent.",
-      "selection": "Tampa Bay -6.5",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/no-saints-%40-tb-buccaneers/34118138"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "line": 43.5,
-        "odds": -117,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "New Orleans at Tampa Bay",
-      "id": "w15-sun26-11",
-      "kickoff": "2026-12-20T18:00:00Z",
-      "market": "total",
-      "rank": 34,
-      "reason": "Observed main-market price; this is not an independent estimate of fair value. This price is lighter than the Bozo band. Recheck kickoff and inactives; overlapping markets on the same game are not independent.",
-      "selection": "Under 43.5",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/no-saints-%40-tb-buccaneers/34118138"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "odds": 106,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "Indianapolis at Tennessee",
-      "id": "w15-sun26-12",
-      "kickoff": "2026-12-20T18:00:00Z",
-      "market": "moneyline",
-      "rank": 35,
-      "reason": "Observed main-market price; this is not an independent estimate of fair value. Plus odds are outside the Bozo band. Recheck kickoff and inactives; overlapping markets on the same game are not independent.",
-      "selection": "Indianapolis ML",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/ind-colts-%40-ten-titans/34118230"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "line": 46.5,
-        "odds": -110,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "Indianapolis at Tennessee",
-      "id": "w15-sun26-13",
-      "kickoff": "2026-12-20T18:00:00Z",
-      "market": "total",
-      "rank": 36,
-      "reason": "Observed main-market price; this is not an independent estimate of fair value. This price is lighter than the Bozo band. Recheck kickoff and inactives; overlapping markets on the same game are not independent.",
-      "selection": "Under 46.5",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/ind-colts-%40-ten-titans/34118230"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "line": 4.5,
-        "odds": -106,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "New York Jets at Arizona",
-      "id": "w15-sun26-14",
-      "kickoff": "2026-12-20T21:05:00Z",
-      "market": "spread",
-      "rank": 37,
-      "reason": "Observed main-market price; this is not an independent estimate of fair value. This price is lighter than the Bozo band. Recheck kickoff and inactives; overlapping markets on the same game are not independent.",
-      "selection": "Arizona +4.5",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/ny-jets-%40-ari-cardinals/34118127"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "odds": 194,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "New York Jets at Arizona",
-      "id": "w15-sun26-15",
-      "kickoff": "2026-12-20T21:05:00Z",
-      "market": "moneyline",
-      "rank": 38,
-      "reason": "Observed main-market price; this is not an independent estimate of fair value. Plus odds are outside the Bozo band. Recheck kickoff and inactives; overlapping markets on the same game are not independent.",
-      "selection": "Arizona ML",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/ny-jets-%40-ari-cardinals/34118127"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "line": 42.5,
-        "odds": -101,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "New York Jets at Arizona",
-      "id": "w15-sun26-16",
-      "kickoff": "2026-12-20T21:05:00Z",
-      "market": "total",
-      "rank": 39,
-      "reason": "The current number differs from the model line; the edge does not transfer. This price is lighter than the Bozo band. Recheck kickoff and inactives; overlapping markets on the same game are not independent.",
-      "selection": "Under 42.5",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/ny-jets-%40-ari-cardinals/34118127"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "odds": 239,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "Denver at Las Vegas",
-      "id": "w15-sun26-17",
-      "kickoff": "2026-12-20T21:25:00Z",
-      "market": "moneyline",
-      "rank": 40,
-      "reason": "Observed main-market price; this is not an independent estimate of fair value. Plus odds are outside the Bozo band. Recheck kickoff and inactives; overlapping markets on the same game are not independent.",
-      "selection": "Las Vegas ML",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/den-broncos-%40-lv-raiders/34118240"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "line": 44.5,
-        "odds": -107,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "Denver at Las Vegas",
-      "id": "w15-sun26-18",
-      "kickoff": "2026-12-20T21:25:00Z",
-      "market": "total",
-      "rank": 41,
-      "reason": "Observed main-market price; this is not an independent estimate of fair value. This price is lighter than the Bozo band. Recheck kickoff and inactives; overlapping markets on the same game are not independent.",
-      "selection": "Under 44.5",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/den-broncos-%40-lv-raiders/34118240"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "line": -3.5,
-        "odds": -113,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "Dallas at Los Angeles Rams",
-      "id": "w15-sun26-19",
-      "kickoff": "2026-12-20T21:25:00Z",
-      "market": "spread",
-      "rank": 42,
-      "reason": "Observed main-market price; this is not an independent estimate of fair value. This price is lighter than the Bozo band. Recheck kickoff and inactives; overlapping markets on the same game are not independent.",
-      "selection": "Los Angeles Rams -3.5",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/dal-cowboys-%40-la-rams/34118085"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "line": 51.5,
-        "odds": -109,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "Dallas at Los Angeles Rams",
-      "id": "w15-sun26-20",
-      "kickoff": "2026-12-20T21:25:00Z",
-      "market": "total",
-      "rank": 43,
-      "reason": "Observed main-market price; this is not an independent estimate of fair value. This price is lighter than the Bozo band. Recheck kickoff and inactives; overlapping markets on the same game are not independent.",
-      "selection": "Under 51.5",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/dal-cowboys-%40-la-rams/34118085"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "odds": 435,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "New England at Kansas City",
-      "id": "w15-sun26-23",
-      "kickoff": "2026-12-22T01:15:00Z",
-      "market": "moneyline",
-      "rank": 44,
-      "reason": "Observed main-market price; this is not an independent estimate of fair value. Plus odds are outside the Bozo band. Recheck kickoff and inactives; overlapping markets on the same game are not independent.",
-      "selection": "New England ML",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/ne-patriots-%40-kc-chiefs/34118257"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "On hold"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "line": 36.5,
-        "odds": -119,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "New England at Kansas City",
-      "id": "w15-sun26-24",
-      "kickoff": "2026-12-22T01:15:00Z",
-      "market": "total",
-      "rank": 45,
-      "reason": "The current number differs from the model line; the edge does not transfer. This price is lighter than the Bozo band. Recheck kickoff and inactives; overlapping markets on the same game are not independent.",
-      "selection": "Over 36.5",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/ne-patriots-%40-kc-chiefs/34118257"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "On hold"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "line": 3,
-        "odds": -102,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "Cincinnati at Carolina",
-      "id": "w15-sun26-25",
-      "kickoff": "2026-12-20T18:00:00Z",
-      "market": "spread",
-      "rank": 46,
-      "reason": "The current number differs from the model line; the edge does not transfer. This price is lighter than the Bozo band. Recheck kickoff and inactives; overlapping markets on the same game are not independent.",
-      "selection": "Carolina +3",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/cin-bengals-%40-car-panthers/34118044"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "alternate": {
-        "book": "DraftKings",
-        "line": 44.5,
-        "odds": -283,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "Dallas at Los Angeles Rams",
-      "id": "w15-sun26-dal-lar-o445",
-      "kickoff": "2026-12-20T21:25:00Z",
-      "market": "total",
-      "rank": 47,
-      "reason": "Exact alternate requires 73.9% to break even. The main total is not a cover probability at 44.5; no separately verified edge and this conflicts with the same-game main under angle.",
-      "selection": "Over 44.5",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/dal-cowboys-%40-la-rams/34118085"
+          "as_of": "2026-12-21T15:35:48.328Z",
+          "name": "BetSharp, BetMGM market observation",
+          "url": "https://betsharp.com/nfl/game/2026-12-21-new-england-patriots-at-kansas-city-chiefs"
         },
         {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "Rams matchup and injury context",
-          "url": "https://www.therams.com/news/one-game-at-a-time-rams-look-to-outdraw-cowboys-week-15-game-preview"
+          "as_of": "2026-12-19T19:52:00Z",
+          "name": "Kansas City Chiefs official Week 15 injury report",
+          "url": "https://www.chiefs.com/news/week-15-injury-report-patriots-vs-chiefs-2026"
         }
       ],
       "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "odds": -217,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "Dallas at Los Angeles Rams",
-      "id": "w15-sun26-lar-ml",
-      "kickoff": "2026-12-20T21:25:00Z",
-      "market": "moneyline",
-      "rank": 48,
-      "reason": "Inside the price band but needs 68.5% to break even. No independent same-quote probability clears that bar. Do not combine with the Rams spread as independent evidence.",
-      "selection": "Los Angeles Rams ML",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/dal-cowboys-%40-la-rams/34118085"
-        },
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "Rams matchup and injury context",
-          "url": "https://www.therams.com/news/one-game-at-a-time-rams-look-to-outdraw-cowboys-week-15-game-preview"
-        }
-      ],
-      "sport": "nfl",
-      "status": "hold",
-      "quote_state": "Started / archived"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "line": 7,
-        "odds": -105,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "Appalachian State vs Middle Tennessee",
-      "id": "w15-sun26-mtsu7",
-      "kickoff": "2026-12-21T16:00:00Z",
-      "market": "spread",
-      "rank": 49,
-      "reason": "Public SP+ and PRIME each project Appalachian State to win by less than seven. The spread quote is outside the Bozo band; bowl roster changes and exact alternate probability remain unverified.",
-      "selection": "Middle Tennessee +7",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/appalachian-state-%40-middle-tennessee/35157459"
-        },
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "College Football Charts public SP+ and PRIME",
-          "url": "https://collegefootballcharts.com/this-week"
-        },
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "NCAA official bowl schedule",
-          "url": "https://www.ncaa.com/news/football/article/2026-12-15/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
-        }
-      ],
-      "sport": "cfb",
-      "status": "hold",
-      "quote_state": "On hold"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "line": 13.5,
-        "odds": -108,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "Western Michigan vs Texas State",
-      "id": "w15-sun26-wmu135",
-      "kickoff": "2026-12-21T19:30:00Z",
-      "market": "spread",
-      "rank": 50,
-      "reason": "Public SP+ and PRIME each project a narrower Texas State win. The price is outside the Bozo band and model margins are not cover probabilities. Check bowl lineup changes.",
-      "selection": "Western Michigan +13.5",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/western-michigan-%40-texas-state/35157458"
-        },
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "College Football Charts public SP+ and PRIME",
-          "url": "https://collegefootballcharts.com/this-week"
-        },
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "NCAA official bowl schedule",
-          "url": "https://www.ncaa.com/news/football/article/2026-12-15/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
-        }
-      ],
-      "sport": "cfb",
-      "status": "hold",
-      "quote_state": "On hold"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "odds": -270,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "Appalachian State vs Middle Tennessee",
-      "id": "w15-sun26-appml",
-      "kickoff": "2026-12-21T16:00:00Z",
-      "market": "moneyline",
-      "rank": 51,
-      "reason": "Requires 73.0% to break even. The public model comparison does not show enough independent support at this price; hold.",
-      "selection": "Appalachian State ML",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/appalachian-state-%40-middle-tennessee/35157459"
-        },
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "College Football Charts public SP+ and PRIME",
-          "url": "https://collegefootballcharts.com/this-week"
-        },
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "NCAA official bowl schedule",
-          "url": "https://www.ncaa.com/news/football/article/2026-12-15/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
-        }
-      ],
-      "sport": "cfb",
-      "status": "hold",
-      "quote_state": "On hold"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "odds": -500,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "Western Michigan vs Texas State",
-      "id": "w15-sun26-txml",
-      "kickoff": "2026-12-21T19:30:00Z",
-      "market": "moneyline",
-      "rank": 52,
-      "reason": "At the outer price limit, needs 83.3% to break even. Public win indications and spread comparisons do not independently justify that price.",
-      "selection": "Texas State ML",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/western-michigan-%40-texas-state/35157458"
-        },
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "College Football Charts public SP+ and PRIME",
-          "url": "https://collegefootballcharts.com/this-week"
-        },
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "NCAA official bowl schedule",
-          "url": "https://www.ncaa.com/news/football/article/2026-12-15/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
-        }
-      ],
-      "sport": "cfb",
-      "status": "hold",
-      "quote_state": "On hold"
-    },
-    {
-      "base": {
-        "book": "DraftKings",
-        "line": 51.5,
-        "odds": -105,
-        "quoted_at": "2026-12-20T15:42:33.941Z"
-      },
-      "event": "Appalachian State vs Middle Tennessee",
-      "id": "w15-sun26-appu515",
-      "kickoff": "2026-12-21T16:00:00Z",
-      "market": "total",
-      "rank": 53,
-      "reason": "Exact total is outside the Bozo band. Public spread ratings cannot establish a total or alternate-line edge.",
-      "selection": "Under 51.5",
-      "sources": [
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "DraftKings public event board",
-          "url": "https://sportsbook.draftkings.com/event/appalachian-state-%40-middle-tennessee/35157459"
-        },
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "College Football Charts public SP+ and PRIME",
-          "url": "https://collegefootballcharts.com/this-week"
-        },
-        {
-          "as_of": "2026-12-20T15:42:33.941Z",
-          "name": "NCAA official bowl schedule",
-          "url": "https://www.ncaa.com/news/football/article/2026-12-15/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
-        }
-      ],
-      "sport": "cfb",
       "status": "hold",
       "quote_state": "On hold"
     }
   ],
   "published_weeks": [
+    {
+      "week": "2026-12-21",
+      "title": "Dec 21 Bozo Menu · 0 cleared · partial price verification",
+      "revision": 1,
+      "published_at": "2026-12-21T15:36:21.815Z"
+    },
     {
       "week": "2026-12-14",
       "title": "Dec 20 Bozo Menu · weekend quote refresh · 0 cleared",
@@ -1560,8 +725,8 @@
     }
   ],
   "snapshot": {
-    "checked_at": "2026-12-21T08:56:05.074Z",
-    "source": "https://toto.jkapcar4.workers.dev/bozo/menu.json?week=2026-12-14",
-    "notice": "Static copy checked 2026-12-21T08:56:05.074Z. Refresh is attempted hourly; delays or failures can leave this copy behind the publisher. Compare the week, revision and source publication time. These are saved research observations, not live odds or available bets. Holds and scratches are not active recommendations."
+    "checked_at": "2026-12-21T18:58:40.045Z",
+    "source": "https://toto.jkapcar4.workers.dev/bozo/menu.json?week=2026-12-21",
+    "notice": "Static copy checked 2026-12-21T18:58:40.045Z. Refresh is attempted hourly; delays or failures can leave this copy behind the publisher. Compare the week, revision and source publication time. These are saved research observations, not live odds or available bets. Holds and scratches are not active recommendations."
   }
 }
