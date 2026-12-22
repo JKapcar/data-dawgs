@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-21",
- "source": "Data Dawgs reimplementation of FiveThirtyEight 538 Classic Elo at commit fbec1afa38ece5befe24fb21be8ddba8eb160fe6; state extended with nflverse/nfldata at 1b55b4f15f4c0646a189783210afea7af4f1554f.",
+ "as_of": "2026-12-22",
+ "source": "Data Dawgs reimplementation of FiveThirtyEight 538 Classic Elo at commit fbec1afa38ece5befe24fb21be8ddba8eb160fe6; state extended with nflverse/nfldata at 169f1ab24def451e75acc6e7c762dc483cc72b98.",
  "tier": "labs",
  "graded": false,
  "note": "Prospective 2026 probabilities from the original 538 Classic Elo mathematics. They are ungraded, contain no QB, injury, weather or market adjustment, and are a permanent simple benchmark rather than a claim of current superiority.",
@@ -14,7 +14,7 @@
   "methodology_url": "https://datadawgs216.com/data/538-classic-methodology.md"
  },
  "provenance": {
-  "generated_at": "2026-12-21T05:22:00.970821Z",
+  "generated_at": "2026-12-22T06:35:28.232895Z",
   "official_reference": {
    "repository": "fivethirtyeight/nfl-elo-game",
    "commit": "fbec1afa38ece5befe24fb21be8ddba8eb160fe6",
@@ -24,15 +24,15 @@
   },
   "modern_history": {
    "repository": "nflverse/nfldata",
-   "commit": "1b55b4f15f4c0646a189783210afea7af4f1554f",
+   "commit": "169f1ab24def451e75acc6e7c762dc483cc72b98",
    "source_data_license": "not-verified-for-nfldata-repository",
-   "games_sha256": "5992d2edcbfcdc3b65231c1855150cd397bfa819acc6d9adc47c003b01fd2b45",
+   "games_sha256": "54d22b0fcddd8c7f91ee272dba368aa4cbc7b0c83d58eed7becadf022e1e3bb0",
    "games_replayed": 1424,
    "first_game": "2021_01_DAL_TB",
    "last_game": "2025_22_SEA_NE",
    "last_game_date": "2026-02-08"
   },
-  "schedule_snapshot_id": "sha256:109d4d84843819cfdd285fefe67fdac67fad8930fbec11a542e114517c82171d",
+  "schedule_snapshot_id": "sha256:e2f9ba7c6f1327adb66e6504e3fa4754087e6b74c14496371680075502bcbf1b",
   "input_material": {
    "model": {
     "id": "538-classic",
@@ -50,11 +50,11 @@
    },
    "modern_history": {
     "repository": "nflverse/nfldata",
-    "commit": "1b55b4f15f4c0646a189783210afea7af4f1554f",
-    "games_sha256": "5992d2edcbfcdc3b65231c1855150cd397bfa819acc6d9adc47c003b01fd2b45",
+    "commit": "169f1ab24def451e75acc6e7c762dc483cc72b98",
+    "games_sha256": "54d22b0fcddd8c7f91ee272dba368aa4cbc7b0c83d58eed7becadf022e1e3bb0",
     "games_replayed": 1424
    },
-   "schedule_snapshot_id": "sha256:109d4d84843819cfdd285fefe67fdac67fad8930fbec11a542e114517c82171d",
+   "schedule_snapshot_id": "sha256:e2f9ba7c6f1327adb66e6504e3fa4754087e6b74c14496371680075502bcbf1b",
    "target_season_ratings": [
     {
      "team": "ARI",
@@ -196,9 +196,9 @@
   "note": "This proves the published mathematics were reproduced; it does not establish current predictive skill or betting profitability."
  },
  "integrity": {
-  "input_snapshot_id": "sha256:7eceb69579292243396a4a0a696b79be88eb8f87979ff6e9b19d816eb0ac224d",
-  "snapshot_id": "sha256:7bd0af2984b5ac6fba28a03fff8698695ece833cdd13c44978bfdfcb7f7040ed",
-  "forecast_rows": 49,
+  "input_snapshot_id": "sha256:e903eb04cfe271d8df271aa0fa31ea46861204cb8203f8f6195453726fa55e8a",
+  "snapshot_id": "sha256:b50a2a07d62aa278773445a3faa171be70ae4f683cc6f2dc17e3a7b8c52b9b3e",
+  "forecast_rows": 48,
   "team_rows": 32
  },
  "data": {
@@ -334,19 +334,6 @@
    }
   ],
   "forecasts": [
-   {
-    "game_id": "2026_15_NE_KC",
-    "season": 2026,
-    "week": 15,
-    "kickoff_at": "2026-12-22T01:15:00Z",
-    "home_team": "KC",
-    "away_team": "NE",
-    "neutral_site": false,
-    "home_elo": 1491.71403,
-    "away_elo": 1598.791272,
-    "home_field_elo": 65,
-    "home_win_probability": 0.43974
-   },
    {
     "game_id": "2026_16_HOU_PHI",
     "season": 2026,
@@ -974,6 +961,6 @@
   ]
  },
  "tier_meaning": "Pup — live and useful, not yet validated. It may compute real answers and still have open questions about calibration, assumptions, data quality or edge. Everything starts here.",
- "built": "2026-12-21",
+ "built": "2026-12-22",
  "canonical_url": "https://datadawgs216.com/data/538-classic.json"
 }
