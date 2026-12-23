@@ -2,7 +2,7 @@
  "source_page": "/stats.html",
  "tier": "dawg",
  "graded": false,
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "source": "nflverse play-by-play; current-season completed games refreshed daily, with corrections; historical seasons retain their dated snapshots. See data.coverage for exact games, source hash and timestamps.",
  "note": "Aggregated by the PRIMARY BALL HANDLER: the passer on a dropback, the ball carrier on a rush. There is no receiving EPA here and there cannot be — the play-by-play snapshot carries one name per play, so the whole value of a completed pass is credited to the quarterback and a receiver appears only for his own carries. Regular season only, plays with a down. Descriptive aggregates, not projections: do not read 2025 as 2026. 2026 is Weeks 1-15 ONLY (224 games): incomplete-season coverage, with the season minimums prorated to 124 dropbacks / 62 rushes. The pooled table spans every season in the snapshot, including the partial one.",
  "field_notes": {
@@ -87,8 +87,8 @@
     "captured": "2026-07-29"
    },
    "2026": {
-    "plays": 28773,
-    "reg_plays_with_down": 28672,
+    "plays": 28772,
+    "reg_plays_with_down": 28671,
     "season_types": [
      "REG"
     ],
@@ -390,12 +390,12 @@
      "WAS": 14
     },
     "through": "2026-12-21",
-    "captured": "2026-12-22",
-    "refreshed_at": "2026-12-22T18:16:34.551872Z",
+    "captured": "2026-12-23",
+    "refreshed_at": "2026-12-23T18:13:41.631706Z",
     "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz",
-    "source_updated": "Tue, 22 Dec 2026 10:01:24 GMT",
-    "source_sha256": "855bba61a85c60a065e8f4b7eef56a3b1dd06bec2fa488640b0a80d8e73011b6",
-    "schedule_sha256": "938edade550ad9e3f386b3f077ee66fee32525551818fd61db128b181e37be21",
+    "source_updated": "Wed, 23 Dec 2026 10:01:35 GMT",
+    "source_sha256": "299b4366c50f2f30e588ee34bbbea66e95376fe4eae440b52ae0eaf25191048c",
+    "schedule_sha256": "bb1f869b00ab77e3581f2b81697b2d1ed23c1999bdabdc2fc2dae79c215ed8f2",
     "pending_games": [],
     "refresh_frequency": "daily at 11:43 UTC",
     "note": "Completed games only, including incomplete weeks. Daily published nflverse EPA; not live. Historical seasons retained; current-season corrections incorporated."
@@ -5272,17 +5272,17 @@
     {
      "player": "P.Mahomes",
      "team": "KC",
-     "plays": 544,
+     "plays": 543,
      "dropbacks": 536,
-     "rushes": 8,
-     "epa_per_play": 0.1301,
-     "success": 0.4945,
+     "rushes": 7,
+     "epa_per_play": 0.1297,
+     "success": 0.4936,
      "epa_per_dropback": 0.1291,
      "dropback_success": 0.4944,
      "cpoe": -0.0748,
-     "epa_per_rush": 0.1987,
-     "rush_success": 0.5,
-     "total_epa": 70.79
+     "epa_per_rush": 0.1714,
+     "rush_success": 0.4286,
+     "total_epa": 70.4
     },
     {
      "player": "T.Lawrence",
@@ -6847,17 +6847,17 @@
    {
     "player": "P.Mahomes",
     "team": "KC",
-    "plays": 2584,
+    "plays": 2583,
     "dropbacks": 2569,
-    "rushes": 15,
-    "epa_per_play": 0.1411,
-    "success": 0.4965,
+    "rushes": 14,
+    "epa_per_play": 0.141,
+    "success": 0.4963,
     "epa_per_dropback": 0.1411,
     "dropback_success": 0.4967,
     "cpoe": 1.5226,
-    "epa_per_rush": 0.156,
-    "rush_success": 0.4667,
-    "total_epa": 364.7
+    "epa_per_rush": 0.1393,
+    "rush_success": 0.4286,
+    "total_epa": 364.31
    },
    {
     "player": "L.Jackson",
@@ -9686,6 +9686,6 @@
   ]
  },
  "tier_meaning": "Working Dawg — earned its collar. Evidence survived validation: receipts against a benchmark chosen in advance for forecasters, named sources and reproducible maths for measurement tools.",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "canonical_url": "https://datadawgs216.com/data/epa-players.json"
 }
