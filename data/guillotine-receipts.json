@@ -2,7 +2,7 @@
   "tier": "labs",
   "tier_meaning": "Pup — live and useful, not yet validated. It may compute real answers and still have open questions about calibration, assumptions, data quality or edge. Everything starts here.",
   "graded": false,
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "source": "Sleeper league current starters and completed matchup points; Data Dawgs weekly player simulation",
   "note": "Prospective pregame forecasts. Roster IDs only; no ownership identities or player rosters. Multiclass Brier is the sum of squared chop-probability errors; lower is better. Repeated full ties await resolution.",
   "canonical_url": "https://datadawgs216.com/data/guillotine-receipts.json",
@@ -5286,6 +5286,100 @@
         }
       ],
       "brier": 0.8027185400000001
+    },
+    {
+      "receipt_id": "1400972302392262656:2026:16",
+      "league_id": "1400972302392262656",
+      "season": 2026,
+      "week": 16,
+      "captured_at": "2026-12-24T19:58:15.738Z",
+      "kickoff_at": "2026-12-25T01:15:00.000Z",
+      "last_kickoff_at": "2026-12-29T01:15:00.000Z",
+      "model_version": "guillotine-weekly-v1",
+      "feed_sha256": "61b2716544539cc73c180e4ee0a2ed9bd256466ef4091e3bb65ede8dfae9e143",
+      "lineup_sha256": "3504dccbaf34ec9dc2117877293ee61e402798b6a2ef2bb23f43f2631b8ebc0a",
+      "n": 10000,
+      "status": "pending",
+      "chop_line": 122.45,
+      "rows": [
+        {
+          "rid": 1,
+          "mean": 147.72431305962115,
+          "lo": 119.46947401440676,
+          "hi": 175.4756559528277,
+          "risk": 0.218,
+          "survival": 0.782,
+          "draft_position": 6,
+          "prior_season_points": 1637.34
+        },
+        {
+          "rid": 2,
+          "mean": 142.08824232427526,
+          "lo": 113.18487051626097,
+          "hi": 171.07263521586245,
+          "risk": 0.3169,
+          "survival": 0.6831,
+          "draft_position": 10,
+          "prior_season_points": 1903.18
+        },
+        {
+          "rid": 3,
+          "mean": 134.92077586324083,
+          "lo": 107.4293448711681,
+          "hi": 162.7940204295956,
+          "risk": 0.4651,
+          "survival": 0.5348999999999999,
+          "draft_position": 11,
+          "prior_season_points": 1706.72
+        }
+      ]
+    },
+    {
+      "receipt_id": "1389344040964599808:2026:16",
+      "league_id": "1389344040964599808",
+      "season": 2026,
+      "week": 16,
+      "captured_at": "2026-12-24T19:58:15.738Z",
+      "kickoff_at": "2026-12-25T01:15:00.000Z",
+      "last_kickoff_at": "2026-12-29T01:15:00.000Z",
+      "model_version": "guillotine-weekly-v1",
+      "feed_sha256": "61b2716544539cc73c180e4ee0a2ed9bd256466ef4091e3bb65ede8dfae9e143",
+      "lineup_sha256": "725b68218fda1e419ffc0e6b172dbe14ce9f935c62f58b7920642d7e09c41d00",
+      "n": 10000,
+      "status": "pending",
+      "chop_line": 108.18,
+      "rows": [
+        {
+          "rid": 14,
+          "mean": 128.55651536162344,
+          "lo": 103.58228426537441,
+          "hi": 153.41587243145207,
+          "risk": 0.2529,
+          "survival": 0.7471,
+          "draft_position": 15,
+          "prior_season_points": 1573
+        },
+        {
+          "rid": 11,
+          "mean": 128.3072796045501,
+          "lo": 103.6438207871385,
+          "hi": 153.22537606872635,
+          "risk": 0.2565,
+          "survival": 0.7435,
+          "draft_position": 16,
+          "prior_season_points": 1614.76
+        },
+        {
+          "rid": 17,
+          "mean": 118.02502901048437,
+          "lo": 91.9750481181948,
+          "hi": 143.8858931744764,
+          "risk": 0.4906,
+          "survival": 0.5094000000000001,
+          "draft_position": 9,
+          "prior_season_points": 1497.7
+        }
+      ]
     }
   ]
 }
