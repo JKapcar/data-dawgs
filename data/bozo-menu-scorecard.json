@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "source": "Data Dawgs public Bozo Menu (Worker /bozo/menu.json) graded against Worker /scores finals and DraftKings near-closes (SportsGameOdds).",
  "tier": "labs",
  "graded": true,
@@ -26,14 +26,14 @@
    "close": "clv_points and close MAE are measured against the DraftKings near-close"
   },
   "menu": {
-   "n_graded": 389,
-   "wins": 238,
-   "losses": 151,
+   "n_graded": 394,
+   "wins": 239,
+   "losses": 155,
    "pushes": 1,
-   "hit_rate": 0.6118,
+   "hit_rate": 0.6066,
    "hit_wilson90": [
-    0.5705,
-    0.6516
+    0.5655,
+    0.6462
    ],
    "clv_points": {
     "n": 45,
@@ -169,14 +169,14 @@
   ],
   "edge_buckets": {
    "none": {
-    "n_graded": 317,
-    "wins": 197,
+    "n_graded": 318,
+    "wins": 198,
     "losses": 120,
     "pushes": 1,
-    "hit_rate": 0.6215,
+    "hit_rate": 0.6226,
     "hit_wilson90": [
-     0.5758,
-     0.6651
+     0.5771,
+     0.6661
     ],
     "clv_points": {
      "n": 0,
@@ -249,14 +249,14 @@
     "verdict": "insufficient (n=5 < 30)"
    },
    "points: 3-5": {
-    "n_graded": 18,
+    "n_graded": 19,
     "wins": 9,
-    "losses": 9,
+    "losses": 10,
     "pushes": 0,
-    "hit_rate": 0.5,
+    "hit_rate": 0.4737,
     "hit_wilson90": [
-     0.3193,
-     0.6807
+     0.3007,
+     0.6533
     ],
     "clv_points": {
      "n": 13,
@@ -266,17 +266,17 @@
      "n": 10,
      "mean": 0.493
     },
-    "verdict": "insufficient (n=18 < 30)"
+    "verdict": "insufficient (n=19 < 30)"
    },
    "points: 5+": {
-    "n_graded": 17,
+    "n_graded": 19,
     "wins": 8,
-    "losses": 9,
+    "losses": 11,
     "pushes": 0,
-    "hit_rate": 0.4706,
+    "hit_rate": 0.4211,
     "hit_wilson90": [
-     0.2896,
-     0.6596
+     0.2563,
+     0.6055
     ],
     "clv_points": {
      "n": 9,
@@ -286,17 +286,17 @@
      "n": 5,
      "mean": 0.5195
     },
-    "verdict": "insufficient (n=17 < 30)"
+    "verdict": "insufficient (n=19 < 30)"
    },
    "points: <3": {
-    "n_graded": 30,
+    "n_graded": 31,
     "wins": 18,
-    "losses": 12,
+    "losses": 13,
     "pushes": 0,
-    "hit_rate": 0.6,
+    "hit_rate": 0.5806,
     "hit_wilson90": [
-     0.4506,
-     0.7329
+     0.4342,
+     0.7141
     ],
     "clv_points": {
      "n": 23,
@@ -311,6 +311,6 @@
   }
  },
  "tier_meaning": "Pup — live and useful, not yet validated. It may compute real answers and still have open questions about calibration, assumptions, data quality or edge. Everything starts here.",
- "built": "2026-12-23T19:36:32.993Z",
+ "built": "2026-12-24T13:57:38.803Z",
  "canonical_url": "https://datadawgs216.com/data/bozo-menu-scorecard.json"
 }
