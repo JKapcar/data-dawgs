@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-22",
- "source": "nfelodcm 0.2.21 typed load of nflverse/nfldata data/games.csv at commit 169f1ab24def451e75acc6e7c762dc483cc72b98.",
+ "as_of": "2026-12-25",
+ "source": "nfelodcm 0.2.21 typed load of nflverse/nfldata data/games.csv at commit 541a043e1e487c348e5a984c532ef411880baaf7.",
  "tier": "labs",
  "graded": false,
  "note": "Canonical schedule facts only. Market prices are deliberately excluded because the upstream table does not identify their book and observation timestamp. Git history retains every changed snapshot; models must record integrity.snapshot_id in receipts.",
@@ -10,10 +10,10 @@
   "loader_license": "MIT",
   "source_repository": "nflverse/nfldata",
   "source_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-  "source_commit": "169f1ab24def451e75acc6e7c762dc483cc72b98",
-  "source_committed_at": "2026-12-22T06:35:20Z",
+  "source_commit": "541a043e1e487c348e5a984c532ef411880baaf7",
+  "source_committed_at": "2026-12-25T05:45:19Z",
   "source_data_license": "not-verified-for-nfldata-repository",
-  "captured_at": "2026-12-22T06:35:27.096844Z",
+  "captured_at": "2026-12-25T05:48:51.014924Z",
   "manual_result_amendments": [
    {
     "game_id": "2026_09_LAR_WAS",
@@ -173,7 +173,7 @@
   ]
  },
  "integrity": {
-  "snapshot_id": "sha256:e2f9ba7c6f1327adb66e6504e3fa4754087e6b74c14496371680075502bcbf1b",
+  "snapshot_id": "sha256:7772245a818266b84390fba2456b2b4e8332b8ae996e009618cd81f4994ddb18",
   "algorithm": "SHA-256 of canonical UTF-8 JSON for data.games (sorted object keys, no insignificant whitespace).",
   "rows": 272,
   "regular_season_rows": 272
@@ -4002,9 +4002,9 @@
     "divisional": false,
     "away_rest_days": 4,
     "home_rest_days": 5,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 17,
+    "home_score": 13
    },
    {
     "game_id": "2026_16_GB_CHI",
@@ -4808,6 +4808,6 @@
   ]
  },
  "tier_meaning": "Pup — live and useful, not yet validated. It may compute real answers and still have open questions about calibration, assumptions, data quality or edge. Everything starts here.",
- "built": "2026-12-22",
+ "built": "2026-12-25",
  "canonical_url": "https://datadawgs216.com/data/nfl-schedule.json"
 }
