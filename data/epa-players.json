@@ -2,9 +2,9 @@
  "source_page": "/stats.html",
  "tier": "dawg",
  "graded": false,
- "as_of": "2026-12-24",
+ "as_of": "2026-12-25",
  "source": "nflverse play-by-play; current-season completed games refreshed daily, with corrections; historical seasons retain their dated snapshots. See data.coverage for exact games, source hash and timestamps.",
- "note": "Aggregated by the PRIMARY BALL HANDLER: the passer on a dropback, the ball carrier on a rush. There is no receiving EPA here and there cannot be — the play-by-play snapshot carries one name per play, so the whole value of a completed pass is credited to the quarterback and a receiver appears only for his own carries. Regular season only, plays with a down. Descriptive aggregates, not projections: do not read 2025 as 2026. 2026 is Weeks 1-15 ONLY (224 games): incomplete-season coverage, with the season minimums prorated to 124 dropbacks / 62 rushes. The pooled table spans every season in the snapshot, including the partial one.",
+ "note": "Aggregated by the PRIMARY BALL HANDLER: the passer on a dropback, the ball carrier on a rush. There is no receiving EPA here and there cannot be — the play-by-play snapshot carries one name per play, so the whole value of a completed pass is credited to the quarterback and a receiver appears only for his own carries. Regular season only, plays with a down. Descriptive aggregates, not projections: do not read 2025 as 2026. 2026 is Weeks 1-16 ONLY (225 games): incomplete-season coverage, with the season minimums prorated to 125 dropbacks / 63 rushes. The pooled table spans every season in the snapshot, including the partial one.",
  "field_notes": {
   "epa_per_play": "EPA per play over everything he handled the ball on",
   "epa_per_dropback": "EPA per dropback as the passer; null if he never dropped back",
@@ -32,8 +32,8 @@
    },
    "partial_season": {
     "2026": {
-     "dropbacks": 124,
-     "rushes": 62,
+     "dropbacks": 125,
+     "rushes": 63,
      "weeks": [
       1,
       2,
@@ -49,7 +49,8 @@
       12,
       13,
       14,
-      15
+      15,
+      16
      ],
      "rule": "full-season bar x weeks covered / 17, rounded up"
     }
@@ -87,8 +88,8 @@
     "captured": "2026-07-29"
    },
    "2026": {
-    "plays": 28772,
-    "reg_plays_with_down": 28671,
+    "plays": 28899,
+    "reg_plays_with_down": 28798,
     "season_types": [
      "REG"
     ],
@@ -107,11 +108,12 @@
      12,
      13,
      14,
-     15
+     15,
+     16
     ],
     "postseason_weeks": [],
-    "games": 224,
-    "regular_games": 224,
+    "games": 225,
+    "regular_games": 225,
     "games_per_week": {
      "1": 16,
      "2": 16,
@@ -127,7 +129,8 @@
      "12": 16,
      "13": 14,
      "14": 15,
-     "15": 16
+     "15": 16,
+     "16": 1
     },
     "game_ids": [
      "2026_01_ARI_LAC",
@@ -353,7 +356,8 @@
      "2026_15_NO_TB",
      "2026_15_NYJ_ARI",
      "2026_15_SEA_PHI",
-     "2026_15_SF_LAC"
+     "2026_15_SF_LAC",
+     "2026_16_HOU_PHI"
     ],
     "games_by_team": {
      "ARI": 14,
@@ -368,7 +372,7 @@
      "DEN": 14,
      "DET": 14,
      "GB": 14,
-     "HOU": 14,
+     "HOU": 15,
      "IND": 14,
      "JAX": 14,
      "KC": 14,
@@ -381,7 +385,7 @@
      "NO": 14,
      "NYG": 14,
      "NYJ": 14,
-     "PHI": 14,
+     "PHI": 15,
      "PIT": 14,
      "SEA": 14,
      "SF": 14,
@@ -389,13 +393,13 @@
      "TEN": 14,
      "WAS": 14
     },
-    "through": "2026-12-21",
-    "captured": "2026-12-24",
-    "refreshed_at": "2026-12-24T17:56:00.639106Z",
+    "through": "2026-12-24",
+    "captured": "2026-12-25",
+    "refreshed_at": "2026-12-25T17:56:18.416621Z",
     "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz",
-    "source_updated": "Thu, 24 Dec 2026 10:01:33 GMT",
-    "source_sha256": "299b4366c50f2f30e588ee34bbbea66e95376fe4eae440b52ae0eaf25191048c",
-    "schedule_sha256": "953260c5b6a0374e988ca0799f4c31e722c1d04285358075d73ca8fe1c12eb21",
+    "source_updated": "Fri, 25 Dec 2026 10:01:35 GMT",
+    "source_sha256": "250fe1ada3202620594853612978815f1cc71b06c6a19df3b24a3e1d42390d27",
+    "schedule_sha256": "122e45d1bc800fb75b1bd47bc288531b0e04041f4abedcd03f3bb88eabc3c3f5",
     "pending_games": [],
     "refresh_frequency": "daily at 11:43 UTC",
     "note": "Completed games only, including incomplete weeks. Daily published nflverse EPA; not live. Historical seasons retained; current-season corrections incorporated."
@@ -5302,17 +5306,17 @@
     {
      "player": "C.Stroud",
      "team": "HOU",
-     "plays": 626,
-     "dropbacks": 613,
-     "rushes": 13,
-     "epa_per_play": 0.1068,
-     "success": 0.4665,
-     "epa_per_dropback": 0.1108,
-     "dropback_success": 0.4649,
-     "cpoe": 0.5872,
-     "epa_per_rush": -0.0815,
-     "rush_success": 0.5385,
-     "total_epa": 66.86
+     "plays": 659,
+     "dropbacks": 645,
+     "rushes": 14,
+     "epa_per_play": 0.0991,
+     "success": 0.4598,
+     "epa_per_dropback": 0.1021,
+     "dropback_success": 0.4574,
+     "cpoe": 0.4288,
+     "epa_per_rush": -0.0421,
+     "rush_success": 0.5714,
+     "total_epa": 65.28
     },
     {
      "player": "C.Williams",
@@ -6218,21 +6222,6 @@
      "total_epa": -9.84
     },
     {
-     "player": "T.McKee",
-     "team": "PHI",
-     "plays": 151,
-     "dropbacks": 149,
-     "rushes": 2,
-     "epa_per_play": -0.0667,
-     "success": 0.4305,
-     "epa_per_dropback": -0.0748,
-     "dropback_success": 0.4295,
-     "cpoe": -1.16,
-     "epa_per_rush": 0.535,
-     "rush_success": 0.5,
-     "total_epa": -10.07
-    },
-    {
      "player": "D.Singletary",
      "team": "NYG",
      "plays": 64,
@@ -6633,19 +6622,34 @@
      "total_epa": -18.42
     },
     {
+     "player": "T.McKee",
+     "team": "PHI",
+     "plays": 182,
+     "dropbacks": 180,
+     "rushes": 2,
+     "epa_per_play": -0.1145,
+     "success": 0.4121,
+     "epa_per_dropback": -0.1217,
+     "dropback_success": 0.4111,
+     "cpoe": -2.4049,
+     "epa_per_rush": 0.535,
+     "rush_success": 0.5,
+     "total_epa": -20.84
+    },
+    {
      "player": "W.Marks",
      "team": "HOU",
-     "plays": 147,
+     "plays": 167,
      "dropbacks": 0,
-     "rushes": 147,
-     "epa_per_play": -0.1338,
-     "success": 0.3537,
+     "rushes": 167,
+     "epa_per_play": -0.1277,
+     "success": 0.3593,
      "epa_per_dropback": null,
      "dropback_success": null,
      "cpoe": null,
-     "epa_per_rush": -0.1338,
-     "rush_success": 0.3537,
-     "total_epa": -19.67
+     "epa_per_rush": -0.1277,
+     "rush_success": 0.3593,
+     "total_epa": -21.32
     },
     {
      "player": "O.Hampton",
@@ -6952,17 +6956,17 @@
    {
     "player": "C.Stroud",
     "team": "HOU",
-    "plays": 2397,
-    "dropbacks": 2356,
-    "rushes": 41,
-    "epa_per_play": 0.0849,
-    "success": 0.4593,
-    "epa_per_dropback": 0.0873,
-    "dropback_success": 0.4563,
-    "cpoe": -0.1727,
-    "epa_per_rush": -0.0517,
-    "rush_success": 0.6341,
-    "total_epa": 203.61
+    "plays": 2430,
+    "dropbacks": 2388,
+    "rushes": 42,
+    "epa_per_play": 0.0831,
+    "success": 0.4576,
+    "epa_per_dropback": 0.0853,
+    "dropback_success": 0.4544,
+    "cpoe": -0.2057,
+    "epa_per_rush": -0.0393,
+    "rush_success": 0.6429,
+    "total_epa": 202.03
    },
    {
     "player": "T.Lawrence",
@@ -7970,20 +7974,20 @@
      },
      {
       "team": "PHI",
-      "plays": 96
+      "plays": 109
      }
     ],
-    "plays": 324,
+    "plays": 337,
     "dropbacks": 0,
-    "rushes": 324,
-    "epa_per_play": -0.0476,
-    "success": 0.3889,
+    "rushes": 337,
+    "epa_per_play": -0.0456,
+    "success": 0.3887,
     "epa_per_dropback": null,
     "dropback_success": null,
     "cpoe": null,
-    "epa_per_rush": -0.0476,
-    "rush_success": 0.3889,
-    "total_epa": -15.42
+    "epa_per_rush": -0.0456,
+    "rush_success": 0.3887,
+    "total_epa": -15.36
    },
    {
     "player": "G.Minshew II",
@@ -8479,35 +8483,6 @@
     "total_epa": -32.72
    },
    {
-    "player": "A.Dillon",
-    "team": "GB",
-    "teams": [
-     {
-      "team": "GB",
-      "plays": 181
-     },
-     {
-      "team": "CAR",
-      "plays": 17
-     },
-     {
-      "team": "PHI",
-      "plays": 12
-     }
-    ],
-    "plays": 210,
-    "dropbacks": 0,
-    "rushes": 210,
-    "epa_per_play": -0.1566,
-    "success": 0.3429,
-    "epa_per_dropback": null,
-    "dropback_success": null,
-    "cpoe": null,
-    "epa_per_rush": -0.1566,
-    "rush_success": 0.3429,
-    "total_epa": -32.88
-   },
-   {
     "player": "J.Flacco",
     "team": "CLE",
     "teams": [
@@ -8535,6 +8510,35 @@
     "epa_per_rush": -0.1676,
     "rush_success": 0.5882,
     "total_epa": -35.78
+   },
+   {
+    "player": "A.Dillon",
+    "team": "GB",
+    "teams": [
+     {
+      "team": "GB",
+      "plays": 181
+     },
+     {
+      "team": "PHI",
+      "plays": 26
+     },
+     {
+      "team": "CAR",
+      "plays": 17
+     }
+    ],
+    "plays": 224,
+    "dropbacks": 0,
+    "rushes": 224,
+    "epa_per_play": -0.1604,
+    "success": 0.3393,
+    "epa_per_dropback": null,
+    "dropback_success": null,
+    "cpoe": null,
+    "epa_per_rush": -0.1604,
+    "rush_success": 0.3393,
+    "total_epa": -35.93
    },
    {
     "player": "Z.Moss",
@@ -9142,17 +9146,17 @@
    {
     "player": "W.Marks",
     "team": "HOU",
-    "plays": 351,
+    "plays": 371,
     "dropbacks": 0,
-    "rushes": 351,
-    "epa_per_play": -0.1536,
-    "success": 0.3561,
+    "rushes": 371,
+    "epa_per_play": -0.1498,
+    "success": 0.3585,
     "epa_per_dropback": null,
     "dropback_success": null,
     "cpoe": null,
-    "epa_per_rush": -0.1536,
-    "rush_success": 0.3561,
-    "total_epa": -53.93
+    "epa_per_rush": -0.1498,
+    "rush_success": 0.3585,
+    "total_epa": -55.58
    },
    {
     "player": "D.Ridder",
@@ -9686,6 +9690,6 @@
   ]
  },
  "tier_meaning": "Working Dawg — earned its collar. Evidence survived validation: receipts against a benchmark chosen in advance for forecasters, named sources and reproducible maths for measurement tools.",
- "built": "2026-12-24",
+ "built": "2026-12-25",
  "canonical_url": "https://datadawgs216.com/data/epa-players.json"
 }

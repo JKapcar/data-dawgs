@@ -217,18 +217,18 @@
    {
     "path": "/data/epa-players.json",
     "url": "https://datadawgs216.com/data/epa-players.json",
-    "bytes": 206683,
-    "as_of": "2026-12-24",
-    "sha256": "83de18071fdcf66ba503ad4e7f157f81ae1bd92d0bd79f58ac54103e11ae2658",
-    "note": "Aggregated by the PRIMARY BALL HANDLER: the passer on a dropback, the ball carrier on a rush. There is no receiving EPA here and there cannot be — the play-by-play snapshot carries one name per play, so the whole value of a completed pass is credited to the quarterback and a receiver appears only for his own carries. Regular season only, plays with a down. Descriptive aggregates, not projections: do not read 2025 as 2026. 2026 is Weeks 1-15 ONLY (224 games): incomplete-season coverage, with the season minimums prorated to 124 dropbacks / 62 rushes. The pooled table spans every season in the snapshot, including the partial one."
+    "bytes": 206743,
+    "as_of": "2026-12-25",
+    "sha256": "a6fdfbace311044baaad056b4158b35a02e2b19af5a8a6ed6647be945ff55c6c",
+    "note": "Aggregated by the PRIMARY BALL HANDLER: the passer on a dropback, the ball carrier on a rush. There is no receiving EPA here and there cannot be — the play-by-play snapshot carries one name per play, so the whole value of a completed pass is credited to the quarterback and a receiver appears only for his own carries. Regular season only, plays with a down. Descriptive aggregates, not projections: do not read 2025 as 2026. 2026 is Weeks 1-16 ONLY (225 games): incomplete-season coverage, with the season minimums prorated to 125 dropbacks / 63 rushes. The pooled table spans every season in the snapshot, including the partial one."
    },
    {
     "path": "/data/epa-teams.json",
     "url": "https://datadawgs216.com/data/epa-teams.json",
-    "bytes": 115284,
-    "as_of": "2026-12-24",
-    "sha256": "14ece86d4e50f67f12a7de99dff623ae7d85fd0473eb793a7113ea1d6dca1bfa",
-    "note": "Regular season only, plays with a down (excludes kickoffs/XPs/etc). Per-season tables use a 200-dropback minimum for QBs; the pooled table uses 500. 2026 covers Weeks 1-15 ONLY (224 games) — a small sample sensitive to opponent and game script; its QB minimum is the 200 bar prorated to 165 dropbacks. The pooled table spans every season in the snapshot, including the partial one. These are descriptive aggregates, not projections — team EPA is famously unstable year to year, so do not read 2025 as 2026, and do not interpret an incomplete season as a complete season. Dropback EPA counts every dropback including scrambles and penalty-nullified plays and uses play epa, not qb_epa; Rush EPA excludes scrambles and kneels. These will not match nflverse passing_epa / rushing_epa."
+    "bytes": 115597,
+    "as_of": "2026-12-25",
+    "sha256": "a27fd0d2753c10ea9bcba48771fbd40afba3789fccf83471ddadfc434d72513a",
+    "note": "Regular season only, plays with a down (excludes kickoffs/XPs/etc). Per-season tables use a 200-dropback minimum for QBs; the pooled table uses 500. 2026 covers Weeks 1-16 ONLY (225 games) — a small sample sensitive to opponent and game script; its QB minimum is the 200 bar prorated to 166 dropbacks. The pooled table spans every season in the snapshot, including the partial one. These are descriptive aggregates, not projections — team EPA is famously unstable year to year, so do not read 2025 as 2026, and do not interpret an incomplete season as a complete season. Dropback EPA counts every dropback including scrambles and penalty-nullified plays and uses play epa, not qb_epa; Rush EPA excludes scrambles and kneels. These will not match nflverse passing_epa / rushing_epa."
    },
    {
     "path": "/data/forecast-toto.json",
