@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-27",
- "source": "nflverse/nfldata canonical snapshot with the two Week 16 Saturday flex results reconciled against NFL.com and nflverse commit 9b54001b3a02d6493c24c37b709cef8bfb836e37.",
+ "source": "nfelodcm 0.2.21 typed load of nflverse/nfldata data/games.csv at commit 8e5d2665a67176220806ef7eec0a96a6d626fa69.",
  "tier": "labs",
  "graded": false,
  "note": "Canonical schedule facts only. Market prices are deliberately excluded because the upstream table does not identify their book and observation timestamp. Git history retains every changed snapshot; models must record integrity.snapshot_id in receipts.",
@@ -10,10 +10,10 @@
   "loader_license": "MIT",
   "source_repository": "nflverse/nfldata",
   "source_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-  "source_commit": "9b54001b3a02d6493c24c37b709cef8bfb836e37",
-  "source_committed_at": "2026-12-27T13:45:17Z",
+  "source_commit": "8e5d2665a67176220806ef7eec0a96a6d626fa69",
+  "source_committed_at": "2026-12-27T21:16:29Z",
   "source_data_license": "not-verified-for-nfldata-repository",
-  "captured_at": "2026-12-27T13:48:56.924146Z",
+  "captured_at": "2026-12-27T21:24:25.469493Z",
   "manual_result_amendments": [
    {
     "game_id": "2026_09_LAR_WAS",
@@ -173,7 +173,7 @@
   ]
  },
  "integrity": {
-  "snapshot_id": "sha256:575b86bed065ffb7c840897e0a06edf024735ebc052c51c43892aa1bbcb1a80e",
+  "snapshot_id": "sha256:6e9039fd6b0459b8718fa26044e2088d6f6cc91a5e76f7add2997142f1b23b4b",
   "algorithm": "SHA-256 of canonical UTF-8 JSON for data.games (sorted object keys, no insignificant whitespace).",
   "rows": 272,
   "regular_season_rows": 272
@@ -4070,9 +4070,9 @@
     "divisional": false,
     "away_rest_days": 7,
     "home_rest_days": 7,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 16,
+    "home_score": 41
    },
    {
     "game_id": "2026_16_CAR_PIT",
@@ -4087,9 +4087,9 @@
     "divisional": false,
     "away_rest_days": 7,
     "home_rest_days": 7,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 16,
+    "home_score": 6
    },
    {
     "game_id": "2026_16_CIN_IND",
@@ -4138,9 +4138,9 @@
     "divisional": false,
     "away_rest_days": 10,
     "home_rest_days": 7,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 22,
+    "home_score": 20
    },
    {
     "game_id": "2026_16_NE_NYJ",
@@ -4155,9 +4155,9 @@
     "divisional": true,
     "away_rest_days": 6,
     "home_rest_days": 7,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 0,
+    "home_score": 34
    },
    {
     "game_id": "2026_16_TB_ATL",
@@ -4172,9 +4172,9 @@
     "divisional": true,
     "away_rest_days": 7,
     "home_rest_days": 7,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 26,
+    "home_score": 9
    },
    {
     "game_id": "2026_16_WAS_MIN",

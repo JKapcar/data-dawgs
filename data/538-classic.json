@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-27",
- "source": "Data Dawgs reimplementation of FiveThirtyEight 538 Classic Elo at commit fbec1afa38ece5befe24fb21be8ddba8eb160fe6; state extended with nflverse/nfldata at 9b54001b3a02d6493c24c37b709cef8bfb836e37.",
+ "source": "Data Dawgs reimplementation of FiveThirtyEight 538 Classic Elo at commit fbec1afa38ece5befe24fb21be8ddba8eb160fe6; state extended with nflverse/nfldata at 8e5d2665a67176220806ef7eec0a96a6d626fa69.",
  "tier": "labs",
  "graded": false,
  "note": "Prospective 2026 probabilities from the original 538 Classic Elo mathematics. They are ungraded, contain no QB, injury, weather or market adjustment, and are a permanent simple benchmark rather than a claim of current superiority.",
@@ -14,7 +14,7 @@
   "methodology_url": "https://datadawgs216.com/data/538-classic-methodology.md"
  },
  "provenance": {
-  "generated_at": "2026-12-27T13:49:02.372057Z",
+  "generated_at": "2026-12-27T21:24:26.645890Z",
   "official_reference": {
    "repository": "fivethirtyeight/nfl-elo-game",
    "commit": "fbec1afa38ece5befe24fb21be8ddba8eb160fe6",
@@ -24,15 +24,15 @@
   },
   "modern_history": {
    "repository": "nflverse/nfldata",
-   "commit": "9b54001b3a02d6493c24c37b709cef8bfb836e37",
+   "commit": "8e5d2665a67176220806ef7eec0a96a6d626fa69",
    "source_data_license": "not-verified-for-nfldata-repository",
-   "games_sha256": "8ed05c0c4f9b983fd5de477c106db26839921ca91657a66f8f28317f9df18204",
+   "games_sha256": "646877031feafedb573e4a8014bfca933095b3b58408700ac4d5f4febe868206",
    "games_replayed": 1424,
    "first_game": "2021_01_DAL_TB",
    "last_game": "2025_22_SEA_NE",
    "last_game_date": "2026-02-08"
   },
-  "schedule_snapshot_id": "sha256:575b86bed065ffb7c840897e0a06edf024735ebc052c51c43892aa1bbcb1a80e",
+  "schedule_snapshot_id": "sha256:6e9039fd6b0459b8718fa26044e2088d6f6cc91a5e76f7add2997142f1b23b4b",
   "input_material": {
    "model": {
     "id": "538-classic",
@@ -50,11 +50,11 @@
    },
    "modern_history": {
     "repository": "nflverse/nfldata",
-    "commit": "9b54001b3a02d6493c24c37b709cef8bfb836e37",
-    "games_sha256": "8ed05c0c4f9b983fd5de477c106db26839921ca91657a66f8f28317f9df18204",
+    "commit": "8e5d2665a67176220806ef7eec0a96a6d626fa69",
+    "games_sha256": "646877031feafedb573e4a8014bfca933095b3b58408700ac4d5f4febe868206",
     "games_replayed": 1424
    },
-   "schedule_snapshot_id": "sha256:575b86bed065ffb7c840897e0a06edf024735ebc052c51c43892aa1bbcb1a80e",
+   "schedule_snapshot_id": "sha256:6e9039fd6b0459b8718fa26044e2088d6f6cc91a5e76f7add2997142f1b23b4b",
    "target_season_ratings": [
     {
      "team": "ARI",
@@ -196,9 +196,9 @@
   "note": "This proves the published mathematics were reproduced; it does not establish current predictive skill or betting profitability."
  },
  "integrity": {
-  "input_snapshot_id": "sha256:c21418abdca6d9f882bad7082eb2ad90c0824f00cc8a2bb6f6b0770e188f4b67",
-  "snapshot_id": "sha256:1bd5feea96bd1a82c63b52efda37494d5cf1147bcec178ca355fdf0fad63143a",
-  "forecast_rows": 42,
+  "input_snapshot_id": "sha256:e4d50154255e3bb541e9fbedb3737ce8bcbb87066a2665343f0f5c2d86b14701",
+  "snapshot_id": "sha256:dddb53fa36693aca0ec86d4639e1b9acd399f7dd5d399595a2d91d5fe846ab17",
+  "forecast_rows": 35,
   "team_rows": 32
  },
  "data": {
@@ -334,97 +334,6 @@
    }
   ],
   "forecasts": [
-   {
-    "game_id": "2026_16_ARI_NO",
-    "season": 2026,
-    "week": 16,
-    "kickoff_at": "2026-12-27T18:00:00Z",
-    "home_team": "NO",
-    "away_team": "ARI",
-    "neutral_site": false,
-    "home_elo": 1440.800216,
-    "away_elo": 1395.348509,
-    "home_field_elo": 65,
-    "home_win_probability": 0.653806
-   },
-   {
-    "game_id": "2026_16_CAR_PIT",
-    "season": 2026,
-    "week": 16,
-    "kickoff_at": "2026-12-27T18:00:00Z",
-    "home_team": "PIT",
-    "away_team": "CAR",
-    "neutral_site": false,
-    "home_elo": 1512.111881,
-    "away_elo": 1433.309904,
-    "home_field_elo": 65,
-    "home_win_probability": 0.695888
-   },
-   {
-    "game_id": "2026_16_CLE_BAL",
-    "season": 2026,
-    "week": 16,
-    "kickoff_at": "2026-12-27T18:00:00Z",
-    "home_team": "BAL",
-    "away_team": "CLE",
-    "neutral_site": false,
-    "home_elo": 1546.590992,
-    "away_elo": 1426.710159,
-    "home_field_elo": 65,
-    "home_win_probability": 0.743504
-   },
-   {
-    "game_id": "2026_16_LAC_MIA",
-    "season": 2026,
-    "week": 16,
-    "kickoff_at": "2026-12-27T18:00:00Z",
-    "home_team": "MIA",
-    "away_team": "LAC",
-    "neutral_site": false,
-    "home_elo": 1461.544821,
-    "away_elo": 1530.500956,
-    "home_field_elo": 65,
-    "home_win_probability": 0.494307
-   },
-   {
-    "game_id": "2026_16_NE_NYJ",
-    "season": 2026,
-    "week": 16,
-    "kickoff_at": "2026-12-27T18:00:00Z",
-    "home_team": "NYJ",
-    "away_team": "NE",
-    "neutral_site": false,
-    "home_elo": 1364.333443,
-    "away_elo": 1598.791272,
-    "home_field_elo": 65,
-    "home_win_probability": 0.27379
-   },
-   {
-    "game_id": "2026_16_TB_ATL",
-    "season": 2026,
-    "week": 16,
-    "kickoff_at": "2026-12-27T18:00:00Z",
-    "home_team": "ATL",
-    "away_team": "TB",
-    "neutral_site": false,
-    "home_elo": 1475.322689,
-    "away_elo": 1482.806614,
-    "home_field_elo": 65,
-    "home_win_probability": 0.582024
-   },
-   {
-    "game_id": "2026_16_TEN_LV",
-    "season": 2026,
-    "week": 16,
-    "kickoff_at": "2026-12-27T21:05:00Z",
-    "home_team": "LV",
-    "away_team": "TEN",
-    "neutral_site": false,
-    "home_elo": 1351.134785,
-    "away_elo": 1359.592264,
-    "home_field_elo": 65,
-    "home_win_probability": 0.58066
-   },
    {
     "game_id": "2026_16_SF_KC",
     "season": 2026,
