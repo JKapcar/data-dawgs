@@ -2,7 +2,7 @@
  "source_page": "/survivor.html",
  "tier": "labs",
  "graded": true,
- "as_of": "2026-12-24",
+ "as_of": "2026-12-27",
  "source": "Captured by work/survivor-receipt.mjs from survivor.html's own engine, before each week's earliest kickoff.",
  "note": "PROSPECTIVE RECEIPTS. Every row was written before the week it forecasts kicked off — captured_at < kickoff_at is enforced at capture, not flagged afterwards, and a row is never edited once written. What is graded is CALIBRATION of the stated win probabilities (Brier) and whether the pick survived. This is NOT a claim that the tool beats a pool: whether an entry would have won depends on the rest of the field, which is not ours to score. `n` is small and stays small — 18 weeks is at most 18 scored predictions per entry — so read every figure next to its n and do not draw a calibration curve on a season.",
  "field_notes": {
@@ -15,11 +15,11 @@
  },
  "counts": {
   "registered": 16,
-  "resolved": 15,
-  "prospective": 1,
-  "survived": 11,
-  "brier_n": 15,
-  "brier_mean": 0.195616
+  "resolved": 16,
+  "prospective": 0,
+  "survived": 12,
+  "brier_n": 16,
+  "brier_mean": 0.187002
  },
  "integrity": {
   "rows": 16
@@ -1004,12 +1004,20 @@
    "engine_version": "survivor.html@52b43959973f",
    "captured_at": "2026-12-24T20:14:16.133Z",
    "kickoff_at": "2026-12-25T01:15:00.000Z",
-   "forecast_status": "prospective",
+   "forecast_status": "resolved",
    "supersedes": null,
-   "resolved": null
+   "resolved": {
+    "resolved_at": "2026-12-27T16:59:09.408Z",
+    "leg_results": [
+     "win"
+    ],
+    "survived": true,
+    "brier": 0.057792,
+    "result_source": "data/nfl-schedule.json"
+   }
   }
  ],
  "tier_meaning": "Pup — live and useful, not yet validated. It may compute real answers and still have open questions about calibration, assumptions, data quality or edge. Everything starts here.",
- "built": "2026-12-24",
+ "built": "2026-12-27",
  "canonical_url": "https://datadawgs216.com/data/survivor-receipts.json"
 }
