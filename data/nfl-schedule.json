@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-26",
- "source": "nfelodcm 0.2.21 typed load of nflverse/nfldata data/games.csv at commit d80f2647159e19f155f6cda00cd720bbc7937312.",
+ "as_of": "2026-12-27",
+ "source": "nflverse/nfldata canonical snapshot with the two Week 16 Saturday flex results reconciled against NFL.com and nflverse commit 9b54001b3a02d6493c24c37b709cef8bfb836e37.",
  "tier": "labs",
  "graded": false,
  "note": "Canonical schedule facts only. Market prices are deliberately excluded because the upstream table does not identify their book and observation timestamp. Git history retains every changed snapshot; models must record integrity.snapshot_id in receipts.",
@@ -10,10 +10,10 @@
   "loader_license": "MIT",
   "source_repository": "nflverse/nfldata",
   "source_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-  "source_commit": "d80f2647159e19f155f6cda00cd720bbc7937312",
-  "source_committed_at": "2026-12-26T06:15:19Z",
+  "source_commit": "9b54001b3a02d6493c24c37b709cef8bfb836e37",
+  "source_committed_at": "2026-12-27T13:45:17Z",
   "source_data_license": "not-verified-for-nfldata-repository",
-  "captured_at": "2026-12-26T06:20:13.389949Z",
+  "captured_at": "2026-12-27T13:48:56.924146Z",
   "manual_result_amendments": [
    {
     "game_id": "2026_09_LAR_WAS",
@@ -173,7 +173,7 @@
   ]
  },
  "integrity": {
-  "snapshot_id": "sha256:213a9e6eadd35f6b229357c0faaf74077529355a37c18bc04789712f781ff13d",
+  "snapshot_id": "sha256:575b86bed065ffb7c840897e0a06edf024735ebc052c51c43892aa1bbcb1a80e",
   "algorithm": "SHA-256 of canonical UTF-8 JSON for data.games (sorted object keys, no insignificant whitespace).",
   "rows": 272,
   "regular_season_rows": 272
@@ -4097,16 +4097,16 @@
     "season": 2026,
     "week": 16,
     "season_type": "REG",
-    "kickoff_at": "2026-12-27T18:00:00Z",
+    "kickoff_at": "2026-12-26T21:30:00Z",
     "away_team": "CIN",
     "home_team": "IND",
     "neutral_site": false,
     "divisional": false,
-    "away_rest_days": 7,
-    "home_rest_days": 7,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "away_rest_days": 6,
+    "home_rest_days": 6,
+    "status": "final",
+    "away_score": 41,
+    "home_score": 23
    },
    {
     "game_id": "2026_16_CLE_BAL",
@@ -4182,16 +4182,16 @@
     "season": 2026,
     "week": 16,
     "season_type": "REG",
-    "kickoff_at": "2026-12-27T18:00:00Z",
+    "kickoff_at": "2026-12-27T01:00:00Z",
     "away_team": "WAS",
     "home_team": "MIN",
     "neutral_site": false,
     "divisional": false,
-    "away_rest_days": 7,
-    "home_rest_days": 7,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "away_rest_days": 6,
+    "home_rest_days": 6,
+    "status": "final",
+    "away_score": 17,
+    "home_score": 10
    },
    {
     "game_id": "2026_16_TEN_LV",
@@ -4808,6 +4808,6 @@
   ]
  },
  "tier_meaning": "Pup — live and useful, not yet validated. It may compute real answers and still have open questions about calibration, assumptions, data quality or edge. Everything starts here.",
- "built": "2026-12-26",
+ "built": "2026-12-27",
  "canonical_url": "https://datadawgs216.com/data/nfl-schedule.json"
 }

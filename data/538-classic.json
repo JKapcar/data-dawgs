@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-26",
- "source": "Data Dawgs reimplementation of FiveThirtyEight 538 Classic Elo at commit fbec1afa38ece5befe24fb21be8ddba8eb160fe6; state extended with nflverse/nfldata at d80f2647159e19f155f6cda00cd720bbc7937312.",
+ "as_of": "2026-12-27",
+ "source": "Data Dawgs reimplementation of FiveThirtyEight 538 Classic Elo at commit fbec1afa38ece5befe24fb21be8ddba8eb160fe6; state extended with nflverse/nfldata at 9b54001b3a02d6493c24c37b709cef8bfb836e37.",
  "tier": "labs",
  "graded": false,
  "note": "Prospective 2026 probabilities from the original 538 Classic Elo mathematics. They are ungraded, contain no QB, injury, weather or market adjustment, and are a permanent simple benchmark rather than a claim of current superiority.",
@@ -14,7 +14,7 @@
   "methodology_url": "https://datadawgs216.com/data/538-classic-methodology.md"
  },
  "provenance": {
-  "generated_at": "2026-12-26T06:20:14.842436Z",
+  "generated_at": "2026-12-27T13:49:02.372057Z",
   "official_reference": {
    "repository": "fivethirtyeight/nfl-elo-game",
    "commit": "fbec1afa38ece5befe24fb21be8ddba8eb160fe6",
@@ -24,15 +24,15 @@
   },
   "modern_history": {
    "repository": "nflverse/nfldata",
-   "commit": "d80f2647159e19f155f6cda00cd720bbc7937312",
+   "commit": "9b54001b3a02d6493c24c37b709cef8bfb836e37",
    "source_data_license": "not-verified-for-nfldata-repository",
-   "games_sha256": "a6ea634aac0f584dacd7d644aed4e48f8d6caa5447c0ed4625be1fd9524684dd",
+   "games_sha256": "8ed05c0c4f9b983fd5de477c106db26839921ca91657a66f8f28317f9df18204",
    "games_replayed": 1424,
    "first_game": "2021_01_DAL_TB",
    "last_game": "2025_22_SEA_NE",
    "last_game_date": "2026-02-08"
   },
-  "schedule_snapshot_id": "sha256:213a9e6eadd35f6b229357c0faaf74077529355a37c18bc04789712f781ff13d",
+  "schedule_snapshot_id": "sha256:575b86bed065ffb7c840897e0a06edf024735ebc052c51c43892aa1bbcb1a80e",
   "input_material": {
    "model": {
     "id": "538-classic",
@@ -50,11 +50,11 @@
    },
    "modern_history": {
     "repository": "nflverse/nfldata",
-    "commit": "d80f2647159e19f155f6cda00cd720bbc7937312",
-    "games_sha256": "a6ea634aac0f584dacd7d644aed4e48f8d6caa5447c0ed4625be1fd9524684dd",
+    "commit": "9b54001b3a02d6493c24c37b709cef8bfb836e37",
+    "games_sha256": "8ed05c0c4f9b983fd5de477c106db26839921ca91657a66f8f28317f9df18204",
     "games_replayed": 1424
    },
-   "schedule_snapshot_id": "sha256:213a9e6eadd35f6b229357c0faaf74077529355a37c18bc04789712f781ff13d",
+   "schedule_snapshot_id": "sha256:575b86bed065ffb7c840897e0a06edf024735ebc052c51c43892aa1bbcb1a80e",
    "target_season_ratings": [
     {
      "team": "ARI",
@@ -196,9 +196,9 @@
   "note": "This proves the published mathematics were reproduced; it does not establish current predictive skill or betting profitability."
  },
  "integrity": {
-  "input_snapshot_id": "sha256:1cd97ea6b26ae094d83bc4df8b90b6ad13ffa8da26609e1c5930fb86f0883e78",
-  "snapshot_id": "sha256:62f0ad15dcfbe92b0ff332d3ab251be223c1d304ad7284bfae37b0a49af29f6e",
-  "forecast_rows": 44,
+  "input_snapshot_id": "sha256:c21418abdca6d9f882bad7082eb2ad90c0824f00cc8a2bb6f6b0770e188f4b67",
+  "snapshot_id": "sha256:1bd5feea96bd1a82c63b52efda37494d5cf1147bcec178ca355fdf0fad63143a",
+  "forecast_rows": 42,
   "team_rows": 32
  },
  "data": {
@@ -361,19 +361,6 @@
     "home_win_probability": 0.695888
    },
    {
-    "game_id": "2026_16_CIN_IND",
-    "season": 2026,
-    "week": 16,
-    "kickoff_at": "2026-12-27T18:00:00Z",
-    "home_team": "IND",
-    "away_team": "CIN",
-    "neutral_site": false,
-    "home_elo": 1470.729752,
-    "away_elo": 1483.012378,
-    "home_field_elo": 65,
-    "home_win_probability": 0.575289
-   },
-   {
     "game_id": "2026_16_CLE_BAL",
     "season": 2026,
     "week": 16,
@@ -424,19 +411,6 @@
     "away_elo": 1482.806614,
     "home_field_elo": 65,
     "home_win_probability": 0.582024
-   },
-   {
-    "game_id": "2026_16_WAS_MIN",
-    "season": 2026,
-    "week": 16,
-    "kickoff_at": "2026-12-27T18:00:00Z",
-    "home_team": "MIN",
-    "away_team": "WAS",
-    "neutral_site": false,
-    "home_elo": 1552.217939,
-    "away_elo": 1464.860364,
-    "home_field_elo": 65,
-    "home_win_probability": 0.706209
    },
    {
     "game_id": "2026_16_TEN_LV",
@@ -909,6 +883,6 @@
   ]
  },
  "tier_meaning": "Pup — live and useful, not yet validated. It may compute real answers and still have open questions about calibration, assumptions, data quality or edge. Everything starts here.",
- "built": "2026-12-26",
+ "built": "2026-12-27",
  "canonical_url": "https://datadawgs216.com/data/538-classic.json"
 }
