@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-27",
- "source": "nfelodcm 0.2.21 typed load of nflverse/nfldata data/games.csv at commit 8e5d2665a67176220806ef7eec0a96a6d626fa69.",
+ "as_of": "2026-12-28",
+ "source": "nflverse/nfldata single results-only Week 16 row from commit 90ca9cb56ac9ed53d51973dae2d0c3bd6f00ed28; Cleveland 20, Baltimore 23 (OT) confirmed by ClevelandBrowns.com.",
  "tier": "labs",
  "graded": false,
  "note": "Canonical schedule facts only. Market prices are deliberately excluded because the upstream table does not identify their book and observation timestamp. Git history retains every changed snapshot; models must record integrity.snapshot_id in receipts.",
@@ -10,10 +10,10 @@
   "loader_license": "MIT",
   "source_repository": "nflverse/nfldata",
   "source_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-  "source_commit": "8e5d2665a67176220806ef7eec0a96a6d626fa69",
-  "source_committed_at": "2026-12-27T21:16:29Z",
+  "source_commit": "90ca9cb56ac9ed53d51973dae2d0c3bd6f00ed28",
+  "source_committed_at": "2026-12-28T00:15:19Z",
   "source_data_license": "not-verified-for-nfldata-repository",
-  "captured_at": "2026-12-27T21:24:25.469493Z",
+  "captured_at": "2026-12-28T00:20:47.261542Z",
   "manual_result_amendments": [
    {
     "game_id": "2026_09_LAR_WAS",
@@ -173,7 +173,7 @@
   ]
  },
  "integrity": {
-  "snapshot_id": "sha256:6e9039fd6b0459b8718fa26044e2088d6f6cc91a5e76f7add2997142f1b23b4b",
+  "snapshot_id": "sha256:7a6851346cd79fb3c977e22d830dc315dea82bc54719806445523f3b1f659077",
   "algorithm": "SHA-256 of canonical UTF-8 JSON for data.games (sorted object keys, no insignificant whitespace).",
   "rows": 272,
   "regular_season_rows": 272
@@ -4121,9 +4121,9 @@
     "divisional": true,
     "away_rest_days": 7,
     "home_rest_days": 7,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 20,
+    "home_score": 23
    },
    {
     "game_id": "2026_16_LAC_MIA",
@@ -4808,6 +4808,6 @@
   ]
  },
  "tier_meaning": "Pup — live and useful, not yet validated. It may compute real answers and still have open questions about calibration, assumptions, data quality or edge. Everything starts here.",
- "built": "2026-12-27",
+ "built": "2026-12-28",
  "canonical_url": "https://datadawgs216.com/data/nfl-schedule.json"
 }
