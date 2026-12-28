@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-28",
- "source": "nflverse/nfldata single results-only Week 16 row from commit e7593ff139ba0ca5275897ba5fd3df7f1ba44712; San Francisco 9, Kansas City 20 confirmed by ESPN final event 401873153.",
+ "source": "nfelodcm 0.2.21 typed load of nflverse/nfldata data/games.csv at commit adcde23905d2acf9911e0cfab1de1e8deb8aa302.",
  "tier": "labs",
  "graded": false,
  "note": "Canonical schedule facts only. Market prices are deliberately excluded because the upstream table does not identify their book and observation timestamp. Git history retains every changed snapshot; models must record integrity.snapshot_id in receipts.",
@@ -10,10 +10,10 @@
   "loader_license": "MIT",
   "source_repository": "nflverse/nfldata",
   "source_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-  "source_commit": "e7593ff139ba0ca5275897ba5fd3df7f1ba44712",
-  "source_committed_at": "2026-12-28T00:45:18Z",
+  "source_commit": "adcde23905d2acf9911e0cfab1de1e8deb8aa302",
+  "source_committed_at": "2026-12-28T01:35:19Z",
   "source_data_license": "not-verified-for-nfldata-repository",
-  "captured_at": "2026-12-28T00:54:07.472759Z",
+  "captured_at": "2026-12-28T01:38:58.800065Z",
   "manual_result_amendments": [
    {
     "game_id": "2026_09_LAR_WAS",
@@ -173,7 +173,7 @@
   ]
  },
  "integrity": {
-  "snapshot_id": "sha256:1bd76cd5152287f9816aae91443e23ec8506b3c8237ef5fd4f31afe51c2ebb7a",
+  "snapshot_id": "sha256:4fb818be6b330175a7befb5f646eb0b0aedbeae3e923d0ed1a900ebba49a9e31",
   "algorithm": "SHA-256 of canonical UTF-8 JSON for data.games (sorted object keys, no insignificant whitespace).",
   "rows": 272,
   "regular_season_rows": 272
@@ -4206,9 +4206,9 @@
     "divisional": false,
     "away_rest_days": 7,
     "home_rest_days": 7,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 10,
+    "home_score": 16
    },
    {
     "game_id": "2026_16_SF_KC",
