@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-28",
- "source": "Data Dawgs reimplementation of FiveThirtyEight 538 Classic Elo at commit fbec1afa38ece5befe24fb21be8ddba8eb160fe6; state extended with nflverse/nfldata at 90ca9cb56ac9ed53d51973dae2d0c3bd6f00ed28.",
+ "source": "Data Dawgs reimplementation of FiveThirtyEight 538 Classic Elo at commit fbec1afa38ece5befe24fb21be8ddba8eb160fe6; state extended with nflverse/nfldata at e7593ff139ba0ca5275897ba5fd3df7f1ba44712.",
  "tier": "labs",
  "graded": false,
  "note": "Prospective 2026 probabilities from the original 538 Classic Elo mathematics. They are ungraded, contain no QB, injury, weather or market adjustment, and are a permanent simple benchmark rather than a claim of current superiority.",
@@ -14,7 +14,7 @@
   "methodology_url": "https://datadawgs216.com/data/538-classic-methodology.md"
  },
  "provenance": {
-  "generated_at": "2026-12-28T00:20:47.261542Z",
+  "generated_at": "2026-12-28T00:54:07.472759Z",
   "official_reference": {
    "repository": "fivethirtyeight/nfl-elo-game",
    "commit": "fbec1afa38ece5befe24fb21be8ddba8eb160fe6",
@@ -24,15 +24,15 @@
   },
   "modern_history": {
    "repository": "nflverse/nfldata",
-   "commit": "90ca9cb56ac9ed53d51973dae2d0c3bd6f00ed28",
+   "commit": "e7593ff139ba0ca5275897ba5fd3df7f1ba44712",
    "source_data_license": "not-verified-for-nfldata-repository",
-   "games_sha256": "58a97c68b170df29bb87b3818c04d73e617d308da9b11170ec8d0b11499b6abb",
+   "games_sha256": "5b69d592e1b200af5cf0b595804c1f968c16218ce59a0a767dbf74209794fc06",
    "games_replayed": 1424,
    "first_game": "2021_01_DAL_TB",
    "last_game": "2025_22_SEA_NE",
    "last_game_date": "2026-02-08"
   },
-  "schedule_snapshot_id": "sha256:7a6851346cd79fb3c977e22d830dc315dea82bc54719806445523f3b1f659077",
+  "schedule_snapshot_id": "sha256:1bd76cd5152287f9816aae91443e23ec8506b3c8237ef5fd4f31afe51c2ebb7a",
   "input_material": {
    "model": {
     "id": "538-classic",
@@ -50,11 +50,11 @@
    },
    "modern_history": {
     "repository": "nflverse/nfldata",
-    "commit": "90ca9cb56ac9ed53d51973dae2d0c3bd6f00ed28",
-    "games_sha256": "58a97c68b170df29bb87b3818c04d73e617d308da9b11170ec8d0b11499b6abb",
+    "commit": "e7593ff139ba0ca5275897ba5fd3df7f1ba44712",
+    "games_sha256": "5b69d592e1b200af5cf0b595804c1f968c16218ce59a0a767dbf74209794fc06",
     "games_replayed": 1424
    },
-   "schedule_snapshot_id": "sha256:7a6851346cd79fb3c977e22d830dc315dea82bc54719806445523f3b1f659077",
+   "schedule_snapshot_id": "sha256:1bd76cd5152287f9816aae91443e23ec8506b3c8237ef5fd4f31afe51c2ebb7a",
    "target_season_ratings": [
     {
      "team": "ARI",
@@ -196,7 +196,7 @@
   "note": "This proves the published mathematics were reproduced; it does not establish current predictive skill or betting profitability."
  },
  "integrity": {
-  "input_snapshot_id": "sha256:51fa7c8e8f6e6940c65f6f23470782d58bc643aa7d2b6eed9a54719759208cf7",
+  "input_snapshot_id": "sha256:8ee6f9666c0c0c63b4508c31ba2ad4e2c48282e6ade5264a76f5535030131e4d",
   "snapshot_id": "sha256:51ddee46b842151ba442abffa12972ff23b5961ff3248806f367be1bb7ada910",
   "forecast_rows": 34,
   "team_rows": 32
