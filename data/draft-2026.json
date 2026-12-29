@@ -2,9 +2,9 @@
  "source_page": "/teamdraft.html",
  "tier": "labs",
  "graded": false,
- "as_of": "2026-12-28",
+ "as_of": "2026-12-29",
  "source": "VegasInsider 4-book devigged win totals (2026-08-09) normalized to 272; per-game probabilities refit to those totals over the nflverse 2026 schedule",
- "note": "A private eight-person pool: four NFL teams each, all 32 owned, total regular-season wins the only criterion. Expected wins are devigged from four books and normalized to 272; they are NOT the posted lines, and `line` carries those separately. 239/272 regular-season games are settled and banked in wins_tracker; 33 remain open (including any in-progress or not-yet-kicked slate). Nothing here is graded — banked cells are observed wins only. `drafters`, `undrafted`, `board` and `diagnostics` are derived from `picks` by scripts/team_draft_pool.py and are rewritten on every run.",
+ "note": "A private eight-person pool: four NFL teams each, all 32 owned, total regular-season wins the only criterion. Expected wins are devigged from four books and normalized to 272; they are NOT the posted lines, and `line` carries those separately. 240/272 regular-season games are settled and banked in wins_tracker; 32 remain open (including any in-progress or not-yet-kicked slate). Nothing here is graded — banked cells are observed wins only. `drafters`, `undrafted`, `board` and `diagnostics` are derived from `picks` by scripts/team_draft_pool.py and are rewritten on every run.",
  "field_notes": {
   "line": "Median posted regular-season win total. Half-point lines are the book's.",
   "ew": "Devigged expected wins, normalized so all 32 sum to 272. Not the posted line.",
@@ -20,11 +20,11 @@
   "teams[].remaining": "Sum of the live probabilities for games not yet played.",
   "teams[].projected": "banked + remaining. The in-season number. `ew` stays frozen at the draft-day devig beside it.",
   "overlap": "Sparse symmetric head-to-head game counts. 2 = division rival, 1 = other, absent = 0.",
-  "wins_tracker": "Actual wins, by round, per drafter. 239 of 272 league games are settled and banked; open games stay at zero until final.",
+  "wins_tracker": "Actual wins, by round, per drafter. 240 of 272 league games are settled and banked; open games stay at zero until final.",
   "board[].delta": "Chosen team's expected wins minus the best still available. Descriptive, not a grade."
  },
  "tier_meaning": "Pup — live and useful, not yet validated. It may compute real answers and still have open questions about calibration, assumptions, data quality or edge. Everything starts here.",
- "built": "2026-12-28",
+ "built": "2026-12-29",
  "canonical_url": "https://datadawgs216.com/data/draft-2026.json",
  "data": {
   "season": 2026,
@@ -63,11 +63,11 @@
     "division": "NFC West",
     "line": 4.0,
     "ew": 3.8,
-    "sd": 0.561,
+    "sd": 0.562,
     "dist": {
-     "4": 0.54634,
-     "5": 0.4213,
-     "6": 0.03236
+     "4": 0.54233,
+     "5": 0.42474,
+     "6": 0.03293
     },
     "p10": 4.0,
     "p50": 4.0,
@@ -255,9 +255,9 @@
     "ew": 7.07,
     "sd": 0.641,
     "dist": {
-     "4": 0.42018,
-     "5": 0.4839,
-     "6": 0.09592
+     "4": 0.41669,
+     "5": 0.4863,
+     "6": 0.09701
     },
     "p10": 4.0,
     "p50": 5.0,
@@ -443,11 +443,11 @@
     "division": "AFC North",
     "line": 11.0,
     "ew": 10.94,
-    "sd": 0.672,
+    "sd": 0.674,
     "dist": {
-     "5.5": 0.28995,
-     "6.5": 0.53468,
-     "7.5": 0.17537
+     "5.5": 0.29032,
+     "6.5": 0.53295,
+     "7.5": 0.17673
     },
     "p10": 5.5,
     "p50": 6.5,
@@ -633,11 +633,11 @@
     "division": "AFC East",
     "line": 10.5,
     "ew": 10.76,
-    "sd": 0.486,
+    "sd": 0.484,
     "dist": {
-     "13": 0.01774,
-     "14": 0.24235,
-     "15": 0.73991
+     "13": 0.01665,
+     "14": 0.24447,
+     "15": 0.73888
     },
     "p10": 14.0,
     "p50": 15.0,
@@ -825,9 +825,9 @@
     "ew": 7.09,
     "sd": 0.636,
     "dist": {
-     "9": 0.12283,
-     "10": 0.55713,
-     "11": 0.32004
+     "9": 0.12344,
+     "10": 0.55607,
+     "11": 0.32049
     },
     "p10": 9.0,
     "p50": 10.0,
@@ -1013,11 +1013,11 @@
     "division": "NFC North",
     "line": 9.5,
     "ew": 9.25,
-    "sd": 0.695,
+    "sd": 0.696,
     "dist": {
-     "12": 0.17104,
-     "13": 0.48766,
-     "14": 0.3413
+     "12": 0.17276,
+     "13": 0.48735,
+     "14": 0.33989
     },
     "p10": 12.0,
     "p50": 13.0,
@@ -1203,11 +1203,11 @@
     "division": "AFC North",
     "line": 10.5,
     "ew": 10.11,
-    "sd": 0.634,
+    "sd": 0.632,
     "dist": {
-     "10": 0.07769,
-     "11": 0.3999,
-     "12": 0.52241
+     "10": 0.07652,
+     "11": 0.40288,
+     "12": 0.5206
     },
     "p10": 11.0,
     "p50": 12.0,
@@ -1393,11 +1393,11 @@
     "division": "AFC North",
     "line": 5.5,
     "ew": 5.65,
-    "sd": 0.652,
+    "sd": 0.653,
     "dist": {
-     "8": 0.28286,
-     "9": 0.55958,
-     "10": 0.15756
+     "8": 0.28371,
+     "9": 0.55774,
+     "10": 0.15855
     },
     "p10": 8.0,
     "p50": 9.0,
@@ -1583,11 +1583,11 @@
     "division": "NFC East",
     "line": 9.5,
     "ew": 9.15,
-    "sd": 0.7,
+    "sd": 0.702,
     "dist": {
-     "5": 0.19998,
-     "6": 0.49936,
-     "7": 0.30066
+     "5": 0.2007,
+     "6": 0.49757,
+     "7": 0.30173
     },
     "p10": 5.0,
     "p50": 6.0,
@@ -1773,11 +1773,11 @@
     "division": "AFC West",
     "line": 9.5,
     "ew": 9.67,
-    "sd": 0.652,
+    "sd": 0.651,
     "dist": {
-     "11": 0.10452,
-     "12": 0.47585,
-     "13": 0.41963
+     "11": 0.10359,
+     "12": 0.47682,
+     "13": 0.41959
     },
     "p10": 11.0,
     "p50": 12.0,
@@ -1963,12 +1963,11 @@
     "division": "NFC North",
     "line": 10.5,
     "ew": 10.68,
-    "sd": 0.822,
+    "sd": 0.698,
     "dist": {
-     "11": 0.08214,
-     "12": 0.36832,
-     "13": 0.4136,
-     "14": 0.13594
+     "12": 0.32393,
+     "13": 0.4927,
+     "14": 0.18337
     },
     "p10": 12.0,
     "p50": 13.0,
@@ -2120,9 +2119,9 @@
       "home": true,
       "wp": 0.6952,
       "wpf": 0.69463,
-      "tier": "model",
-      "settled": false,
-      "live": 0.7453
+      "tier": "settled",
+      "settled": true,
+      "live": 1.0
      },
      {
       "week": 17,
@@ -2145,20 +2144,20 @@
       "live": 0.46883
      }
     ],
-    "banked": 11.0,
-    "remaining": 1.603,
-    "projected": 12.603
+    "banked": 12.0,
+    "remaining": 0.857,
+    "projected": 12.857
    },
    "GB": {
     "name": "Packers",
     "division": "NFC North",
     "line": 10.0,
     "ew": 9.66,
-    "sd": 0.698,
+    "sd": 0.694,
     "dist": {
-     "8": 0.18341,
-     "9": 0.4927,
-     "10": 0.32389
+     "8": 0.18167,
+     "9": 0.49862,
+     "10": 0.31971
     },
     "p10": 8.0,
     "p50": 9.0,
@@ -2344,11 +2343,11 @@
     "division": "AFC South",
     "line": 9.5,
     "ew": 9.96,
-    "sd": 0.653,
+    "sd": 0.65,
     "dist": {
-     "6": 0.15291,
-     "7": 0.55407,
-     "8": 0.29302
+     "6": 0.14932,
+     "7": 0.55695,
+     "8": 0.29373
     },
     "p10": 6.0,
     "p50": 7.0,
@@ -2534,11 +2533,11 @@
     "division": "AFC South",
     "line": 8.0,
     "ew": 7.8,
-    "sd": 0.641,
+    "sd": 0.642,
     "dist": {
-     "4": 0.47807,
-     "5": 0.43596,
-     "6": 0.08597
+     "4": 0.4786,
+     "5": 0.4343,
+     "6": 0.0871
     },
     "p10": 4.0,
     "p50": 5.0,
@@ -2724,11 +2723,11 @@
     "division": "AFC South",
     "line": 9.5,
     "ew": 9.03,
-    "sd": 0.591,
+    "sd": 0.594,
     "dist": {
-     "11": 0.0505,
-     "12": 0.35276,
-     "13": 0.59674
+     "11": 0.05219,
+     "12": 0.35577,
+     "13": 0.59204
     },
     "p10": 12.0,
     "p50": 13.0,
@@ -2914,11 +2913,11 @@
     "division": "AFC West",
     "line": 10.5,
     "ew": 10.06,
-    "sd": 0.562,
+    "sd": 0.561,
     "dist": {
-     "10": 0.03797,
-     "11": 0.32343,
-     "12": 0.6386
+     "10": 0.03753,
+     "11": 0.32298,
+     "12": 0.63949
     },
     "p10": 11.0,
     "p50": 12.0,
@@ -3104,11 +3103,11 @@
     "division": "AFC West",
     "line": 10.0,
     "ew": 9.9,
-    "sd": 0.601,
+    "sd": 0.597,
     "dist": {
-     "3": 0.58529,
-     "4": 0.35855,
-     "5": 0.05616
+     "3": 0.58256,
+     "4": 0.36353,
+     "5": 0.05391
     },
     "p10": 3.0,
     "p50": 3.0,
@@ -3296,9 +3295,9 @@
     "ew": 11.73,
     "sd": 0.7,
     "dist": {
-     "8": 0.22752,
-     "9": 0.50817,
-     "10": 0.26431
+     "8": 0.22535,
+     "9": 0.50864,
+     "10": 0.26601
     },
     "p10": 8.0,
     "p50": 9.0,
@@ -3484,11 +3483,11 @@
     "division": "AFC West",
     "line": 6.0,
     "ew": 5.98,
-    "sd": 0.61,
+    "sd": 0.611,
     "dist": {
-     "6": 0.34366,
-     "7": 0.56466,
-     "8": 0.09168
+     "6": 0.34638,
+     "7": 0.56207,
+     "8": 0.09155
     },
     "p10": 6.0,
     "p50": 7.0,
@@ -3676,9 +3675,9 @@
     "ew": 3.92,
     "sd": 0.48,
     "dist": {
-     "1": 0.746,
-     "2": 0.2375,
-     "3": 0.0165
+     "1": 0.74385,
+     "2": 0.24011,
+     "3": 0.01604
     },
     "p10": 1.0,
     "p50": 1.0,
@@ -3864,11 +3863,11 @@
     "division": "NFC North",
     "line": 8.5,
     "ew": 8.52,
-    "sd": 0.698,
+    "sd": 0.697,
     "dist": {
-     "10": 0.22298,
-     "11": 0.51136,
-     "12": 0.26566
+     "10": 0.22326,
+     "11": 0.51188,
+     "12": 0.26486
     },
     "p10": 10.0,
     "p50": 11.0,
@@ -4054,11 +4053,11 @@
     "division": "AFC East",
     "line": 9.5,
     "ew": 9.95,
-    "sd": 0.628,
+    "sd": 0.631,
     "dist": {
-     "8": 0.09672,
-     "9": 0.52715,
-     "10": 0.37613
+     "8": 0.0996,
+     "9": 0.52552,
+     "10": 0.37488
     },
     "p10": 9.0,
     "p50": 9.0,
@@ -4246,9 +4245,9 @@
     "ew": 7.64,
     "sd": 0.697,
     "dist": {
-     "5": 0.28878,
-     "6": 0.50694,
-     "7": 0.20428
+     "5": 0.29208,
+     "6": 0.50567,
+     "7": 0.20225
     },
     "p10": 5.0,
     "p50": 6.0,
@@ -4434,12 +4433,11 @@
     "division": "NFC East",
     "line": 7.5,
     "ew": 7.39,
-    "sd": 0.81,
+    "sd": 0.686,
     "dist": {
-     "8.5": 0.15814,
-     "9.5": 0.45024,
-     "10.5": 0.32646,
-     "11.5": 0.06516
+     "8.5": 0.21433,
+     "9.5": 0.52773,
+     "10.5": 0.25794
     },
     "p10": 8.5,
     "p50": 9.5,
@@ -4591,9 +4589,9 @@
       "home": false,
       "wp": 0.3048,
       "wpf": 0.30537,
-      "tier": "model",
-      "settled": false,
-      "live": 0.2547
+      "tier": "settled",
+      "settled": true,
+      "live": 0.0
      },
      {
       "week": 17,
@@ -4617,19 +4615,19 @@
      }
     ],
     "banked": 8.5,
-    "remaining": 1.299,
-    "projected": 9.799
+    "remaining": 1.044,
+    "projected": 9.544
    },
    "NYJ": {
     "name": "Jets",
     "division": "AFC East",
     "line": 5.5,
     "ew": 5.54,
-    "sd": 0.625,
+    "sd": 0.626,
     "dist": {
-     "6": 0.48723,
-     "7": 0.43835,
-     "8": 0.07442
+     "6": 0.48591,
+     "7": 0.43938,
+     "8": 0.07471
     },
     "p10": 6.0,
     "p50": 7.0,
@@ -4815,11 +4813,11 @@
     "division": "NFC East",
     "line": 10.5,
     "ew": 9.98,
-    "sd": 0.563,
+    "sd": 0.564,
     "dist": {
-     "4": 0.5826,
-     "5": 0.38286,
-     "6": 0.03454
+     "4": 0.58105,
+     "5": 0.38408,
+     "6": 0.03487
     },
     "p10": 4.0,
     "p50": 4.0,
@@ -5007,9 +5005,9 @@
     "ew": 8.14,
     "sd": 0.703,
     "dist": {
-     "8.5": 0.29005,
-     "9.5": 0.49994,
-     "10.5": 0.21001
+     "8.5": 0.29188,
+     "9.5": 0.49848,
+     "10.5": 0.20964
     },
     "p10": 8.5,
     "p50": 9.5,
@@ -5195,11 +5193,11 @@
     "division": "NFC West",
     "line": 10.5,
     "ew": 10.53,
-    "sd": 0.698,
+    "sd": 0.699,
     "dist": {
-     "10": 0.18131,
-     "11": 0.49234,
-     "12": 0.32635
+     "10": 0.18393,
+     "11": 0.49165,
+     "12": 0.32442
     },
     "p10": 10.0,
     "p50": 11.0,
@@ -5385,11 +5383,11 @@
     "division": "NFC West",
     "line": 10.5,
     "ew": 10.02,
-    "sd": 0.4,
+    "sd": 0.402,
     "dist": {
-     "13": 0.00736,
-     "14": 0.16182,
-     "15": 0.83082
+     "13": 0.00774,
+     "14": 0.16226,
+     "15": 0.83
     },
     "p10": 14.0,
     "p50": 15.0,
@@ -5575,11 +5573,11 @@
     "division": "NFC South",
     "line": 8.5,
     "ew": 8.04,
-    "sd": 0.694,
+    "sd": 0.691,
     "dist": {
-     "6": 0.22612,
-     "7": 0.51804,
-     "8": 0.25584
+     "6": 0.22376,
+     "7": 0.52117,
+     "8": 0.25507
     },
     "p10": 6.0,
     "p50": 7.0,
@@ -5767,9 +5765,9 @@
     "ew": 6.43,
     "sd": 0.66,
     "dist": {
-     "3": 0.37772,
-     "4": 0.49945,
-     "5": 0.12283
+     "3": 0.37736,
+     "4": 0.49951,
+     "5": 0.12313
     },
     "p10": 3.0,
     "p50": 4.0,
@@ -5957,9 +5955,9 @@
     "ew": 7.62,
     "sd": 0.653,
     "dist": {
-     "7.5": 0.38866,
-     "8.5": 0.49824,
-     "9.5": 0.1131
+     "7.5": 0.38654,
+     "8.5": 0.49905,
+     "9.5": 0.11441
     },
     "p10": 7.5,
     "p50": 8.5,
@@ -6920,7 +6918,7 @@
    },
    "Tyler": {
     "rounds": [
-     11.0,
+     12.0,
      13.0,
      4.0,
      9.0
@@ -6931,9 +6929,9 @@
      "IND",
      "CAR"
     ],
-    "total": 37.0,
-    "projected": 42.231,
-    "remaining": 5.231
+    "total": 38.0,
+    "projected": 42.485,
+    "remaining": 4.485
    },
    "Kap": {
     "rounds": [
@@ -6966,8 +6964,8 @@
      "ATL"
     ],
     "total": 27.5,
-    "projected": 32.181,
-    "remaining": 4.681
+    "projected": 31.926,
+    "remaining": 4.426
    },
    "Alan": {
     "rounds": [
@@ -7069,13 +7067,13 @@
      "CAR"
     ],
     "ew": 35.59,
-    "banked": 37.0,
-    "remaining": 5.231,
-    "projected": 42.231,
+    "banked": 38.0,
+    "remaining": 4.485,
+    "projected": 42.485,
     "par_delta": 1.59,
     "internal_games": 1,
     "sd_sim": 4.7,
-    "sd_model": 1.092,
+    "sd_model": 1.085,
     "picks_remaining": 0
    },
    "Kap": {
@@ -7106,12 +7104,12 @@
     ],
     "ew": 33.67,
     "banked": 27.5,
-    "remaining": 4.681,
-    "projected": 32.181,
+    "remaining": 4.426,
+    "projected": 31.926,
     "par_delta": -0.33,
     "internal_games": 3,
     "sd_sim": 4.46,
-    "sd_model": 0.704,
+    "sd_model": 0.694,
     "picks_remaining": 0
    },
    "Alan": {
@@ -7524,12 +7522,12 @@
   "picks_total": 32,
   "basis": {
    "mode": "in-season",
-   "settled_games": 239,
+   "settled_games": 240,
    "total_games": 272,
    "tiers": {
-    "settled": 478,
+    "settled": 480,
     "market": 0,
-    "model": 66,
+    "model": 64,
     "preseason": 0
    },
    "resolution": [
@@ -7555,26 +7553,26 @@
    "trials": 100000,
    "seed": 20260812,
    "method": "game-level Bernoulli over the refitted schedule; one win per game, so every simulated season pays exactly 272",
-   "tie_for_first_rate": 0.00025,
+   "tie_for_first_rate": 0.00013,
    "no_tie_outcome": true,
    "first_place_ties_broken": "at random — the league's real tiebreakers (playoff wins, then point differential) are not in this payload",
    "drafters": {
     "Matt": {
-     "mean": 30.967,
-     "sd": 1.352,
+     "mean": 30.97,
+     "sd": 1.353,
      "p10": 29.0,
      "p50": 31.0,
      "p90": 33.0,
      "dist": {
-      "27": 0.00273,
-      "28": 0.02751,
-      "29": 0.10698,
-      "30": 0.22865,
-      "31": 0.28775,
-      "32": 0.21943,
-      "33": 0.09947,
-      "34": 0.02513,
-      "35": 0.00235
+      "27": 0.00281,
+      "28": 0.0275,
+      "29": 0.10719,
+      "30": 0.22641,
+      "31": 0.2888,
+      "32": 0.22003,
+      "33": 0.09994,
+      "34": 0.02458,
+      "35": 0.00274
      },
      "p_first": 0.0,
      "p_second": 0.0,
@@ -7582,142 +7580,140 @@
     },
     "Rob": {
      "mean": 29.614,
-     "sd": 1.297,
+     "sd": 1.296,
      "p10": 27.5,
      "p50": 29.5,
      "p90": 31.5,
      "dist": {
-      "26.5": 0.01409,
-      "27.5": 0.08722,
-      "28.5": 0.22369,
-      "29.5": 0.29925,
-      "30.5": 0.23499,
-      "31.5": 0.10746,
-      "32.5": 0.02917,
-      "33.5": 0.00393,
-      "34.5": 0.0002
+      "26.5": 0.01462,
+      "27.5": 0.08658,
+      "28.5": 0.22164,
+      "29.5": 0.30327,
+      "30.5": 0.23282,
+      "31.5": 0.10829,
+      "32.5": 0.02845,
+      "33.5": 0.00405,
+      "34.5": 0.00028
      },
      "p_first": 0.0,
      "p_second": 0.0,
      "p_top2": 0.0
     },
     "Kevin": {
-     "mean": 37.679,
-     "sd": 1.065,
+     "mean": 37.672,
+     "sd": 1.066,
      "p10": 36.0,
      "p50": 38.0,
      "p90": 39.0,
      "dist": {
-      "34": 0.00154,
-      "35": 0.01997,
-      "36": 0.10982,
-      "37": 0.28547,
-      "38": 0.36101,
-      "39": 0.19381,
-      "40": 0.02838
+      "34": 0.00163,
+      "35": 0.0207,
+      "36": 0.11072,
+      "37": 0.28576,
+      "38": 0.36076,
+      "39": 0.19273,
+      "40": 0.0277
      },
-     "p_first": 0.00017,
-     "p_second": 0.01275,
-     "p_top2": 0.01292
+     "p_first": 2e-05,
+     "p_second": 0.00909,
+     "p_top2": 0.00911
     },
     "Chris": {
-     "mean": 27.65,
-     "sd": 1.289,
+     "mean": 27.648,
+     "sd": 1.288,
      "p10": 26.5,
      "p50": 27.5,
      "p90": 29.5,
      "dist": {
-      "24.5": 0.01289,
-      "25.5": 0.08302,
-      "26.5": 0.21679,
-      "27.5": 0.29947,
-      "28.5": 0.24115,
-      "29.5": 0.11411,
-      "30.5": 0.02865,
+      "24.5": 0.01295,
+      "25.5": 0.08277,
+      "26.5": 0.21727,
+      "27.5": 0.29943,
+      "28.5": 0.24176,
+      "29.5": 0.11344,
+      "30.5": 0.02852,
       "31.5": 0.00378,
-      "32.5": 0.00014
+      "32.5": 8e-05
      },
      "p_first": 0.0,
      "p_second": 0.0,
      "p_top2": 0.0
     },
     "Tyler": {
-     "mean": 42.232,
-     "sd": 1.281,
+     "mean": 42.487,
+     "sd": 1.212,
      "p10": 41.0,
      "p50": 42.0,
      "p90": 44.0,
      "dist": {
-      "37": 3e-05,
-      "38": 0.00103,
-      "39": 0.01297,
-      "40": 0.07033,
-      "41": 0.19753,
-      "42": 0.29991,
-      "43": 0.25956,
-      "44": 0.12546,
-      "45": 0.02992,
-      "46": 0.00326
+      "38": 0.00019,
+      "39": 0.00415,
+      "40": 0.04002,
+      "41": 0.16231,
+      "42": 0.29858,
+      "43": 0.29515,
+      "44": 0.1553,
+      "45": 0.04014,
+      "46": 0.00416
      },
-     "p_first": 0.56992,
-     "p_second": 0.42448,
-     "p_top2": 0.9944
+     "p_first": 0.62143,
+     "p_second": 0.37647,
+     "p_top2": 0.9979
     },
     "Kap": {
-     "mean": 41.857,
-     "sd": 1.341,
+     "mean": 41.854,
+     "sd": 1.345,
      "p10": 40.5,
      "p50": 41.5,
      "p90": 43.5,
      "dist": {
-      "37.5": 0.00121,
-      "38.5": 0.01404,
-      "39.5": 0.06628,
-      "40.5": 0.17862,
-      "41.5": 0.27652,
-      "42.5": 0.26511,
-      "43.5": 0.14982,
-      "44.5": 0.04333,
-      "45.5": 0.00507
+      "37.5": 0.0012,
+      "38.5": 0.01433,
+      "39.5": 0.06762,
+      "40.5": 0.17732,
+      "41.5": 0.27707,
+      "42.5": 0.26555,
+      "43.5": 0.14722,
+      "44.5": 0.04436,
+      "45.5": 0.00533
      },
-     "p_first": 0.42991,
-     "p_second": 0.56277,
-     "p_top2": 0.99268
+     "p_first": 0.37855,
+     "p_second": 0.61444,
+     "p_top2": 0.99299
     },
     "Jared": {
-     "mean": 32.176,
-     "sd": 1.184,
+     "mean": 31.927,
+     "sd": 1.097,
      "p10": 30.5,
-     "p50": 32.5,
+     "p50": 31.5,
      "p90": 33.5,
      "dist": {
-      "28.5": 0.00228,
-      "29.5": 0.0267,
-      "30.5": 0.12747,
-      "31.5": 0.28323,
-      "32.5": 0.31879,
-      "33.5": 0.18501,
-      "34.5": 0.05149,
-      "35.5": 0.00503
+      "28.5": 0.00273,
+      "29.5": 0.03439,
+      "30.5": 0.15821,
+      "31.5": 0.32404,
+      "32.5": 0.31921,
+      "33.5": 0.14137,
+      "34.5": 0.02005
      },
      "p_first": 0.0,
      "p_second": 0.0,
      "p_top2": 0.0
     },
     "Alan": {
-     "mean": 29.826,
+     "mean": 29.828,
      "sd": 1.036,
      "p10": 29.0,
      "p50": 30.0,
      "p90": 31.0,
      "dist": {
-      "27": 0.00838,
-      "28": 0.08509,
-      "29": 0.28168,
-      "30": 0.371,
-      "31": 0.20774,
-      "32": 0.04342,
-      "33": 0.00269
+      "27": 0.00868,
+      "28": 0.08387,
+      "29": 0.28206,
+      "30": 0.37175,
+      "31": 0.20611,
+      "32": 0.04521,
+      "33": 0.00232
      },
      "p_first": 0.0,
      "p_second": 0.0,
@@ -7726,51 +7722,51 @@
    },
    "teams": {
     "ARI": {
-     "mean": 4.486,
-     "sd": 0.561,
+     "mean": 4.491,
+     "sd": 0.562,
      "p10": 4.0,
      "p50": 4.0,
      "p90": 5.0,
      "dist": {
-      "4": 0.54634,
-      "5": 0.4213,
-      "6": 0.03236
+      "4": 0.54233,
+      "5": 0.42474,
+      "6": 0.03293
      }
     },
     "ATL": {
-     "mean": 4.676,
+     "mean": 4.68,
      "sd": 0.641,
      "p10": 4.0,
      "p50": 5.0,
      "p90": 5.0,
      "dist": {
-      "4": 0.42018,
-      "5": 0.4839,
-      "6": 0.09592
+      "4": 0.41669,
+      "5": 0.4863,
+      "6": 0.09701
      }
     },
     "BAL": {
-     "mean": 6.385,
-     "sd": 0.672,
+     "mean": 6.386,
+     "sd": 0.674,
      "p10": 5.5,
      "p50": 6.5,
      "p90": 7.5,
      "dist": {
-      "5.5": 0.28995,
-      "6.5": 0.53468,
-      "7.5": 0.17537
+      "5.5": 0.29032,
+      "6.5": 0.53295,
+      "7.5": 0.17673
      }
     },
     "BUF": {
      "mean": 14.722,
-     "sd": 0.486,
+     "sd": 0.484,
      "p10": 14.0,
      "p50": 15.0,
      "p90": 15.0,
      "dist": {
-      "13": 0.01774,
-      "14": 0.24235,
-      "15": 0.73991
+      "13": 0.01665,
+      "14": 0.24447,
+      "15": 0.73888
      }
     },
     "CAR": {
@@ -7780,335 +7776,333 @@
      "p50": 10.0,
      "p90": 11.0,
      "dist": {
-      "9": 0.12283,
-      "10": 0.55713,
-      "11": 0.32004
+      "9": 0.12344,
+      "10": 0.55607,
+      "11": 0.32049
      }
     },
     "CHI": {
-     "mean": 13.17,
-     "sd": 0.695,
+     "mean": 13.167,
+     "sd": 0.696,
      "p10": 12.0,
      "p50": 13.0,
      "p90": 14.0,
      "dist": {
-      "12": 0.17104,
-      "13": 0.48766,
-      "14": 0.3413
+      "12": 0.17276,
+      "13": 0.48735,
+      "14": 0.33989
      }
     },
     "CIN": {
-     "mean": 11.445,
-     "sd": 0.634,
+     "mean": 11.444,
+     "sd": 0.632,
      "p10": 11.0,
      "p50": 12.0,
      "p90": 12.0,
      "dist": {
-      "10": 0.07769,
-      "11": 0.3999,
-      "12": 0.52241
+      "10": 0.07652,
+      "11": 0.40288,
+      "12": 0.5206
      }
     },
     "CLE": {
      "mean": 8.875,
-     "sd": 0.652,
+     "sd": 0.653,
      "p10": 8.0,
      "p50": 9.0,
      "p90": 10.0,
      "dist": {
-      "8": 0.28286,
-      "9": 0.55958,
-      "10": 0.15756
+      "8": 0.28371,
+      "9": 0.55774,
+      "10": 0.15855
      }
     },
     "DAL": {
      "mean": 6.101,
-     "sd": 0.7,
+     "sd": 0.702,
      "p10": 5.0,
      "p50": 6.0,
      "p90": 7.0,
      "dist": {
-      "5": 0.19998,
-      "6": 0.49936,
-      "7": 0.30066
+      "5": 0.2007,
+      "6": 0.49757,
+      "7": 0.30173
      }
     },
     "DEN": {
-     "mean": 12.315,
-     "sd": 0.652,
+     "mean": 12.316,
+     "sd": 0.651,
      "p10": 11.0,
      "p50": 12.0,
      "p90": 13.0,
      "dist": {
-      "11": 0.10452,
-      "12": 0.47585,
-      "13": 0.41963
+      "11": 0.10359,
+      "12": 0.47682,
+      "13": 0.41959
      }
     },
     "DET": {
-     "mean": 12.603,
-     "sd": 0.822,
+     "mean": 12.859,
+     "sd": 0.698,
      "p10": 12.0,
      "p50": 13.0,
      "p90": 14.0,
      "dist": {
-      "11": 0.08214,
-      "12": 0.36832,
-      "13": 0.4136,
-      "14": 0.13594
+      "12": 0.32393,
+      "13": 0.4927,
+      "14": 0.18337
      }
     },
     "GB": {
-     "mean": 9.14,
-     "sd": 0.698,
+     "mean": 9.138,
+     "sd": 0.694,
      "p10": 8.0,
      "p50": 9.0,
      "p90": 10.0,
      "dist": {
-      "8": 0.18341,
-      "9": 0.4927,
-      "10": 0.32389
+      "8": 0.18167,
+      "9": 0.49862,
+      "10": 0.31971
      }
     },
     "HOU": {
-     "mean": 7.14,
-     "sd": 0.653,
+     "mean": 7.144,
+     "sd": 0.65,
      "p10": 6.0,
      "p50": 7.0,
      "p90": 8.0,
      "dist": {
-      "6": 0.15291,
-      "7": 0.55407,
-      "8": 0.29302
+      "6": 0.14932,
+      "7": 0.55695,
+      "8": 0.29373
      }
     },
     "IND": {
-     "mean": 4.608,
-     "sd": 0.641,
+     "mean": 4.609,
+     "sd": 0.642,
      "p10": 4.0,
      "p50": 5.0,
      "p90": 5.0,
      "dist": {
-      "4": 0.47807,
-      "5": 0.43596,
-      "6": 0.08597
+      "4": 0.4786,
+      "5": 0.4343,
+      "6": 0.0871
      }
     },
     "JAX": {
-     "mean": 12.546,
-     "sd": 0.591,
+     "mean": 12.54,
+     "sd": 0.594,
      "p10": 12.0,
      "p50": 13.0,
      "p90": 13.0,
      "dist": {
-      "11": 0.0505,
-      "12": 0.35276,
-      "13": 0.59674
+      "11": 0.05219,
+      "12": 0.35577,
+      "13": 0.59204
      }
     },
     "KC": {
-     "mean": 11.601,
-     "sd": 0.562,
+     "mean": 11.602,
+     "sd": 0.561,
      "p10": 11.0,
      "p50": 12.0,
      "p90": 12.0,
      "dist": {
-      "10": 0.03797,
-      "11": 0.32343,
-      "12": 0.6386
+      "10": 0.03753,
+      "11": 0.32298,
+      "12": 0.63949
      }
     },
     "LAC": {
      "mean": 3.471,
-     "sd": 0.601,
+     "sd": 0.597,
      "p10": 3.0,
      "p50": 3.0,
      "p90": 4.0,
      "dist": {
-      "3": 0.58529,
-      "4": 0.35855,
-      "5": 0.05616
+      "3": 0.58256,
+      "4": 0.36353,
+      "5": 0.05391
      }
     },
     "LAR": {
-     "mean": 9.037,
+     "mean": 9.041,
      "sd": 0.7,
      "p10": 8.0,
      "p50": 9.0,
      "p90": 10.0,
      "dist": {
-      "8": 0.22752,
-      "9": 0.50817,
-      "10": 0.26431
+      "8": 0.22535,
+      "9": 0.50864,
+      "10": 0.26601
      }
     },
     "LV": {
-     "mean": 6.748,
-     "sd": 0.61,
+     "mean": 6.745,
+     "sd": 0.611,
      "p10": 6.0,
      "p50": 7.0,
      "p90": 7.0,
      "dist": {
-      "6": 0.34366,
-      "7": 0.56466,
-      "8": 0.09168
+      "6": 0.34638,
+      "7": 0.56207,
+      "8": 0.09155
      }
     },
     "MIA": {
-     "mean": 1.27,
+     "mean": 1.272,
      "sd": 0.48,
      "p10": 1.0,
      "p50": 1.0,
      "p90": 2.0,
      "dist": {
-      "1": 0.746,
-      "2": 0.2375,
-      "3": 0.0165
+      "1": 0.74385,
+      "2": 0.24011,
+      "3": 0.01604
      }
     },
     "MIN": {
-     "mean": 11.043,
-     "sd": 0.698,
+     "mean": 11.042,
+     "sd": 0.697,
      "p10": 10.0,
      "p50": 11.0,
      "p90": 12.0,
      "dist": {
-      "10": 0.22298,
-      "11": 0.51136,
-      "12": 0.26566
+      "10": 0.22326,
+      "11": 0.51188,
+      "12": 0.26486
      }
     },
     "NE": {
-     "mean": 9.279,
-     "sd": 0.628,
+     "mean": 9.275,
+     "sd": 0.631,
      "p10": 9.0,
      "p50": 9.0,
      "p90": 10.0,
      "dist": {
-      "8": 0.09672,
-      "9": 0.52715,
-      "10": 0.37613
+      "8": 0.0996,
+      "9": 0.52552,
+      "10": 0.37488
      }
     },
     "NO": {
-     "mean": 5.915,
+     "mean": 5.91,
      "sd": 0.697,
      "p10": 5.0,
      "p50": 6.0,
      "p90": 7.0,
      "dist": {
-      "5": 0.28878,
-      "6": 0.50694,
-      "7": 0.20428
+      "5": 0.29208,
+      "6": 0.50567,
+      "7": 0.20225
      }
     },
     "NYG": {
-     "mean": 9.799,
-     "sd": 0.81,
+     "mean": 9.544,
+     "sd": 0.686,
      "p10": 8.5,
      "p50": 9.5,
      "p90": 10.5,
      "dist": {
-      "8.5": 0.15814,
-      "9.5": 0.45024,
-      "10.5": 0.32646,
-      "11.5": 0.06516
+      "8.5": 0.21433,
+      "9.5": 0.52773,
+      "10.5": 0.25794
      }
     },
     "NYJ": {
-     "mean": 6.587,
-     "sd": 0.625,
+     "mean": 6.589,
+     "sd": 0.626,
      "p10": 6.0,
      "p50": 7.0,
      "p90": 7.0,
      "dist": {
-      "6": 0.48723,
-      "7": 0.43835,
-      "8": 0.07442
+      "6": 0.48591,
+      "7": 0.43938,
+      "8": 0.07471
      }
     },
     "PHI": {
-     "mean": 4.452,
-     "sd": 0.563,
+     "mean": 4.454,
+     "sd": 0.564,
      "p10": 4.0,
      "p50": 4.0,
      "p90": 5.0,
      "dist": {
-      "4": 0.5826,
-      "5": 0.38286,
-      "6": 0.03454
+      "4": 0.58105,
+      "5": 0.38408,
+      "6": 0.03487
      }
     },
     "PIT": {
-     "mean": 9.42,
+     "mean": 9.418,
      "sd": 0.703,
      "p10": 8.5,
      "p50": 9.5,
      "p90": 10.5,
      "dist": {
-      "8.5": 0.29005,
-      "9.5": 0.49994,
-      "10.5": 0.21001
+      "8.5": 0.29188,
+      "9.5": 0.49848,
+      "10.5": 0.20964
      }
     },
     "SEA": {
-     "mean": 11.145,
-     "sd": 0.698,
+     "mean": 11.14,
+     "sd": 0.699,
      "p10": 10.0,
      "p50": 11.0,
      "p90": 12.0,
      "dist": {
-      "10": 0.18131,
-      "11": 0.49234,
-      "12": 0.32635
+      "10": 0.18393,
+      "11": 0.49165,
+      "12": 0.32442
      }
     },
     "SF": {
-     "mean": 14.823,
-     "sd": 0.4,
+     "mean": 14.822,
+     "sd": 0.402,
      "p10": 14.0,
      "p50": 15.0,
      "p90": 15.0,
      "dist": {
-      "13": 0.00736,
-      "14": 0.16182,
-      "15": 0.83082
+      "13": 0.00774,
+      "14": 0.16226,
+      "15": 0.83
      }
     },
     "TB": {
-     "mean": 7.03,
-     "sd": 0.694,
+     "mean": 7.031,
+     "sd": 0.691,
      "p10": 6.0,
      "p50": 7.0,
      "p90": 8.0,
      "dist": {
-      "6": 0.22612,
-      "7": 0.51804,
-      "8": 0.25584
+      "6": 0.22376,
+      "7": 0.52117,
+      "8": 0.25507
      }
     },
     "TEN": {
-     "mean": 3.745,
+     "mean": 3.746,
      "sd": 0.66,
      "p10": 3.0,
      "p50": 4.0,
      "p90": 5.0,
      "dist": {
-      "3": 0.37772,
-      "4": 0.49945,
-      "5": 0.12283
+      "3": 0.37736,
+      "4": 0.49951,
+      "5": 0.12313
      }
     },
     "WAS": {
-     "mean": 8.224,
+     "mean": 8.228,
      "sd": 0.653,
      "p10": 7.5,
      "p50": 8.5,
      "p90": 9.5,
      "dist": {
-      "7.5": 0.38866,
-      "8.5": 0.49824,
-      "9.5": 0.1131
+      "7.5": 0.38654,
+      "8.5": 0.49905,
+      "9.5": 0.11441
      }
     }
    }
@@ -8161,8 +8155,8 @@
      "id": "dist_vs_projected",
      "label": "Live win distributions land on each team's projected total",
      "ok": true,
-     "detail": "The mean of the live 0-17 distribution sits within 0.00 wins of projected (HOU). Same Monte Carlo as the roster sim — banked floor plus unplayed games at live prices — so the curve's mean is the projected total, not the frozen draft-day `ew`.",
-     "value": 0.004,
+     "detail": "The mean of the live 0-17 distribution sits within 0.01 wins of projected (NE). Same Monte Carlo as the roster sim — banked floor plus unplayed games at live prices — so the curve's mean is the projected total, not the frozen draft-day `ew`.",
+     "value": 0.005,
      "severity": "hard"
     },
     {
@@ -8209,16 +8203,16 @@
      "id": "sim_vs_ladder",
      "label": "Simulated roster totals land on each roster's projected total",
      "ok": true,
-     "detail": "Across 100,000 simulated seasons the worst roster mean sits 0.006 wins from its projected total. That agreement is the refit and the banked floor working together — simulating the raw preseason schedule instead would have put a roster up to 2.7 wins away from the number printed on its own card, and re-simulating settled games would widen every range for the rest of the season.",
-     "value": 0.006,
+     "detail": "Across 100,000 simulated seasons the worst roster mean sits 0.004 wins from its projected total. That agreement is the refit and the banked floor working together — simulating the raw preseason schedule instead would have put a roster up to 2.7 wins away from the number printed on its own card, and re-simulating settled games would widen every range for the rest of the season.",
+     "value": 0.004,
      "severity": "hard"
     },
     {
      "id": "tie_rate",
      "label": "A tie for first is common, and this payload cannot break one",
      "ok": true,
-     "detail": "0.0% of simulated seasons end with two or more rosters level at the top — roughly one in 4000. The league breaks that on total playoff wins and then point differential; neither is in this payload, so the simulation breaks it at random and the page reports the rate instead of pretending to a winner. The simulation also has no tie OUTCOME: every game is decided, so no half-wins are produced.",
-     "value": 0.00025,
+     "detail": "0.0% of simulated seasons end with two or more rosters level at the top — roughly one in 7692. The league breaks that on total playoff wins and then point differential; neither is in this payload, so the simulation breaks it at random and the page reports the rate instead of pretending to a winner. The simulation also has no tie OUTCOME: every game is decided, so no half-wins are produced.",
+     "value": 0.00013,
      "severity": "info"
     },
     {
@@ -8233,16 +8227,16 @@
      "id": "live_conservation",
      "label": "Banked plus projected still totals the season",
      "ok": true,
-     "detail": "239.00 banked + 33.00 projected = 272.00 against 272. 239 of 272 games are played. Per-game basis: settled 478, model 66.",
-     "value": 272.0,
+     "detail": "240.00 banked + 32.00 projected = 272.00 against 272. 240 of 272 games are played. Per-game basis: settled 480, model 64.",
+     "value": 271.999,
      "severity": "hard"
     },
     {
      "id": "basis_mode",
      "label": "The payload is in in-season mode",
      "ok": true,
-     "detail": "239 games are settled and banked. Unplayed games take a real price where one exists (0 of them) and the model beyond that (66). Expected wins on the ladder stay frozen at the draft-day devig — the board's reach and value are claims about that day and recomputing them against live ratings would make them retroactively wrong.",
-     "value": 239,
+     "detail": "240 games are settled and banked. Unplayed games take a real price where one exists (0 of them) and the model beyond that (64). Expected wins on the ladder stay frozen at the draft-day devig — the board's reach and value are claims about that day and recomputing them against live ratings would make them retroactively wrong.",
+     "value": 240,
      "severity": "info"
     },
     {
