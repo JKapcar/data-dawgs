@@ -7592,9 +7592,11 @@ function paintDiagnosticsExplorer(){
   // Live refreshes with unchanged chart data must not replace a focused native
   // summary between keydown and keyup, which cancels its keyboard activation.
   const markup=dxVisuals(rows,s,sums,group,metric);
-  if(host._dxMarkup!==markup||!host.querySelector('.dx-primary')){host.innerHTML=markup;host._dxMarkup=markup;}
-  for(const id of opened){const d=host.querySelector(`[data-chart="${id}"] details`);if(d)d.open=true;}
-  document.getElementById('dxMore').open=!!moreOpen;
+  if(host._dxMarkup!==markup||!host.querySelector('.dx-primary')){
+    host.innerHTML=markup;host._dxMarkup=markup;
+    for(const id of opened){const d=host.querySelector(`[data-chart="${id}"] details`);if(d)d.open=true;}
+    document.getElementById('dxMore').open=!!moreOpen;
+  }
   document.getElementById('dxMetric').addEventListener('change',()=>{paintDiagnosticsExplorer();document.getElementById('dxMetric').focus({preventScroll:true});});
   document.querySelector('#dxTable tbody').innerHTML=`<tr><th>${esc(group)}</th><th>Picks</th><th>W–L (all)</th><th>Usable n</th><th>W (matched)</th><th>Expected W</th><th>vs expected</th><th>Avg CLV</th></tr>`+sums.map(x=>`<tr><td class="who">${esc(x.k)}</td><td>${x.picks}</td><td>${x.wins}–${x.losses}</td><td>${x.measurable.length}</td><td>${x.matchedWins}</td><td>${x.measurable.length?x.expected.toFixed(1):'—'}</td><td>${x.measurable.length?dxSigned(x.delta):'—'}</td><td>${x.clv==null?'—':dxSigned(x.clv*100,2)+' pp'}</td></tr>`).join('');
   document.getElementById('dxNote').textContent='Expected wins, result delta and average CLV use only the same measured win/loss decisions. All-record W–L includes unusable decisions (measured / estimated / override). Manager-set CLV follows the existing league override; implied probabilities outside 0–100% are excluded. Missing prices are never filled as zero. Positive CLV describes price movement, not proven skill; outcomes and expectation are noisy and picks may share games.';
