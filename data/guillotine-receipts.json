@@ -2,7 +2,7 @@
   "tier": "labs",
   "tier_meaning": "Pup — live and useful, not yet validated. It may compute real answers and still have open questions about calibration, assumptions, data quality or edge. Everything starts here.",
   "graded": false,
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "source": "Sleeper league current starters and completed matchup points; Data Dawgs weekly player simulation",
   "note": "Prospective pregame forecasts. Roster IDs only; no ownership identities or player rosters. Multiclass Brier is the sum of squared chop-probability errors; lower is better. Repeated full ties await resolution.",
   "canonical_url": "https://datadawgs216.com/data/guillotine-receipts.json",
@@ -5299,7 +5299,7 @@
       "feed_sha256": "61b2716544539cc73c180e4ee0a2ed9bd256466ef4091e3bb65ede8dfae9e143",
       "lineup_sha256": "3504dccbaf34ec9dc2117877293ee61e402798b6a2ef2bb23f43f2631b8ebc0a",
       "n": 10000,
-      "status": "pending",
+      "status": "graded",
       "chop_line": 122.45,
       "rows": [
         {
@@ -5332,7 +5332,24 @@
           "draft_position": 11,
           "prior_season_points": 1706.72
         }
-      ]
+      ],
+      "graded_at": "2026-12-30T16:04:39.742Z",
+      "chopped_rid": 3,
+      "actual_scores": [
+        {
+          "rid": 1,
+          "points": 121.04
+        },
+        {
+          "rid": 2,
+          "points": 109.26
+        },
+        {
+          "rid": 3,
+          "points": 106.48
+        }
+      ],
+      "brier": 0.43406761999999993
     },
     {
       "receipt_id": "1389344040964599808:2026:16",
@@ -5346,7 +5363,7 @@
       "feed_sha256": "61b2716544539cc73c180e4ee0a2ed9bd256466ef4091e3bb65ede8dfae9e143",
       "lineup_sha256": "725b68218fda1e419ffc0e6b172dbe14ce9f935c62f58b7920642d7e09c41d00",
       "n": 10000,
-      "status": "pending",
+      "status": "graded",
       "chop_line": 108.18,
       "rows": [
         {
@@ -5379,7 +5396,24 @@
           "draft_position": 9,
           "prior_season_points": 1497.7
         }
-      ]
+      ],
+      "graded_at": "2026-12-30T16:04:39.742Z",
+      "chopped_rid": 11,
+      "actual_scores": [
+        {
+          "rid": 14,
+          "points": 105.78
+        },
+        {
+          "rid": 11,
+          "points": 98.44
+        },
+        {
+          "rid": 17,
+          "points": 98.62
+        }
+      ],
+      "brier": 0.8574390200000002
     }
   ]
 }
