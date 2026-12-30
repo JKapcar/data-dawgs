@@ -201,9 +201,9 @@
    {
     "path": "/data/draft-2026.json",
     "url": "https://datadawgs216.com/data/draft-2026.json",
-    "bytes": 151096,
+    "bytes": 151074,
     "as_of": "2026-12-30",
-    "sha256": "887b0fc7f6cdbecd2a462eafa5659af1e28e3c06d56bf1dca14f345738924e80",
+    "sha256": "0df3b4b5fd40b6462e025a4149c1b8f7c7a53e7d82a596d90e6636ed1657583f",
     "note": "A private eight-person pool: four NFL teams each, all 32 owned, total regular-season wins the only criterion. Expected wins are devigged from four books and normalized to 272; they are NOT the posted lines, and `line` carries those separately. 240/272 regular-season games are settled and banked in wins_tracker; 32 remain open (including any in-progress or not-yet-kicked slate). Nothing here is graded — banked cells are observed wins only. `drafters`, `undrafted`, `board` and `diagnostics` are derived from `picks` by scripts/team_draft_pool.py and are rewritten on every run."
    },
    {
@@ -337,16 +337,16 @@
     "path": "/data/models.json",
     "url": "https://datadawgs216.com/data/models.json",
     "bytes": 3925,
-    "as_of": "2026-12-29",
-    "sha256": "05bdddf58ec2a04f94c9357beae01796cf25b04025bca244601e96d296fa0290",
+    "as_of": "2026-12-30",
+    "sha256": "dedfbb100d9fd74a29c588f3fc2a4567607bfd1c7ae8b1321816c3b1b5c3887f",
     "note": "Survivor uses nfelo published probabilities or nfelo-season-v1, not the legacy margin model below. The margin model is a linear Elo-to-points map with a normal residual — it is deliberately simple and its residual SD (13.18) is larger than most people intuit, which is the whole point."
    },
    {
     "path": "/data/nfelo.json",
     "url": "https://datadawgs216.com/data/nfelo.json",
-    "bytes": 263644,
-    "as_of": "2026-12-29",
-    "sha256": "9e0e3889e54b73bd4820c6792b36352b356b3747da1bb2d8fb5819d0d9b54393",
+    "bytes": 263550,
+    "as_of": "2026-12-30",
+    "sha256": "34664db86e3b39d2c7ac5c6533e296178bf1aab8b35beffd8b7ec44b5fd8708b",
     "note": "Backtest figures span 2009-2025 and OVERLAP the model's own optimisation window, so they are in-sample-ish and should not be read as out-of-sample skill. nfelo straight-up 0.6674 vs market 0.6677 over n=4053 is a difference well inside noise (SE 0.20 pp)."
    },
    {
@@ -440,9 +440,9 @@
    {
     "path": "/data/survivor.json",
     "url": "https://datadawgs216.com/data/survivor.json",
-    "bytes": 122943,
-    "as_of": "2026-12-29",
-    "sha256": "00935cf2e82817c5aa3d49d52155585de4255c7f78f4820df0991a55320c2b44",
+    "bytes": 123015,
+    "as_of": "2026-12-30",
+    "sha256": "943deddb266e73d07d2ddf487438709aa13a2cae74630eb204f1fd726769e99b",
     "note": "Full 2026 schedule with per-game win probabilities. `src` says where each probability came from: \"nfelo\" = published nfelo forecast without an extra blend; \"nfelo-season\" = nfelo pre-market calculation with current team/QB strength and game-specific HFA. Ownership is modelled, not observed."
    },
    {
