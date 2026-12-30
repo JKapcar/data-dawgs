@@ -69,6 +69,13 @@ try{
     await card.locator('section.dx-viz').first().waitFor({state:'visible'});
     assert.equal(await page.locator('html').getAttribute('data-theme'),theme);
     assert.equal(await card.locator('section.dx-viz').count(),6);
+    const history=card.locator('#dxPickHistoryTable tbody tr');
+    assert.equal(await history.count(),6,'all ledger picks are displayed');
+    assert.match(await history.first().innerText(),/Week 4/i);
+    assert.ok(await card.locator('#dxPickHistoryScroll').isVisible());
+    const tableOverflow=await card.locator('#dxPickHistoryScroll').evaluate(el=>({client:el.clientWidth,scroll:el.scrollWidth}));
+    if(width===390)assert.ok(tableOverflow.scroll>tableOverflow.client,'pick history scrolls within its region');
+
     assert.deepEqual(errors,[],'no page errors');
     const overflow=async()=>assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'no page-level overflow');
     await overflow();
@@ -109,10 +116,12 @@ try{
     await page.locator('#dxPlayer').selectOption(players[0]);
     await page.locator('#dxSport').selectOption('nba');
     assert.match(await page.locator('#dxMeta').innerText(),/1 pick/);
+    assert.equal(await history.count(),1,'history follows the player/sport filters');
     assert.doesNotMatch(await card.innerHTML(),/NaN|Infinity/);
     await card.screenshot({style:screenshotStyle,path:path.join(output,`${width}-${theme}-pending.png`)});
     await page.locator('#dxPlayer').selectOption(players[1]);
     assert.match(await page.locator('#dxChart').innerText(),/No picks match/);
+    assert.equal(await history.count(),0);assert.equal(await card.locator('#dxPickHistoryScroll').isVisible(),false);
     await card.screenshot({style:screenshotStyle,path:path.join(output,`${width}-${theme}-empty.png`)});
     await page.locator('#dxSport').selectOption('all');
     assert.match(await page.locator('#dxMeta').innerText(),/1 pick/);

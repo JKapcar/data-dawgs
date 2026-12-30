@@ -122,7 +122,7 @@ test('ledger loading clears the previous slice for missing or mismatched league 
     assert.match(d.getElementById('dxMeta').textContent,/loading ledger/);
     assert.match(d.getElementById('dxChart').textContent,/Loading the season ledger/);
     assert.equal(d.querySelectorAll('#dxChart [data-chart], #dxChart svg').length,0);
-    for(const selector of ['#dxTiles','#dxScope','#dxTable tbody','#dxNote'])assert.equal(d.querySelector(selector).textContent,'',selector+' clears stale values');
+    for(const selector of ['#dxTiles','#dxScope','#dxTable tbody','#dxNote','#dxPickHistoryTable tbody'])assert.equal(d.querySelector(selector).textContent,'',selector+' clears stale values');
   }
 });
 
@@ -145,5 +145,31 @@ test('failed ledger request clears stale values, exposes error and releases load
   assert.match(d.getElementById('dxMeta').textContent,/ledger unavailable/);
   assert.match(d.getElementById('dxChart').textContent,/could not be reached/);
   assert.equal(d.querySelectorAll('#dxChart [data-chart], #dxChart svg').length,0);
-  for(const selector of ['#dxTiles','#dxScope','#dxTable tbody','#dxNote'])assert.equal(d.querySelector(selector).textContent,'',selector+' clears stale values');
+  for(const selector of ['#dxTiles','#dxScope','#dxTable tbody','#dxNote','#dxPickHistoryTable tbody'])assert.equal(d.querySelector(selector).textContent,'',selector+' clears stale values');
+});
+
+test('pick history shows the exact ledger rows, newest first, including pending and missing evidence',()=>{
+  const rows=[row({week:1,weekLabel:'Week 1',label:'Fixture +4.5',game:'Visitors at Home',entryPrice:-110,entryPriceOpp:-110,actual:7}),
+    row({week:2,player:'Fixture Two',label:'<img src=x onerror=alert(1)>',result:'pending',entryPrice:null,closePrice:null,closePriceOpp:null}),
+    row({week:3,label:'Fixture Over 41.5',result:'push',actual:41.5,clvEstimate:{kind:'convention',method:'owner_push_zero_v1',point:0},closePrice:null,closePriceOpp:null})];
+  const {document:d,render}=fixture(rows);
+  const body=d.querySelector('#dxPickHistoryTable tbody');
+  const history=()=>[...body.querySelectorAll('tr')].map(tr=>[...tr.children].map(c=>c.textContent));
+  assert.equal(history().length,3);
+  assert.match(history()[0][0],/Week 3Fixture One/);
+  assert.match(history()[0][1],/Fixture Over 41.5/);
+  assert.match(history()[0][2],/PushActual: 41.5/);
+  assert.match(history()[0][5],/0.00 ppConvention/);
+  assert.match(history()[1][2],/Pending/);
+  assert.equal(history()[1][3],'—');
+  assert.match(history()[1][5],/Unavailable/);
+  assert.equal(body.querySelector('img'),null,'labels are escaped');
+  assert.match(history()[2][1],/Fixture \+4.5/);
+  assert.equal(history()[2][3],'-110');
+  d.getElementById('dxPlayer').value='Fixture Two';render();
+  assert.equal(history().length,1);assert.match(history()[0][0],/Fixture Two/);
+  d.getElementById('dxWindow').value='custom';d.getElementById('dxFrom').value='3';d.getElementById('dxTo').value='3';render();
+  assert.equal(history().length,0);
+  assert.equal(d.getElementById('dxPickHistoryScroll').hidden,true);
+  assert.match(d.getElementById('dxPickHistoryMeta').textContent,/No picks match/);
 });

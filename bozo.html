@@ -1955,6 +1955,19 @@ html[data-theme="dark"] #diagExploreCard{--dx-teal:#66d4cb;--dx-red:#ff9870;--dx
 .dx-diverge{position:relative;height:19px;background:color-mix(in srgb,var(--ink) 4%,transparent);border-radius:3px}.dx-diverge:before{content:"";position:absolute;left:50%;height:100%;width:1px;background:var(--ink-3)}.dx-diverge>i{position:absolute;height:100%;border-radius:2px}.dx-zero-dot{position:absolute;left:calc(50% - 3px);top:6px;width:7px;height:7px;border-radius:50%;background:var(--dx-teal)}.dx-missing{position:absolute;inset:0;text-align:center;background:var(--surface-1);font:10px/19px ui-monospace,monospace;color:var(--ink-3)}
 .dx-more{border:1px solid var(--grid);border-radius:12px;padding:6px 16px}.dx-more>summary{gap:10px;font-size:14px}.dx-more>summary span{font:10px ui-monospace,monospace;color:var(--ink-3);margin-left:auto}.dx-secondary{margin:12px 0}.dx-secondary .dx-viz:last-child{grid-column:1/-1}
 .dx-coverage{display:grid;gap:18px;padding:8px 0}.dx-coverage>div{display:grid;grid-template-columns:1fr auto;gap:7px;font:12px ui-monospace,monospace}.dx-cover-track{grid-column:1/-1;height:10px;background:var(--grid);border-radius:3px;overflow:hidden}.dx-cover-track i{display:block;height:100%}
+#dxPickHistory{margin:18px 0;padding:16px;border:1px solid var(--grid);border-radius:12px;background:var(--surface-1);min-width:0}
+#dxPickHistory h3{margin:0 0 5px;font-size:clamp(19px,2vw,25px);color:var(--ink)}
+#dxPickHistory .tscroll{max-height:490px;overflow:auto;overscroll-behavior:contain}
+#dxPickHistory table{font-size:12px;min-width:620px;border-collapse:separate;border-spacing:0}
+#dxPickHistory th,#dxPickHistory td{vertical-align:top;text-align:left;padding:9px 8px}
+#dxPickHistory thead th{position:sticky;top:0;z-index:1;background:var(--surface-1);white-space:nowrap}
+#dxPickHistory td .tm,#dxPickHistory th .tm{display:block;white-space:normal;font-weight:400;font-size:10px;margin-top:3px}
+#dxPickHistory .dx-history-selection{min-width:150px;white-space:normal;overflow-wrap:anywhere}
+#dxPickHistory .dx-history-person{white-space:normal;min-width:90px}
+#dxPickHistory .dx-history-win{color:var(--dx-teal);font-weight:700}
+#dxPickHistory .dx-history-loss{color:var(--dx-red);font-weight:700}
+#dxPickHistory .dx-history-pending{color:var(--dx-muted)}
+@media(max-width:640px){#dxPickHistory{padding:10px}#dxPickHistory .tscroll{max-height:380px}#dxPickHistory table{min-width:530px}#dxPickHistory th,#dxPickHistory td{padding:8px 6px}}
 .dx-unmeasured{display:grid;place-items:center;min-height:160px;padding:24px;border:1px dashed var(--grid);font:13px/1.6 ui-monospace,monospace;color:var(--ink-2);text-align:center}.dx-ledger{margin-top:16px}
 @media(max-width:640px){.dx-primary,.dx-secondary{grid-template-columns:1fr;gap:14px}.dx-viz{padding:16px}.dx-more{padding:6px 10px}.dx-secondary .dx-viz:last-child{grid-column:auto}.dx-result{margin:14px 0 18px}.dx-result b{font-size:54px}.dx-row-label{font-size:12px}.dx-row-label span{max-width:50%}.dx-more>summary span{display:none}#diagExploreCard .stat-grid{gap:10px}#diagExploreCard .stat-grid .lil{font-size:9px}}
 
@@ -3757,6 +3770,17 @@ TIERS: Pup = live and useful but not yet validated. Working Dawg = it survived a
   </div>
   <div class="stat-grid" id="dxTiles"></div>
   <p class="dx-scope" id="dxScope" aria-live="polite"></p>
+  <section id="dxPickHistory" aria-labelledby="dxPickHistoryTitle">
+    <h3 id="dxPickHistoryTitle">Pick history</h3>
+    <p class="dx-sub" id="dxPickHistoryMeta" aria-live="polite">Loading the season ledger…</p>
+    <div class="tscroll" id="dxPickHistoryScroll" role="region" aria-label="Historical player picks, scroll for details" tabindex="0" hidden>
+      <table class="bz" id="dxPickHistoryTable" aria-labelledby="dxPickHistoryTitle">
+        <thead><tr><th scope="col">Week / player</th><th scope="col">Pick</th><th scope="col">Result</th><th scope="col">Entry</th><th scope="col">Close</th><th scope="col">CLV</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="note">Actual ledger picks, newest first. Use the filters above to select a player, sport or week range; the breakdown and standings are unchanged. CLV is shown only where evidence exists; estimated, manager-set and convention values are labeled.</p>
+  </section>
   <div class="dash-chart" id="dxChart"></div>
   <details class="bz-help dx-ledger"><summary>Full breakdown &amp; methodology</summary><div class="tscroll"><table class="bz" id="dxTable"><tbody></tbody></table></div><p class="note" id="dxNote"></p></details>
 </div>
@@ -6355,6 +6379,7 @@ function render(){
   document.getElementById('diagExploreCard').style.display = onDiagnostics ? '' : 'none';
   if(onDiagnostics && CLV.data && CLV.lid===LID) paintDiagnosticsExplorer();
   else if(onDiagnostics){
+    dxClearHistory('Loading the season ledger…');
     document.getElementById('dxMeta').textContent='loading ledger…';
     document.getElementById('dxTiles').innerHTML='';
     document.getElementById('dxScope').textContent='';
@@ -7509,6 +7534,41 @@ function dxVisuals(rows,s,sums,group,metric){
   const coverage=dxCard('coverage','06 / THE EVIDENCE','Know what is measured',`${s.measurable.length} of ${s.picks} picks used in price comparisons`, `<div class="dx-coverage">${coverageRows.map(r=>`<div><span>${r[0]}</span><b>${r[1]}</b><div class="dx-cover-track"><i class="dx-${r[2]}" style="width:${r[1]/s.picks*100}%"></i></div></div>`).join('')}</div>`,'Captured pairs pass the existing verification checks. Manager-set CLV uses the existing manual override and is shown separately. Saved non-stale estimates are included and labeled separately. Missing or invalid evidence is excluded. Pushes, voids and pending picks stay outside the win/loss comparison.',['Evidence','Picks'],coverageRows.map(r=>r.slice(0,2)));
   return `<div class="dx-primary">${outcomes}${trendCard}</div>${comparison}<details class="bz-help dx-more" id="dxMore"><summary>Price quality &amp; data coverage <span>3 more views</span></summary><div class="dx-secondary">${clvChart}${calibration}${coverage}</div></details>`;
 }
+// The exact same filtered ledger rows as the charts; only the display order is
+// reversed. No recommendation, reconstructed missing price or settlement write.
+function dxClearHistory(message){
+  document.querySelector('#dxPickHistoryTable tbody').replaceChildren();
+  document.getElementById('dxPickHistoryScroll').hidden=true;
+  document.getElementById('dxPickHistoryMeta').textContent=message;
+}
+function dxPaintHistory(rows){
+  if(!rows.length){dxClearHistory('No picks match these filters.');return;}
+  const price=v=>Number.isFinite(v)&&Math.abs(v)>=100 ? (v>0?'+':'')+String(v) : '—';
+  const resultNames={win:'Win',loss:'Loss',push:'Push',void:'Void'};
+  const clvNames={measured:'Captured',estimated:'Estimated',override:'Manager-set',convention:'Convention'};
+  const stamp=value=>{
+    if(!value)return '';
+    const d=new Date(value);
+    return Number.isFinite(d.getTime())? d.toLocaleString('en-US',{timeZone:'America/New_York',month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'}) : '';
+  };
+  const markup=rows.slice().reverse().map(l=>{
+    const week=l.weekLabel||('Week '+l.week);
+    const submitted=stamp(l.entrySubmittedAt);
+    const pick=l.label||[l.side,l.line==null?'':l.line].filter(x=>x!==null&&x!==undefined&&x!=='').join(' ')||'Selection unavailable';
+    const event=[l.sport?String(l.sport).toUpperCase():'',l.mkt?String(l.mkt).toUpperCase():'',l.game||''].filter(Boolean).join(' · ');
+    const result=resultNames[l.result]||'Pending';
+    const cls=l.result==='win'?'dx-history-win':l.result==='loss'?'dx-history-loss':!resultNames[l.result]?'dx-history-pending':'';
+    const clv=window.DDEffectiveClv.resolve(l);
+    const clvValue=Number.isFinite(clv.point)?dxSigned(clv.point,2)+' pp':'—';
+    const clvLabel=Number.isFinite(clv.point)?(clvNames[clv.kind]||'Unclassified'):'Unavailable';
+    return `<tr><th scope="row" class="dx-history-person">${esc(week)}<span class="tm">${esc(teamOf(l.player))}${submitted?'<br>'+esc(submitted):''}</span></th><td class="dx-history-selection"><b>${esc(pick)}</b>${event?'<span class="tm">'+esc(event)+'</span>':''}</td><td><span class="${cls}">${esc(result)}</span>${l.actual!=null?'<span class="tm">Actual: '+esc(String(l.actual))+'</span>':''}</td><td>${esc(price(l.entryPrice))}</td><td>${esc(price(l.closePrice))}</td><td>${esc(clvValue)}<span class="tm">${esc(clvLabel)}</span></td></tr>`;
+  }).join('');
+  const body=document.querySelector('#dxPickHistoryTable tbody');
+  if(body.innerHTML!==markup)body.innerHTML=markup;
+  document.getElementById('dxPickHistoryScroll').hidden=false;
+  document.getElementById('dxPickHistoryMeta').textContent=`${rows.length} pick${rows.length===1?'':'s'} · most recent first`;
+}
+
 function paintDiagnosticsExplorer(){
   if(!CLV.data || view()!=='diagnostics') return;
   dxInit();
@@ -7519,6 +7579,7 @@ function paintDiagnosticsExplorer(){
   const rows=dxRows(), s=dxSummary(rows), tile=(l,b,sub)=>`<div><div class="lil">${l}</div><div class="big">${b}</div><div class="tm">${sub||''}</div></div>`;
   document.getElementById('dxMeta').textContent=`${rows.length} pick${rows.length===1?'':'s'} in this slice`;
   document.getElementById('dxScope').textContent=(CLV.data.synthetic?'SIMULATED LEAGUE · ':'')+(rows.length?`Weeks ${Math.min(...rows.map(l=>+l.week))}–${Math.max(...rows.map(l=>+l.week))} · ${s.measurable.length} usable (${s.estimated} estimated, ${s.overridden} overrides) of ${s.graded.length} win/loss decisions · descriptive, not proof of skill`:'No picks in the selected slice.');
+  dxPaintHistory(rows);
   document.getElementById('dxTiles').innerHTML=
     tile('Record',`${s.wins}–${s.losses}`,`${s.picks} total picks`)+
     tile('Vs expectation',s.measurable.length?dxSigned(s.delta):'—',`${s.measurable.length} matched decisions`)+
@@ -9941,6 +10002,7 @@ async function clvLoad(force){
     if(ledgerLid!==LID || ledgerSession!==ME?.session || ledgerGeneration!==stateGeneration) return;
     card.style.display='none';
     if(view()==='diagnostics'){
+      dxClearHistory('The diagnostics ledger could not be reached.');
       document.getElementById('dxMeta').textContent='ledger unavailable';
       document.getElementById('dxTiles').innerHTML='';
       document.getElementById('dxScope').textContent='';
