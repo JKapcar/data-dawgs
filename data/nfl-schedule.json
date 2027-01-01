@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-30",
- "source": "nflverse/nfldata canonical snapshot with the verified Week 17 schedule and linked rest-day fields reconciled against the NFL official Week 17 schedule and nflverse commit 45a2001f5875fba71d92d521063cd940024d2187.",
+ "as_of": "2027-01-01",
+ "source": "nfelodcm 0.2.21 typed load of nflverse/nfldata data/games.csv at commit 63f099c627a2b0594db3a3894725fbfbc08c39b7.",
  "tier": "labs",
  "graded": false,
  "note": "Canonical schedule facts only. Market prices are deliberately excluded because the upstream table does not identify their book and observation timestamp. Git history retains every changed snapshot; models must record integrity.snapshot_id in receipts.",
@@ -10,10 +10,10 @@
   "loader_license": "MIT",
   "source_repository": "nflverse/nfldata",
   "source_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-  "source_commit": "45a2001f5875fba71d92d521063cd940024d2187",
-  "source_committed_at": "2026-12-30T16:45:19Z",
+  "source_commit": "63f099c627a2b0594db3a3894725fbfbc08c39b7",
+  "source_committed_at": "2027-01-01T06:15:20Z",
   "source_data_license": "not-verified-for-nfldata-repository",
-  "captured_at": "2026-12-30T17:06:39.658003Z",
+  "captured_at": "2027-01-01T06:38:57.893813Z",
   "manual_result_amendments": [
    {
     "game_id": "2026_09_LAR_WAS",
@@ -173,7 +173,7 @@
   ]
  },
  "integrity": {
-  "snapshot_id": "sha256:4dad738524875e4ccaffb6761a2b1a8ae2327d768a3ca65c5b2a9884ef96294b",
+  "snapshot_id": "sha256:7eb3cae4ca8b1ba1c14d36dc3b700780cee6a2315773cbf0e0b769a650ec7cbb",
   "algorithm": "SHA-256 of canonical UTF-8 JSON for data.games (sorted object keys, no insignificant whitespace).",
   "rows": 272,
   "regular_season_rows": 272
@@ -4274,9 +4274,9 @@
     "divisional": true,
     "away_rest_days": 4,
     "home_rest_days": 5,
-    "status": "scheduled",
-    "away_score": null,
-    "home_score": null
+    "status": "final",
+    "away_score": 30,
+    "home_score": 37
    },
    {
     "game_id": "2026_17_WAS_JAX",
@@ -4808,6 +4808,6 @@
   ]
  },
  "tier_meaning": "Pup — live and useful, not yet validated. It may compute real answers and still have open questions about calibration, assumptions, data quality or edge. Everything starts here.",
- "built": "2026-12-30",
+ "built": "2027-01-01",
  "canonical_url": "https://datadawgs216.com/data/nfl-schedule.json"
 }
