@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-30",
- "source": "Data Dawgs reimplementation of FiveThirtyEight 538 Classic Elo at commit fbec1afa38ece5befe24fb21be8ddba8eb160fe6; state extended with nflverse/nfldata at 45a2001f5875fba71d92d521063cd940024d2187.",
+ "as_of": "2027-01-01",
+ "source": "Data Dawgs reimplementation of FiveThirtyEight 538 Classic Elo at commit fbec1afa38ece5befe24fb21be8ddba8eb160fe6; state extended with nflverse/nfldata at 63f099c627a2b0594db3a3894725fbfbc08c39b7.",
  "tier": "labs",
  "graded": false,
  "note": "Prospective 2026 probabilities from the original 538 Classic Elo mathematics. They are ungraded, contain no QB, injury, weather or market adjustment, and are a permanent simple benchmark rather than a claim of current superiority.",
@@ -14,7 +14,7 @@
   "methodology_url": "https://datadawgs216.com/data/538-classic-methodology.md"
  },
  "provenance": {
-  "generated_at": "2026-12-30T17:06:40.415413Z",
+  "generated_at": "2027-01-01T06:38:59.346620Z",
   "official_reference": {
    "repository": "fivethirtyeight/nfl-elo-game",
    "commit": "fbec1afa38ece5befe24fb21be8ddba8eb160fe6",
@@ -24,15 +24,15 @@
   },
   "modern_history": {
    "repository": "nflverse/nfldata",
-   "commit": "45a2001f5875fba71d92d521063cd940024d2187",
+   "commit": "63f099c627a2b0594db3a3894725fbfbc08c39b7",
    "source_data_license": "not-verified-for-nfldata-repository",
-   "games_sha256": "f43e533ef90ec54a053b74e7b0ed56faea4aaedba8627e47242401663d29ffef",
+   "games_sha256": "9abf9fc406a4bac64eea90a63740732569c984c8cea44dc6644cfb24495f2a4b",
    "games_replayed": 1424,
    "first_game": "2021_01_DAL_TB",
    "last_game": "2025_22_SEA_NE",
    "last_game_date": "2026-02-08"
   },
-  "schedule_snapshot_id": "sha256:4dad738524875e4ccaffb6761a2b1a8ae2327d768a3ca65c5b2a9884ef96294b",
+  "schedule_snapshot_id": "sha256:7eb3cae4ca8b1ba1c14d36dc3b700780cee6a2315773cbf0e0b769a650ec7cbb",
   "input_material": {
    "model": {
     "id": "538-classic",
@@ -50,11 +50,11 @@
    },
    "modern_history": {
     "repository": "nflverse/nfldata",
-    "commit": "45a2001f5875fba71d92d521063cd940024d2187",
-    "games_sha256": "f43e533ef90ec54a053b74e7b0ed56faea4aaedba8627e47242401663d29ffef",
+    "commit": "63f099c627a2b0594db3a3894725fbfbc08c39b7",
+    "games_sha256": "9abf9fc406a4bac64eea90a63740732569c984c8cea44dc6644cfb24495f2a4b",
     "games_replayed": 1424
    },
-   "schedule_snapshot_id": "sha256:4dad738524875e4ccaffb6761a2b1a8ae2327d768a3ca65c5b2a9884ef96294b",
+   "schedule_snapshot_id": "sha256:7eb3cae4ca8b1ba1c14d36dc3b700780cee6a2315773cbf0e0b769a650ec7cbb",
    "target_season_ratings": [
     {
      "team": "ARI",
@@ -191,14 +191,14 @@
   "status": "reproduced",
   "official_probabilities_compared": 16810,
   "max_absolute_probability_error": 1.6620717742110713e-06,
-  "mean_absolute_probability_error": 3.7606943162888375e-07,
+  "mean_absolute_probability_error": 3.7606943162886723e-07,
   "independent_skill_claim": false,
   "note": "This proves the published mathematics were reproduced; it does not establish current predictive skill or betting profitability."
  },
  "integrity": {
-  "input_snapshot_id": "sha256:9ffed8d2bb15c7bbbbcf378532b5749f3b09f3ffce5d4f3cdadd07438c6bd1c8",
-  "snapshot_id": "sha256:1d8fda0ea14bd28f1cdae86fbc6cf4408956cbd0dc00d83ea9132e7d5c5542ad",
-  "forecast_rows": 32,
+  "input_snapshot_id": "sha256:11e4f396ea2e74f9f04adbaa5dec4a940fa5549662911d0fc9eeb99f1f3a1285",
+  "snapshot_id": "sha256:bcd2be8a6675960e87e439bbcd80cdcfc1bbe08518de4ead18c5afeb5d011deb",
+  "forecast_rows": 31,
   "team_rows": 32
  },
  "data": {
@@ -334,19 +334,6 @@
    }
   ],
   "forecasts": [
-   {
-    "game_id": "2026_17_BAL_CIN",
-    "season": 2026,
-    "week": 17,
-    "kickoff_at": "2027-01-01T01:15:00Z",
-    "home_team": "CIN",
-    "away_team": "BAL",
-    "neutral_site": false,
-    "home_elo": 1483.012378,
-    "away_elo": 1546.590992,
-    "home_field_elo": 65,
-    "home_win_probability": 0.502046
-   },
    {
     "game_id": "2026_17_WAS_JAX",
     "season": 2026,
@@ -753,6 +740,6 @@
   ]
  },
  "tier_meaning": "Pup — live and useful, not yet validated. It may compute real answers and still have open questions about calibration, assumptions, data quality or edge. Everything starts here.",
- "built": "2026-12-30",
+ "built": "2027-01-01",
  "canonical_url": "https://datadawgs216.com/data/538-classic.json"
 }
