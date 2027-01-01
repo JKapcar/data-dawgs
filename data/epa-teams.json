@@ -2,9 +2,9 @@
  "source_page": "/stats.html",
  "tier": "dawg",
  "graded": false,
- "as_of": "2026-12-31",
+ "as_of": "2027-01-01",
  "source": "nflverse play-by-play; current-season completed games refreshed daily, with corrections; historical seasons retain their dated snapshots. See data.coverage for exact games, source hash and timestamps.",
- "note": "Regular season only, plays with a down (excludes kickoffs/XPs/etc). Per-season tables use a 200-dropback minimum for QBs; the pooled table uses 500. 2026 covers Weeks 1-16 ONLY (240 games) — a small sample sensitive to opponent and game script; its QB minimum is the 200 bar prorated to 177 dropbacks. The pooled table spans every season in the snapshot, including the partial one. These are descriptive aggregates, not projections — team EPA is famously unstable year to year, so do not read 2025 as 2026, and do not interpret an incomplete season as a complete season. Dropback EPA counts every dropback including scrambles and penalty-nullified plays and uses play epa, not qb_epa; Rush EPA excludes scrambles and kneels. These will not match nflverse passing_epa / rushing_epa.",
+ "note": "Regular season only, plays with a down (excludes kickoffs/XPs/etc). Per-season tables use a 200-dropback minimum for QBs; the pooled table uses 500. 2026 covers Weeks 1-17 ONLY (241 games) — a small sample sensitive to opponent and game script; its QB minimum is the 200 bar prorated to 178 dropbacks. The pooled table spans every season in the snapshot, including the partial one. These are descriptive aggregates, not projections — team EPA is famously unstable year to year, so do not read 2025 as 2026, and do not interpret an incomplete season as a complete season. Dropback EPA counts every dropback including scrambles and penalty-nullified plays and uses play epa, not qb_epa; Rush EPA excludes scrambles and kneels. These will not match nflverse passing_epa / rushing_epa.",
  "field_notes": {
   "off_epa_play": "offensive EPA per play (higher is better)",
   "def_epa_play": "EPA per play allowed (LOWER is better — sign is not flipped)",
@@ -2664,15 +2664,15 @@
      {
       "team": "CIN",
       "name": "Cincinnati Bengals",
-      "plays": 946,
-      "off_epa_play": 0.113,
-      "off_success": 0.5,
-      "off_dropback_epa": 0.1926,
-      "off_rush_epa": -0.0448,
-      "def_epa_play": 0.0299,
-      "def_success": 0.4629,
-      "def_dropback_epa": 0.0615,
-      "def_rush_epa": -0.0246
+      "plays": 1021,
+      "off_epa_play": 0.1196,
+      "off_success": 0.4995,
+      "off_dropback_epa": 0.1985,
+      "off_rush_epa": -0.0456,
+      "def_epa_play": 0.0372,
+      "def_success": 0.4696,
+      "def_dropback_epa": 0.0733,
+      "def_rush_epa": -0.0239
      },
      {
       "team": "DET",
@@ -2885,15 +2885,15 @@
      {
       "team": "BAL",
       "name": "Baltimore Ravens",
-      "plays": 940,
-      "off_epa_play": -0.0154,
-      "off_success": 0.4415,
-      "off_dropback_epa": 0.0134,
-      "off_rush_epa": -0.0559,
-      "def_epa_play": 0.0141,
-      "def_success": 0.4446,
-      "def_dropback_epa": 0.0568,
-      "def_rush_epa": -0.0533
+      "plays": 1005,
+      "off_epa_play": -0.0049,
+      "off_success": 0.4498,
+      "off_dropback_epa": 0.0295,
+      "off_rush_epa": -0.0532,
+      "def_epa_play": 0.0273,
+      "def_success": 0.448,
+      "def_dropback_epa": 0.0755,
+      "def_rush_epa": -0.0537
      },
      {
       "team": "TEN",
@@ -3054,13 +3054,13 @@
      {
       "player": "J.Burrow",
       "team": "CIN",
-      "dropbacks": 623,
-      "plays": 636,
-      "epa_per_dropback": 0.1959,
-      "epa_per_play": 0.1926,
-      "dropback_success": 0.5425,
-      "cpoe": 7.005,
-      "total_epa": 122.51
+      "dropbacks": 685,
+      "plays": 698,
+      "epa_per_dropback": 0.2016,
+      "epa_per_play": 0.1985,
+      "dropback_success": 0.5401,
+      "cpoe": 6.5115,
+      "total_epa": 138.55
      },
      {
       "player": "J.Allen",
@@ -3305,6 +3305,17 @@
       "total_epa": 2.23
      },
      {
+      "player": "J.Brissett",
+      "team": "ARI",
+      "dropbacks": 632,
+      "plays": 661,
+      "epa_per_dropback": -0.0019,
+      "epa_per_play": 0.0032,
+      "dropback_success": 0.4557,
+      "cpoe": -0.4708,
+      "total_epa": 2.14
+     },
+     {
       "player": "T.DeVito",
       "team": "NE",
       "dropbacks": 205,
@@ -3314,17 +3325,6 @@
       "dropback_success": 0.4488,
       "cpoe": -2.9845,
       "total_epa": -8.61
-     },
-     {
-      "player": "J.Brissett",
-      "team": "ARI",
-      "dropbacks": 595,
-      "plays": 623,
-      "epa_per_dropback": -0.0187,
-      "epa_per_play": -0.0078,
-      "dropback_success": 0.4487,
-      "cpoe": -0.7415,
-      "total_epa": -4.84
      },
      {
       "player": "B.Mayfield",
@@ -3518,15 +3518,15 @@
     {
      "team": "BAL",
      "name": "Baltimore Ravens",
-     "plays": 4127,
-     "off_epa_play": 0.0762,
-     "off_success": 0.4652,
-     "off_dropback_epa": 0.1248,
-     "off_rush_epa": 0.0149,
-     "def_epa_play": -0.0277,
-     "def_success": 0.4243,
-     "def_dropback_epa": 0.0154,
-     "def_rush_epa": -0.1093
+     "plays": 4192,
+     "off_epa_play": 0.0773,
+     "off_success": 0.4668,
+     "off_dropback_epa": 0.1271,
+     "off_rush_epa": 0.0144,
+     "def_epa_play": -0.0238,
+     "def_success": 0.4255,
+     "def_dropback_epa": 0.0205,
+     "def_rush_epa": -0.109
     },
     {
      "team": "LA",
@@ -3557,15 +3557,15 @@
     {
      "team": "CIN",
      "name": "Cincinnati Bengals",
-     "plays": 4224,
-     "off_epa_play": 0.0572,
-     "off_success": 0.4716,
-     "off_dropback_epa": 0.1106,
-     "off_rush_epa": -0.0532,
-     "def_epa_play": 0.0596,
-     "def_success": 0.4651,
-     "def_dropback_epa": 0.1007,
-     "def_rush_epa": -0.0067
+     "plays": 4299,
+     "off_epa_play": 0.0597,
+     "off_success": 0.472,
+     "off_dropback_epa": 0.1138,
+     "off_rush_epa": -0.0533,
+     "def_epa_play": 0.0609,
+     "def_success": 0.4667,
+     "def_dropback_epa": 0.1031,
+     "def_rush_epa": -0.0069
     },
     {
      "team": "KC",
@@ -3961,13 +3961,13 @@
     {
      "player": "J.Burrow",
      "team": "CIN",
-     "dropbacks": 2108,
-     "plays": 2140,
-     "epa_per_dropback": 0.1499,
-     "epa_per_play": 0.1507,
-     "dropback_success": 0.519,
-     "cpoe": 5.4333,
-     "total_epa": 322.5
+     "dropbacks": 2170,
+     "plays": 2202,
+     "epa_per_dropback": 0.153,
+     "epa_per_play": 0.1537,
+     "dropback_success": 0.5189,
+     "cpoe": 5.3253,
+     "total_epa": 338.54
     },
     {
      "player": "T.Tagovailoa",
@@ -4201,6 +4201,17 @@
      "total_epa": 5.32
     },
     {
+     "player": "J.Brissett",
+     "team": "ARI",
+     "dropbacks": 1435,
+     "plays": 1483,
+     "epa_per_dropback": -0.0025,
+     "epa_per_play": 0.0004,
+     "dropback_success": 0.4537,
+     "cpoe": 0.3931,
+     "total_epa": 0.54
+    },
+    {
      "player": "J.McCarthy",
      "team": "NYG",
      "dropbacks": 635,
@@ -4210,17 +4221,6 @@
      "dropback_success": 0.4268,
      "cpoe": -4.3722,
      "total_epa": -6.79
-    },
-    {
-     "player": "J.Brissett",
-     "team": "ARI",
-     "dropbacks": 1398,
-     "plays": 1445,
-     "epa_per_dropback": -0.0096,
-     "epa_per_play": -0.0045,
-     "dropback_success": 0.4506,
-     "cpoe": 0.2976,
-     "total_epa": -6.44
     },
     {
      "player": "G.Minshew II",
@@ -4454,8 +4454,8 @@
     "captured": "2026-07-29"
    },
    "2026": {
-    "plays": 30816,
-    "reg_plays_with_down": 30711,
+    "plays": 30956,
+    "reg_plays_with_down": 30851,
     "season_types": [
      "REG"
     ],
@@ -4475,11 +4475,12 @@
      13,
      14,
      15,
-     16
+     16,
+     17
     ],
     "postseason_weeks": [],
-    "games": 240,
-    "regular_games": 240,
+    "games": 241,
+    "regular_games": 241,
     "games_per_week": {
      "1": 16,
      "2": 16,
@@ -4496,7 +4497,8 @@
      "13": 14,
      "14": 15,
      "15": 16,
-     "16": 16
+     "16": 16,
+     "17": 1
     },
     "game_ids": [
      "2026_01_ARI_LAC",
@@ -4738,16 +4740,17 @@
      "2026_16_SF_KC",
      "2026_16_TB_ATL",
      "2026_16_TEN_LV",
-     "2026_16_WAS_MIN"
+     "2026_16_WAS_MIN",
+     "2026_17_BAL_CIN"
     ],
     "games_by_team": {
      "ARI": 15,
      "ATL": 15,
-     "BAL": 15,
+     "BAL": 16,
      "BUF": 15,
      "CAR": 15,
      "CHI": 15,
-     "CIN": 15,
+     "CIN": 16,
      "CLE": 15,
      "DAL": 15,
      "DEN": 15,
@@ -4774,13 +4777,13 @@
      "TEN": 15,
      "WAS": 15
     },
-    "through": "2026-12-28",
-    "captured": "2026-12-31",
-    "refreshed_at": "2026-12-31T19:00:34.519881Z",
+    "through": "2026-12-31",
+    "captured": "2027-01-01",
+    "refreshed_at": "2027-01-01T19:01:40.325490Z",
     "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz",
-    "source_updated": "Thu, 31 Dec 2026 10:01:21 GMT",
-    "source_sha256": "14d183b218cd55f404a73c35dc0f89a82e74e06f6514febfde7eb052f0965d72",
-    "schedule_sha256": "cff0e3fa74e3079f4ba7d5450c75c23924e03f98c45d427088029170dc19d81a",
+    "source_updated": "Fri, 01 Jan 2027 10:01:11 GMT",
+    "source_sha256": "b5cc5af4919ef75be8a1b316f6e0691a4f5c7f5662d0dc9e5dd8677c6374a93a",
+    "schedule_sha256": "4ca85030a945cc94de59dc2e024a5b3ad654d1c71a44306595420da0c524faa3",
     "pending_games": [],
     "refresh_frequency": "daily at 11:43 UTC",
     "note": "Completed games only, including incomplete weeks. Daily published nflverse EPA; not live. Historical seasons retained; current-season corrections incorporated."
@@ -4790,11 +4793,11 @@
    "season": 200,
    "pooled": 500,
    "partial_season": {
-    "2026": 177
+    "2026": 178
    }
   }
  },
  "tier_meaning": "Working Dawg — earned its collar. Evidence survived validation: receipts against a benchmark chosen in advance for forecasters, named sources and reproducible maths for measurement tools.",
- "built": "2026-12-31",
+ "built": "2027-01-01",
  "canonical_url": "https://datadawgs216.com/data/epa-teams.json"
 }
