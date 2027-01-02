@@ -218,16 +218,16 @@
     "path": "/data/epa-players.json",
     "url": "https://datadawgs216.com/data/epa-players.json",
     "bytes": 207333,
-    "as_of": "2027-01-01",
-    "sha256": "a3715e8739e4cd93e06eb8d7e036a1e806b84f711edf19c4049a907be45287fd",
+    "as_of": "2027-01-02",
+    "sha256": "7094cec38da88bb199d18020d4eae01c2e722c6364bea6217cb6265daa75b605",
     "note": "Aggregated by the PRIMARY BALL HANDLER: the passer on a dropback, the ball carrier on a rush. There is no receiving EPA here and there cannot be — the play-by-play snapshot carries one name per play, so the whole value of a completed pass is credited to the quarterback and a receiver appears only for his own carries. Regular season only, plays with a down. Descriptive aggregates, not projections: do not read 2025 as 2026. 2026 is Weeks 1-17 ONLY (241 games): incomplete-season coverage, with the season minimums prorated to 133 dropbacks / 67 rushes. The pooled table spans every season in the snapshot, including the partial one."
    },
    {
     "path": "/data/epa-teams.json",
     "url": "https://datadawgs216.com/data/epa-teams.json",
     "bytes": 116512,
-    "as_of": "2027-01-01",
-    "sha256": "1e5060969f8923e95e951743fa06912378c2771e80cc0ce7d3ee48899c259ec8",
+    "as_of": "2027-01-02",
+    "sha256": "96bcec052fdf4321a8e1f1bbb9ac34356662a64aeade10ab91dfac88097cb9a5",
     "note": "Regular season only, plays with a down (excludes kickoffs/XPs/etc). Per-season tables use a 200-dropback minimum for QBs; the pooled table uses 500. 2026 covers Weeks 1-17 ONLY (241 games) — a small sample sensitive to opponent and game script; its QB minimum is the 200 bar prorated to 178 dropbacks. The pooled table spans every season in the snapshot, including the partial one. These are descriptive aggregates, not projections — team EPA is famously unstable year to year, so do not read 2025 as 2026, and do not interpret an incomplete season as a complete season. Dropback EPA counts every dropback including scrambles and penalty-nullified plays and uses play epa, not qb_epa; Rush EPA excludes scrambles and kneels. These will not match nflverse passing_epa / rushing_epa."
    },
    {
